@@ -1,0 +1,27 @@
+{
+  "version": "nachbarschaftseinfluss_prototyp",
+  "score_source": "dashboard_kommunen_final_v2.csv",
+  "profile_source": "user_profile_weights_v2.json",
+  "municipalities": 396,
+  "municipalities_with_coordinates": 396,
+  "neighborhood_edges": 11138,
+  "average_neighbors_per_municipality": 28.1263,
+  "dimensions": [
+    "Bildung",
+    "Gesundheit",
+    "Wohnen",
+    "Arbeit",
+    "Mobilität",
+    "Versorgung",
+    "Digitalisierung",
+    "Sicherheit",
+    "Umwelt",
+    "Freizeit"
+  ],
+  "distance_classes": {
+    "nah": "0-10 km, Gewicht 1.0",
+    "mittel": ">10-20 km, Gewicht 0.5",
+    "erweitert": ">20-30 km, Gewicht 0.25"
+  },
+  "warning": "Prototypische Luftlinienlogik auf Basis repräsentativer Kommunenkoordinaten; keine Fahrzeit- oder Routingberechnung."
+}

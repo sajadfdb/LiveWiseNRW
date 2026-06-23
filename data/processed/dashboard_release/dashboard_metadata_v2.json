@@ -1,0 +1,50 @@
+{
+  "version": "v2_kontextvererbung",
+  "municipalities": 396,
+  "long_rows": 9549,
+  "score_rows": 9153,
+  "indicator_count": 33,
+  "dimension_coverage": {
+    "Arbeit": 929,
+    "Bildung": 1980,
+    "Demografie/Integration": 394,
+    "Digitalisierung": 1576,
+    "Gesundheit": 1188,
+    "Mobilität": 1034,
+    "Sicherheit": 379,
+    "Versorgung": 396,
+    "Wohnen": 1226,
+    "Umwelt": 51
+  },
+  "methodenklasse_counts": {
+    "Kommune_direkt": 4490,
+    "Kreis_vererbt": 2009,
+    "Kommune_abgeleitet": 2224,
+    "Polizeibehoerde_vererbt": 379,
+    "Station_abgeleitet": 51
+  },
+  "quality_factors": {
+    "Kommune_direkt": 1.0,
+    "Kommune_abgeleitet": 0.8,
+    "Kreis_vererbt": 0.6,
+    "Region_vererbt": 0.6,
+    "Polizeibehoerde_vererbt": 0.5,
+    "Station_abgeleitet": 0.5,
+    "Landeskontext": 0.4,
+    "nicht_zuordenbar": 0.0
+  },
+  "profile_files": [
+    "data/processed/personalized_scores_standard_v2.csv",
+    "data/processed/personalized_scores_familie_v2.csv",
+    "data/processed/personalized_scores_berufseinsteiger_v2.csv",
+    "data/processed/personalized_scores_preisbewusst_v2.csv",
+    "data/processed/personalized_scores_gesundheitsfokus_v2.csv"
+  ],
+  "alternatives": 4615,
+  "warning_policy": [
+    "Vererbte Werte müssen im Dashboard sichtbar als Kreis-/Regions-/Polizeibehördenkontext markiert werden.",
+    "Stationswerte sind keine flächendeckende kommunale Umweltbewertung.",
+    "Abgeleitete Werte sind schwächer als direkte Gemeindeschlüsselwerte.",
+    "Fehlende Werte werden nicht als 0 gewertet."
+  ]
+}
