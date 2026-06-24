@@ -32,6 +32,24 @@ from dashboard_app.scoring import (
 from dashboard_app.visualizations import create_top10_map, dimension_bar_chart, radar_chart
 
 
+DETAIL_CHART_CONFIG = {
+    "displaylogo": False,
+    "modeBarButtonsToRemove": [
+        "zoom2d",
+        "pan2d",
+        "select2d",
+        "lasso2d",
+        "zoomIn2d",
+        "zoomOut2d",
+        "autoScale2d",
+        "resetScale2d",
+        "hoverClosestCartesian",
+        "hoverCompareCartesian",
+        "toggleSpikelines",
+    ],
+}
+
+
 @st.cache_data(show_spinner=False)
 def build_base_scores() -> tuple[pd.DataFrame, pd.DataFrame]:
     """Berechnet Indikator- und Dimensionsscores aus Rohwerten.
@@ -269,6 +287,7 @@ def main() -> None:
                 city_dimension_facts.rename(columns={"Bereich": "dimension", "Fester Score": "dimensionsscore"})
             ),
             use_container_width=True,
+            config=DETAIL_CHART_CONFIG,
         )
 
     with radar_col:
@@ -280,11 +299,11 @@ def main() -> None:
                 own_dimension_scores,
             ),
             use_container_width=True,
+            config=DETAIL_CHART_CONFIG,
         )
 
     st.subheader("Basisdaten der ausgewaehlten Kommune")
-    st.caption("Zuerst die Dimensionsübersicht, darunter die konkreten Kennzahlen, aus denen vorhandene Scores berechnet werden.")
-    st.dataframe(city_dimension_facts, use_container_width=True, hide_index=True)
+    st.caption("Diese Tabelle zeigt die konkreten Kennzahlen, aus denen vorhandene Scores berechnet werden.")
     st.dataframe(city_indicator_values, use_container_width=True, hide_index=True)
 
     with st.expander("Berechnungslogik kurz erklaert"):
