@@ -45,6 +45,9 @@ Die App oeffnet sich dann im Browser unter `http://localhost:8501`.
 Karte und Top-10-Liste sind personalisiert. Die Detailansicht zeigt dagegen
 feste kommunale Basis-Scores und die konkreten Kennzahlen.
 
+Die Einwohnerzahlen werden aus dem Destatis-Gemeindeverzeichnis GV-ISys zum
+Stichtag 31.12.2024 ergaenzt.
+
 Die genaue Erklaerung steht in `docs/CODEDOKUMENTATION.md`.
 
 ## GitLab Remote

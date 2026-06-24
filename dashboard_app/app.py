@@ -63,6 +63,7 @@ def _collect_preferences(dimensions: list[str]) -> dict[str, int]:
             max_value=10,
             value=int(default),
             step=1,
+            help=config.DIMENSION_DESCRIPTIONS.get(dimension, "Keine Beschreibung hinterlegt."),
         )
     return preferences
 
@@ -92,6 +93,46 @@ def _city_absolute_values(indicator_scores: pd.DataFrame, city_id: str) -> pd.Da
         }
     )
     return result.sort_values(["Bereich", "Kennzahl"])
+
+
+def _city_dimension_facts(
+    city_id: str,
+    city_dimensions: pd.DataFrame,
+    all_dimensions: pd.DataFrame,
+    dimensions: list[str],
+) -> pd.DataFrame:
+    """Erstellt eine vollstaendige Dimensionsuebersicht fuer eine Kommune.
+
+    Jede Kommune bekommt hier dieselben Dimensionen angezeigt. Wenn ein echter
+    Stadt-/Kontextwert vorhanden ist, wird er genutzt. Wenn fuer eine Dimension
+    kein Wert vorhanden ist, zeigen wir bewusst den NRW-Durchschnitt als
+    neutralen Kontext und markieren ihn als solchen.
+    """
+
+    nrw_average = all_dimensions.groupby("dimension")["dimensionsscore"].mean().to_dict()
+    existing = city_dimensions.set_index("dimension")
+    rows = []
+    for dimension in dimensions:
+        if dimension in existing.index:
+            row = existing.loc[dimension]
+            rows.append(
+                {
+                    "Bereich": dimension,
+                    "Fester Score": round(float(row["dimensionsscore"]), 1),
+                    "Datenbasis": "Basis-/Kontextwert vorhanden",
+                    "Anzahl Kennzahlen": int(row.get("anzahl_indikatoren", 0)),
+                }
+            )
+        else:
+            rows.append(
+                {
+                    "Bereich": dimension,
+                    "Fester Score": round(float(nrw_average.get(dimension, 0)), 1),
+                    "Datenbasis": "kein kommunaler Wert, NRW-Durchschnitt als Kontext",
+                    "Anzahl Kennzahlen": 0,
+                }
+            )
+    return pd.DataFrame(rows)
 
 
 def _format_population(value: float | int | None) -> str:
@@ -210,6 +251,7 @@ def main() -> None:
     selected_row = ranking[ranking["gemeindeschluessel"] == selected_city].iloc[0]
     city_dimensions = own_dimension_scores[own_dimension_scores["gemeindeschluessel"] == selected_city].copy()
     city_indicator_values = _city_absolute_values(indicator_scores, selected_city)
+    city_dimension_facts = _city_dimension_facts(selected_city, city_dimensions, own_dimension_scores, dimensions)
 
     st.header(str(selected_row["kommune"]))
     metrics = st.columns(4)
@@ -222,15 +264,27 @@ def main() -> None:
     with score_col:
         st.subheader("Feste Scores der Kommune")
         st.caption("Diese Scores stammen aus den Basisdaten und aendern sich nicht durch deine Praeferenzen.")
-        st.plotly_chart(dimension_bar_chart(city_dimensions), use_container_width=True)
+        st.plotly_chart(
+            dimension_bar_chart(
+                city_dimension_facts.rename(columns={"Bereich": "dimension", "Fester Score": "dimensionsscore"})
+            ),
+            use_container_width=True,
+        )
 
     with radar_col:
         st.subheader("Vergleich zum NRW-Durchschnitt")
         st.caption("Der NRW-Durchschnitt basiert auf den festen kommunalen Basis-Scores.")
-        st.plotly_chart(radar_chart(city_dimensions, own_dimension_scores), use_container_width=True)
+        st.plotly_chart(
+            radar_chart(
+                city_dimension_facts.rename(columns={"Bereich": "dimension", "Fester Score": "dimensionsscore"}),
+                own_dimension_scores,
+            ),
+            use_container_width=True,
+        )
 
     st.subheader("Basisdaten der ausgewaehlten Kommune")
-    st.caption("Diese Tabelle zeigt die konkreten Kennzahlen, aus denen die festen Scores berechnet werden.")
+    st.caption("Zuerst die Dimensionsübersicht, darunter die konkreten Kennzahlen, aus denen vorhandene Scores berechnet werden.")
+    st.dataframe(city_dimension_facts, use_container_width=True, hide_index=True)
     st.dataframe(city_indicator_values, use_container_width=True, hide_index=True)
 
     with st.expander("Berechnungslogik kurz erklaert"):

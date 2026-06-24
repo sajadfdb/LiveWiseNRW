@@ -63,6 +63,17 @@ def load_communes() -> pd.DataFrame:
     coordinates = coordinates[[column for column in coordinate_columns if column in coordinates.columns]]
     communes = communes.merge(coordinates, on="gemeindeschluessel", how="left")
 
+    # Die aktuelle Einwohnerzahl kommt bevorzugt aus der offiziellen
+    # Destatis-GV-ISys-Ergaenzungsdatei. Dadurch bleibt die Anzeige vollstaendig,
+    # auch wenn im urspruenglichen Dashboard-Export einzelne Werte fehlten.
+    if config.COMMUNE_BASE_FILE.exists():
+        base = _read_csv(config.COMMUNE_BASE_FILE)
+        base = base[["gemeindeschluessel", "einwohnerzahl_2024"]]
+        base["einwohnerzahl_2024"] = pd.to_numeric(base["einwohnerzahl_2024"], errors="coerce")
+        communes = communes.merge(base, on="gemeindeschluessel", how="left")
+        communes["einwohnerzahl"] = communes["einwohnerzahl_2024"].combine_first(communes.get("einwohnerzahl"))
+        communes = communes.drop(columns=["einwohnerzahl_2024"])
+
     for column in ["repr_latitude", "repr_longitude", "einwohnerzahl"]:
         if column in communes.columns:
             communes[column] = pd.to_numeric(communes[column], errors="coerce")

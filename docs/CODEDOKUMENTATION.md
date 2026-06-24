@@ -27,9 +27,11 @@ ausgefuehrt werden.
 | `dashboard_app/scoring.py` | Berechnet Indikator-, Dimensions- und Gesamtscores |
 | `dashboard_app/neighborhood.py` | Berechnet den Nachbarschaftseinfluss |
 | `dashboard_app/visualizations.py` | Erstellt Karte, Balkendiagramm und Radar-Chart |
+| `scripts/update_population_from_destatis.py` | Ergaenzt amtliche Einwohnerzahlen aus Destatis GV-ISys |
 | `data/processed/dashboard_release/dashboard_indikatoren_long_v2.csv` | Basiswerte je Kommune und Indikator |
 | `data/processed/dashboard_release/finale_indikatorliste_v2.csv` | Fachliche Beschreibung der Indikatoren |
 | `data/processed/dashboard_release/kommune_nachbarschaft_distanzen.csv` | Nachbarschaftsbeziehungen und Distanzgewichte |
+| `data/processed/dashboard_release/kommunen_basisdaten_2024.csv` | Einwohnerzahlen, Flaeche und Koordinaten je Kommune |
 
 ## 3. Datenfluss
 
@@ -73,6 +75,10 @@ Beispiel:
 
 Wenn `Bildung = 10` und `Wohnen = 2`, dann zaehlt Bildung fuenfmal so stark wie
 Wohnen.
+
+Neben jeder Kategorie zeigt die App einen kleinen Info-Hinweis. Dieser erklaert,
+welche Kennzahlen hinter der Kategorie stehen, zum Beispiel Schulen und Kitas
+bei Bildung oder polizeiliche Faelle beim Sicherheitskontext.
 
 ## 5. Indikator-Score aus Rohwert
 
@@ -190,6 +196,30 @@ Das ist eine neutrale Ergaenzung:
 Diese Ergaenzung wird nicht in der Detailansicht als harter Stadtwert
 dargestellt.
 
+In der Detailansicht erscheinen trotzdem alle Dimensionen. Wenn ein echter
+kommunaler oder vererbter Kontextwert vorhanden ist, wird er als
+"Basis-/Kontextwert vorhanden" markiert. Wenn kein Wert vorhanden ist, wird der
+NRW-Durchschnitt als neutraler Kontext angezeigt und entsprechend markiert.
+
+## 7.2 Einwohnerzahlen
+
+Einwohnerzahlen sind wichtig, weil viele Kennzahlen relativ berechnet werden,
+zum Beispiel "Schulen je 10.000 Einwohner" oder "Arbeitslose je 1.000
+Einwohner".
+
+Die aktuelle Dashboard-Datei enthielt bei einigen Kommunen keine Einwohnerzahl.
+Deshalb wurde eine amtliche Ergaenzungsdatei eingebunden:
+
+```text
+Quelle: Statistisches Bundesamt (Destatis), GV-ISys
+Titel: Alle politisch selbständigen Gemeinden mit ausgewählten Merkmalen
+Stichtag: 31.12.2024
+```
+
+Das Skript `scripts/update_population_from_destatis.py` erzeugt daraus
+`kommunen_basisdaten_2024.csv` und aktualisiert die Einwohnerzahlen im
+Dashboard-Release.
+
 ## 8. Nachbarschaftslogik
 
 Manche Standortvorteile liegen nicht nur in der eigenen Kommune. Beispiel:
@@ -283,7 +313,8 @@ Der Prototyp ist bewusst einfach gehalten.
 - Die Daten werden aus CSV-Dateien gelesen.
 - Die Nachbarschaftslogik nutzt Luftlinie statt Fahrzeit.
 - Einige Dimensionen sind fachlich nur eingeschraenkt belastbar.
-- In der aktuellen Datenbasis fehlen bei einigen Kommunen Einwohnerzahlen.
+- Fuer manche Dimensionen werden fehlende kommunale Werte als neutraler
+  NRW-Kontext angezeigt, nicht als harter Stadtwert.
 - Die App ist ein Demonstrator, kein finales Produktivsystem.
 
 Trotzdem bildet sie die zentrale fachliche Logik ab: dynamische Scoreberechnung,

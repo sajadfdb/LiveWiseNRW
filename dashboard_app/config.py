@@ -20,6 +20,7 @@ INDICATOR_VALUES_FILE = DATA_DIR / "dashboard_indikatoren_long_v2.csv"
 INDICATOR_CATALOG_FILE = DATA_DIR / "finale_indikatorliste_v2.csv"
 COMMUNE_FILE = DATA_DIR / "dashboard_kommunen_final_v2.csv"
 COMMUNE_COORDINATE_FILE = DATA_DIR / "dashboard_kommunen_final_mit_nachbarschaft.csv"
+COMMUNE_BASE_FILE = DATA_DIR / "kommunen_basisdaten_2024.csv"
 NEIGHBOR_DISTANCE_FILE = DATA_DIR / "kommune_nachbarschaft_distanzen.csv"
 
 
@@ -39,6 +40,19 @@ DIMENSION_NOTES = {
     "Umwelt": "Kontextwert",
     "Freizeit": "nicht belastbar",
     "Demografie/Integration": "Kontextwert",
+}
+
+DIMENSION_DESCRIPTIONS = {
+    "Arbeit": "Arbeitsmarkt und wirtschaftliche Lage, z.B. Arbeitslosenquote, Arbeitslose je Einwohner, Einkommen und Arbeitsvolumen.",
+    "Bildung": "Bildungs- und Betreuungsangebot, z.B. Schulen, Kitas, Kita-Plätze, Hochschulen und Forschungseinrichtungen.",
+    "Demografie/Integration": "Demografie- und Integrationskontext, aktuell vor allem Einbürgerungen je Einwohner.",
+    "Digitalisierung": "Digitale Infrastruktur als Kontext, z.B. Glasfaser und Points of Presence auf Kreis- oder Kontextbasis.",
+    "Gesundheit": "Gesundheitsversorgung, z.B. Krankenhäuser, Arztpraxen und fachliche Breite der ärztlichen Versorgung.",
+    "Mobilität": "Erreichbarkeit und Verkehrsanbindung, z.B. Haltestellen und Bahnhöfe je Kommune.",
+    "Sicherheit": "Sicherheitskontext, aktuell historische polizeiliche Fälle je Einwohner auf Polizei-/Kreis-Kontextbasis.",
+    "Umwelt": "Umweltkontext, aktuell vor allem verfügbare Luftqualitäts- bzw. Stationswerte. Nicht überall kommunalscharf.",
+    "Versorgung": "Alltagsversorgung, aktuell vor allem Supermarktstandorte im Verhältnis zur Kommune.",
+    "Wohnen": "Wohn- und Kostenkontext, z.B. Wohngeldhaushalte, Miet-/Immobilienkontext und Belastungsindikatoren.",
 }
 
 

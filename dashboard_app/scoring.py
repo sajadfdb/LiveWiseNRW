@@ -66,7 +66,12 @@ def _normalize_indicator(group: pd.DataFrame) -> pd.Series:
     higher_is_better = str(group["higher_is_better"].iloc[0]).lower() == "true"
     if not higher_is_better:
         normalized = 100 - normalized
-    return normalized
+    # Ein Wert von exakt 0 wirkt in der UI schnell wie "keine Sicherheit" oder
+    # "kein Angebot". Fachlich bedeutet er hier aber nur: schlechtester Rand im
+    # Vergleich der vorhandenen Daten. Deshalb verwenden wir fuer darstellbare
+    # Scores eine 1-100-Skala. Sehr schlechte Werte bleiben sehr schlecht, aber
+    # nicht irrefuehrend absolut null.
+    return normalized * 0.99 + 1
 
 
 def compute_indicator_scores(values: pd.DataFrame, catalog: pd.DataFrame) -> pd.DataFrame:
