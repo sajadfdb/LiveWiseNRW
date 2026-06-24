@@ -70,8 +70,8 @@ def _collect_preferences(dimensions: list[str]) -> dict[str, int]:
     """Zeigt links die Praeferenz-Slider von 1 bis 10."""
 
     preferences = {}
-    st.sidebar.header("Praeferenzen")
-    st.sidebar.caption("1 = wenig wichtig, 10 = sehr wichtig. Das sind keine Stadt-Scores.")
+    st.sidebar.header("Präferenzen")
+    st.sidebar.caption("1 = wenig wichtig, 10 = sehr wichtig.")
 
     for dimension in dimensions:
         default = config.DEFAULT_PREFERENCES.get(dimension, 5)
@@ -187,16 +187,16 @@ def main() -> None:
     st.set_page_config(page_title="LiveWise NRW", page_icon="LW", layout="wide")
 
     st.title("LiveWise NRW")
-    st.caption("Ein einfacher Dashboard-Prototyp: Rohdaten werden live zu Scores, Rankings und Stadtvergleichen berechnet.")
+    st.caption("Dashboard-Prototyp: Wähle deine persönlichen Präferenzen und erlebe die personalisierte Entscheidungsunterstützung.")
 
     indicator_scores, own_dimension_scores = build_base_scores()
     dimensions = sorted(own_dimension_scores["dimension"].unique())
     communes = load_communes()
 
     preferences = _collect_preferences(dimensions)
-    use_neighbors = st.sidebar.checkbox("Nachbarschaftseinfluss beruecksichtigen", value=True)
+    use_neighbors = st.sidebar.checkbox("Nachbarschaftseinfluss berücksichtigen", value=True)
     neighbor_influence = st.sidebar.slider(
-        "Staerke des Nachbarschaftseinflusses",
+        "Stärke des Nachbarschaftseinflusses",
         min_value=0,
         max_value=50,
         value=20,
@@ -234,7 +234,7 @@ def main() -> None:
     map_col, ranking_col = st.columns([2.2, 1])
     with map_col:
         st.subheader("Top-10-Karte NRW")
-        st.caption("Die Karte zeigt nur die aktuell besten 10 Kommunen. Anklicken setzt die Detailansicht unten.")
+        st.caption("Die Karte zeigt dir deine aktuell 10 besten Kommunen. Durch Anklicken dieser erscheint unten eine Detailansicht.")
         map_event = st.plotly_chart(
             create_top10_map(top10),
             use_container_width=True,
@@ -280,8 +280,8 @@ def main() -> None:
 
     score_col, radar_col = st.columns([1.25, 1])
     with score_col:
-        st.subheader("Feste Scores der Kommune")
-        st.caption("Diese Scores stammen aus den Basisdaten und aendern sich nicht durch deine Praeferenzen.")
+        st.subheader("Basisscore der Kommune")
+        st.caption("Diese Scores werden aus tatsächlichen Werten der Kommunen berechnet und entstehen durch den Vergleich dieser untereinander.")
         st.plotly_chart(
             dimension_bar_chart(
                 city_dimension_facts.rename(columns={"Bereich": "dimension", "Fester Score": "dimensionsscore"})
@@ -302,11 +302,11 @@ def main() -> None:
             config=DETAIL_CHART_CONFIG,
         )
 
-    st.subheader("Basisdaten der ausgewaehlten Kommune")
+    st.subheader("Basisdaten der ausgewählten Kommune")
     st.caption("Diese Tabelle zeigt die konkreten Kennzahlen, aus denen vorhandene Scores berechnet werden.")
     st.dataframe(city_indicator_values, use_container_width=True, hide_index=True)
 
-    with st.expander("Berechnungslogik kurz erklaert"):
+    with st.expander("Berechnungslogik kurz erklärt"):
         st.markdown(
             """
             1. Jeder Indikator wird aus seinem Rohwert neu auf eine Skala von 0 bis 100 normiert.
