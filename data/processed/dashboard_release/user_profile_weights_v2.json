@@ -1,0 +1,91 @@
+{
+  "version": "v2_kontextvererbung",
+  "quality_weighting": {
+    "Kommune_direkt": 1.0,
+    "Kommune_abgeleitet": 0.8,
+    "Kreis_vererbt": 0.6,
+    "Region_vererbt": 0.6,
+    "Polizeibehoerde_vererbt": 0.5,
+    "Station_abgeleitet": 0.5,
+    "Landeskontext": 0.4,
+    "nicht_zuordenbar": 0.0
+  },
+  "profiles": {
+    "standard": {
+      "name": "Standard",
+      "weights": {
+        "Bildung": 25,
+        "Gesundheit": 25,
+        "Wohnen": 15,
+        "Arbeit": 15,
+        "Mobilität": 8,
+        "Digitalisierung": 5,
+        "Versorgung": 4,
+        "Sicherheit": 2,
+        "Umwelt": 1
+      },
+      "minimum_usable_dimensions": 4,
+      "context_note": "Alle genutzten Dimensionen werden zusätzlich nach Datenqualität gewichtet; vererbte Kontextwerte haben weniger Einfluss als direkte Kommunalwerte."
+    },
+    "familie": {
+      "name": "Familie",
+      "weights": {
+        "Bildung": 30,
+        "Gesundheit": 20,
+        "Wohnen": 15,
+        "Versorgung": 10,
+        "Mobilität": 10,
+        "Sicherheit": 5,
+        "Umwelt": 5,
+        "Digitalisierung": 5
+      },
+      "minimum_usable_dimensions": 4,
+      "context_note": "Alle genutzten Dimensionen werden zusätzlich nach Datenqualität gewichtet; vererbte Kontextwerte haben weniger Einfluss als direkte Kommunalwerte."
+    },
+    "berufseinsteiger": {
+      "name": "Berufseinsteiger",
+      "weights": {
+        "Arbeit": 30,
+        "Wohnen": 20,
+        "Mobilität": 15,
+        "Digitalisierung": 15,
+        "Versorgung": 8,
+        "Bildung": 7,
+        "Sicherheit": 5
+      },
+      "minimum_usable_dimensions": 4,
+      "context_note": "Alle genutzten Dimensionen werden zusätzlich nach Datenqualität gewichtet; vererbte Kontextwerte haben weniger Einfluss als direkte Kommunalwerte."
+    },
+    "preisbewusst": {
+      "name": "Preisbewusst",
+      "weights": {
+        "Wohnen": 35,
+        "Arbeit": 20,
+        "Versorgung": 10,
+        "Mobilität": 10,
+        "Digitalisierung": 5,
+        "Sicherheit": 5,
+        "Umwelt": 5,
+        "Bildung": 5,
+        "Gesundheit": 5
+      },
+      "minimum_usable_dimensions": 4,
+      "context_note": "Alle genutzten Dimensionen werden zusätzlich nach Datenqualität gewichtet; vererbte Kontextwerte haben weniger Einfluss als direkte Kommunalwerte."
+    },
+    "gesundheitsfokus": {
+      "name": "Gesundheitsfokus",
+      "weights": {
+        "Gesundheit": 45,
+        "Versorgung": 15,
+        "Wohnen": 10,
+        "Umwelt": 10,
+        "Mobilität": 5,
+        "Sicherheit": 5,
+        "Digitalisierung": 5,
+        "Bildung": 5
+      },
+      "minimum_usable_dimensions": 4,
+      "context_note": "Alle genutzten Dimensionen werden zusätzlich nach Datenqualität gewichtet; vererbte Kontextwerte haben weniger Einfluss als direkte Kommunalwerte."
+    }
+  }
+}
