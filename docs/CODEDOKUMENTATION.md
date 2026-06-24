@@ -46,7 +46,10 @@ Datenqualitaetsfaktor anwenden
 Dimensionsscores je Kommune berechnen
         |
         v
-Optional: Nachbarschaftsscore beimischen
+Fehlende Ranking-Dimensionen neutral ergaenzen
+        |
+        v
+Optional: Nachbarschaftsscore fuer das Ranking beimischen
         |
         v
 Nutzerpraeferenzen 1-10 anwenden
@@ -163,6 +166,30 @@ Dimensionsscore = Durchschnitt der qualitaetsgewichteten Indikator-Scores
 Fehlende Werte werden nicht als 0 bewertet. Sie werden ausgelassen, damit
 Datenluecken nicht automatisch zu schlechten Bewertungen werden.
 
+## 7.1 Fehlende Dimensionen im Ranking
+
+Die Daten sind nicht fuer jede Kommune gleich vollstaendig. Fuer die
+Detailansicht zeigen wir diese Luecken offen: Wenn fuer eine Kommune keine
+Dimension vorhanden ist, erscheint sie dort nicht als scheinbar harter Fakt.
+
+Fuer das Ranking brauchen wir aber faire Vergleichbarkeit. Sonst koennte eine
+Kommune mit wenigen vorhandenen, aber guten Dimensionen zu stark profitieren.
+
+Deshalb gilt nur im Ranking:
+
+```text
+fehlender Dimensionsscore = NRW-Durchschnitt dieser Dimension
+```
+
+Das ist eine neutrale Ergaenzung:
+
+- Die Kommune bekommt keinen kuenstlichen Vorteil.
+- Die Kommune bekommt keine harte 0-Punkte-Strafe.
+- Alle Kommunen werden ueber dieselben Dimensionen verglichen.
+
+Diese Ergaenzung wird nicht in der Detailansicht als harter Stadtwert
+dargestellt.
+
 ## 8. Nachbarschaftslogik
 
 Manche Standortvorteile liegen nicht nur in der eigenen Kommune. Beispiel:
@@ -218,23 +245,37 @@ Wohnscore = 50, Praeferenz Wohnen = 5
 Gesamtscore = (80*10 + 50*5) / (10+5) = 70
 ```
 
+Karte und Top-10-Liste verwenden diesen personalisierten Gesamtscore.
+
 ## 10. Detailansicht einer Kommune
 
 Wenn unten im Dashboard eine Kommune ausgewaehlt wird, zeigt die App:
 
-- Rankingposition
-- Gesamtscore
-- Anzahl genutzter Dimensionen
+- Rankingposition nach Nutzerpraeferenzen
+- personalisierten Gesamtscore aus dem Ranking
 - Einwohnerzahl
-- separate Dimensionsscores
+- Anzahl vorhandener Basiskennzahlen
+- feste separate Dimensionsscores
 - Vergleich zum NRW-Durchschnitt
 - absolute Basiswerte je Indikator
 
-Die Tabelle der Basiswerte ist besonders wichtig fuer die Erklaerbarkeit. Dort
-sieht man nicht nur den Score, sondern auch die urspruengliche Zahl, Quelle und
-Berechnungslogik.
+Wichtig: Die Detailansicht ist bewusst nicht nach Nutzerpraeferenzen gewichtet.
+Sie soll erklaeren, warum eine Stadt im Ranking landet. Deshalb zeigt sie die
+festen kommunalen Basis-Scores und die konkreten Kennzahlen.
 
-## 11. Grenzen des Prototyps
+Die Tabelle der Basiswerte ist besonders wichtig fuer die Erklaerbarkeit. Dort
+sieht man nicht nur einen Score, sondern auch die urspruengliche Kennzahl, zum
+Beispiel "Arbeitslosenquote" oder "Schulen je 10.000 Einwohner".
+
+## 11. Karte und Top-10-Liste
+
+Die Karte zeigt nur die aktuell besten 10 Kommunen. Dadurch bleibt die Ansicht
+uebersichtlich. Die Karte ist auf NRW zentriert; Scroll-Zoom ist deaktiviert.
+
+Ein Klick auf einen Kartenpunkt oder auf einen Eintrag in der Top-10-Liste setzt
+die Detailansicht auf diese Kommune.
+
+## 12. Grenzen des Prototyps
 
 Der Prototyp ist bewusst einfach gehalten.
 
@@ -242,6 +283,7 @@ Der Prototyp ist bewusst einfach gehalten.
 - Die Daten werden aus CSV-Dateien gelesen.
 - Die Nachbarschaftslogik nutzt Luftlinie statt Fahrzeit.
 - Einige Dimensionen sind fachlich nur eingeschraenkt belastbar.
+- In der aktuellen Datenbasis fehlen bei einigen Kommunen Einwohnerzahlen.
 - Die App ist ein Demonstrator, kein finales Produktivsystem.
 
 Trotzdem bildet sie die zentrale fachliche Logik ab: dynamische Scoreberechnung,

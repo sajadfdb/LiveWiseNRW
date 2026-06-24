@@ -36,9 +36,14 @@ Die App oeffnet sich dann im Browser unter `http://localhost:8501`.
 2. Wenn ein niedriger Wert besser ist, wird die Skala umgedreht.
 3. Datenqualitaetsfaktoren reduzieren den Einfluss unsicherer Werte.
 4. Indikatoren werden zu Dimensionsscores je Kommune zusammengefasst.
-5. Optional wird ein Nachbarschaftsscore beigemischt.
-6. Die Nutzerpraeferenzen von 1 bis 10 gewichten die Dimensionen zum
+5. Fuer das Ranking werden fehlende Dimensionswerte neutral mit dem
+   NRW-Durchschnitt ergaenzt.
+6. Optional wird ein Nachbarschaftsscore beigemischt.
+7. Die Nutzerpraeferenzen von 1 bis 10 gewichten die Dimensionen zum
    Gesamtranking.
+
+Karte und Top-10-Liste sind personalisiert. Die Detailansicht zeigt dagegen
+feste kommunale Basis-Scores und die konkreten Kennzahlen.
 
 Die genaue Erklaerung steht in `docs/CODEDOKUMENTATION.md`.
 

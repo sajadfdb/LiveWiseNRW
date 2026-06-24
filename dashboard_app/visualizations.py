@@ -4,48 +4,51 @@ from __future__ import annotations
 
 import pandas as pd
 import plotly.graph_objects as go
-import pydeck as pdk
 
 
-def create_map(ranking: pd.DataFrame) -> pdk.Deck | None:
-    """Erzeugt eine einfache NRW-Punktkarte der Kommunen."""
+def create_top10_map(top10: pd.DataFrame) -> go.Figure:
+    """Erzeugt eine ruhige NRW-Karte mit nur den Top-10-Kommunen.
 
-    required = {"repr_latitude", "repr_longitude", "gesamtscore", "scorefarbe"}
-    if not required.issubset(ranking.columns):
-        return None
+    Die Karte ist bewusst auf NRW zentriert und zeigt nicht alle 396 Kommunen,
+    sondern nur die aktuell besten 10 Treffer. Dadurch bleibt die Ansicht
+    uebersichtlich und die Auswahl einer Stadt ist einfacher.
+    """
 
-    map_data = ranking.dropna(subset=["repr_latitude", "repr_longitude", "gesamtscore"]).copy()
-    if map_data.empty:
-        return None
-
-    map_data["tooltip"] = map_data.apply(
-        lambda row: (
-            f"<b>{row['kommune']}</b><br/>"
-            f"Ranking: {row['ranking']}<br/>"
-            f"Score: {row['gesamtscore']:.1f} / 100"
-        ),
+    map_data = top10.dropna(subset=["repr_latitude", "repr_longitude", "gesamtscore"]).copy()
+    map_data["rang_text"] = map_data["ranking"].astype(int).astype(str)
+    map_data["hover_text"] = map_data.apply(
+        lambda row: f"{row['ranking']}. {row['kommune']}<br>Score: {row['gesamtscore']:.1f} / 100",
         axis=1,
     )
 
-    layer = pdk.Layer(
-        "ScatterplotLayer",
-        data=map_data,
-        get_position="[repr_longitude, repr_latitude]",
-        get_fill_color="scorefarbe",
-        get_radius=3200,
-        pickable=True,
-        opacity=0.9,
-        stroked=True,
-        get_line_color=[255, 255, 255],
-        line_width_min_pixels=1,
+    fig = go.Figure(
+        go.Scattermapbox(
+            lat=map_data["repr_latitude"],
+            lon=map_data["repr_longitude"],
+            mode="markers+text",
+            text=map_data["rang_text"],
+            textposition="middle center",
+            textfont=dict(color="white", size=12),
+            customdata=map_data["gemeindeschluessel"],
+            hovertext=map_data["hover_text"],
+            hoverinfo="text",
+            marker=dict(size=28, color="#2563eb", opacity=0.9),
+            selected=dict(marker=dict(size=34, color="#16a34a")),
+            unselected=dict(marker=dict(opacity=0.75)),
+        )
     )
-
-    return pdk.Deck(
-        layers=[layer],
-        initial_view_state=pdk.ViewState(latitude=51.48, longitude=7.55, zoom=6.35),
-        map_style="light",
-        tooltip={"html": "{tooltip}", "style": {"backgroundColor": "white", "color": "#111827"}},
+    fig.update_layout(
+        height=560,
+        margin=dict(l=0, r=0, t=0, b=0),
+        clickmode="event+select",
+        dragmode=False,
+        mapbox=dict(
+            style="open-street-map",
+            center=dict(lat=51.48, lon=7.55),
+            zoom=6.25,
+        ),
     )
+    return fig
 
 
 def dimension_bar_chart(city_dimensions: pd.DataFrame) -> go.Figure:

@@ -121,6 +121,50 @@ def compute_dimension_scores(indicator_scores: pd.DataFrame) -> pd.DataFrame:
     return grouped
 
 
+def complete_dimension_scores_for_ranking(
+    dimension_scores: pd.DataFrame,
+    communes: pd.DataFrame,
+    dimensions: list[str],
+) -> pd.DataFrame:
+    """Ergaenzt fehlende Dimensionswerte neutral fuer das Ranking.
+
+    Problem:
+    Nicht jede Kommune hat fuer jede Dimension einen belastbaren Wert. Wenn wir
+    fehlende Dimensionen einfach ignorieren, kann eine Kommune mit wenigen
+    vorhandenen, aber guten Werten zu stark profitieren.
+
+    Loesung fuer den Prototyp:
+    Fuer das Ranking wird ein fehlender Dimensionsscore durch den
+    NRW-Durchschnitt dieser Dimension ersetzt. Das ist neutraler als 0 Punkte
+    und neutraler als komplettes Ignorieren.
+
+    Wichtig:
+    Diese Ergaenzung gilt nur fuer das Ranking. In der Detailansicht zeigen wir
+    weiterhin nur die tatsaechlich vorhandenen Basiswerte und Dimensionsscores.
+    """
+
+    dimension_average = dimension_scores.groupby("dimension")["dimensionsscore"].mean().to_dict()
+    commune_base = communes[["gemeindeschluessel", "kommune", "kreis_region"]].drop_duplicates()
+    dimension_base = pd.DataFrame({"dimension": dimensions})
+
+    # Kreuzprodukt: jede Kommune bekommt jede Dimension als moegliche Zeile.
+    grid = commune_base.assign(_key=1).merge(dimension_base.assign(_key=1), on="_key").drop(columns="_key")
+    completed = grid.merge(
+        dimension_scores,
+        on=["gemeindeschluessel", "kommune", "kreis_region", "dimension"],
+        how="left",
+    )
+    completed["wert_ist_nrw_durchschnitt"] = completed["dimensionsscore"].isna()
+    completed["dimensionsscore"] = completed.apply(
+        lambda row: dimension_average.get(row["dimension"]) if pd.isna(row["dimensionsscore"]) else row["dimensionsscore"],
+        axis=1,
+    )
+    completed["dimensionsscore"] = pd.to_numeric(completed["dimensionsscore"], errors="coerce").round(2)
+    completed["anzahl_indikatoren"] = completed["anzahl_indikatoren"].fillna(0)
+    completed["durchschnitt_qualitaet"] = completed["durchschnitt_qualitaet"].fillna(0)
+    return completed
+
+
 def compute_overall_scores(dimension_scores: pd.DataFrame, preferences: dict[str, int]) -> pd.DataFrame:
     """Berechnet den Gesamtscore einer Kommune aus Dimensionsscores.
 

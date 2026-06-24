@@ -23,8 +23,13 @@ from dashboard_app.data_loader import (
     load_neighbor_distances,
 )
 from dashboard_app.neighborhood import blend_own_and_neighbor_scores, compute_neighbor_dimension_scores
-from dashboard_app.scoring import compute_dimension_scores, compute_indicator_scores, compute_overall_scores
-from dashboard_app.visualizations import create_map, dimension_bar_chart, radar_chart
+from dashboard_app.scoring import (
+    complete_dimension_scores_for_ranking,
+    compute_dimension_scores,
+    compute_indicator_scores,
+    compute_overall_scores,
+)
+from dashboard_app.visualizations import create_top10_map, dimension_bar_chart, radar_chart
 
 
 @st.cache_data(show_spinner=False)
@@ -52,9 +57,8 @@ def _collect_preferences(dimensions: list[str]) -> dict[str, int]:
 
     for dimension in dimensions:
         default = config.DEFAULT_PREFERENCES.get(dimension, 5)
-        note = config.DIMENSION_NOTES.get(dimension, "Hinweis fehlt")
         preferences[dimension] = st.sidebar.slider(
-            f"{dimension} ({note})",
+            dimension,
             min_value=1,
             max_value=10,
             value=int(default),
@@ -67,19 +71,57 @@ def _city_absolute_values(indicator_scores: pd.DataFrame, city_id: str) -> pd.Da
     """Bereitet die absoluten Basiswerte fuer die Detailtabelle auf."""
 
     city_values = indicator_scores[indicator_scores["gemeindeschluessel"] == city_id].copy()
-    columns = [
-        "dimension",
-        "indikator_name",
-        "rohwert",
-        "einheit",
-        "quelle",
-        "jahr",
-        "berechnungslogik",
-        "methodischer_hinweis",
-        "datenqualitaetsstatus",
-    ]
-    available = [column for column in columns if column in city_values.columns]
-    return city_values[available].sort_values(["dimension", "indikator_name"])
+    city_values["score_indikator_roh"] = pd.to_numeric(city_values["score_indikator_roh"], errors="coerce").round(1)
+    city_values["rohwert_numeric"] = pd.to_numeric(city_values["rohwert_numeric"], errors="coerce")
+
+    result = city_values[
+        [
+            "dimension",
+            "indikator_name",
+            "rohwert_numeric",
+            "einheit",
+            "score_indikator_roh",
+        ]
+    ].rename(
+        columns={
+            "dimension": "Bereich",
+            "indikator_name": "Kennzahl",
+            "rohwert_numeric": "Wert",
+            "einheit": "Einheit",
+            "score_indikator_roh": "Score aus Wert",
+        }
+    )
+    return result.sort_values(["Bereich", "Kennzahl"])
+
+
+def _format_population(value: float | int | None) -> str:
+    """Formatiert Einwohnerzahlen fuer die Kennzahlenleiste."""
+
+    if pd.isna(value):
+        return "nicht vorhanden"
+    return f"{int(value):,}".replace(",", ".")
+
+
+def _extract_selected_city_from_plotly(event) -> str | None:
+    """Liest die angeklickte Kommune aus dem Plotly-Auswahlereignis.
+
+    Streamlit gibt Plotly-Auswahlen als Objekt mit `selection.points` zurueck.
+    Die Funktion ist absichtlich defensiv geschrieben, damit die App nicht
+    abstuerzt, falls kein Punkt ausgewaehlt wurde.
+    """
+
+    try:
+        points = event.selection.points
+    except AttributeError:
+        return None
+    if not points:
+        return None
+    customdata = points[0].get("customdata")
+    if isinstance(customdata, list):
+        return str(customdata[0])
+    if customdata:
+        return str(customdata)
+    return None
 
 
 def main() -> None:
@@ -90,6 +132,7 @@ def main() -> None:
 
     indicator_scores, own_dimension_scores = build_base_scores()
     dimensions = sorted(own_dimension_scores["dimension"].unique())
+    communes = load_communes()
 
     preferences = _collect_preferences(dimensions)
     use_neighbors = st.sidebar.checkbox("Nachbarschaftseinfluss beruecksichtigen", value=True)
@@ -102,64 +145,93 @@ def main() -> None:
         help="20 bedeutet: 80% eigener Dimensionsscore, 20% gewichteter Score der Nachbarkommunen.",
     )
 
-    dimension_scores = own_dimension_scores
+    ranking_dimension_scores = own_dimension_scores
     if use_neighbors and neighbor_influence > 0:
         neighbor_scores = compute_neighbor_dimension_scores(own_dimension_scores, load_neighbor_distances())
-        dimension_scores = blend_own_and_neighbor_scores(own_dimension_scores, neighbor_scores, neighbor_influence)
+        ranking_dimension_scores = blend_own_and_neighbor_scores(own_dimension_scores, neighbor_scores, neighbor_influence)
 
-    ranking = compute_overall_scores(dimension_scores, preferences)
-    communes = load_communes()
+    # Fuer das Ranking werden fehlende Dimensionen neutral mit dem
+    # NRW-Durchschnitt ergaenzt. So ist jede Kommune ueber dieselben
+    # Dimensionen vergleichbar. Die Detailansicht bleibt davon unberuehrt.
+    completed_ranking_dimensions = complete_dimension_scores_for_ranking(
+        ranking_dimension_scores,
+        communes,
+        dimensions,
+    )
+
+    ranking = compute_overall_scores(completed_ranking_dimensions, preferences)
     ranking = ranking.merge(
         communes[["gemeindeschluessel", "repr_latitude", "repr_longitude", "einwohnerzahl"]],
         on="gemeindeschluessel",
         how="left",
     )
+    top10 = ranking.head(10).copy()
+
+    ranking_signature = (tuple(sorted(preferences.items())), use_neighbors, neighbor_influence)
+    if st.session_state.get("ranking_signature") != ranking_signature:
+        st.session_state["selected_city"] = str(top10.iloc[0]["gemeindeschluessel"])
+        st.session_state["ranking_signature"] = ranking_signature
 
     map_col, ranking_col = st.columns([2.2, 1])
     with map_col:
-        st.subheader("NRW-Rankingkarte")
-        deck = create_map(ranking)
-        if deck:
-            st.pydeck_chart(deck, use_container_width=True)
-        else:
-            st.info("Karte kann nicht angezeigt werden, weil Koordinaten fehlen.")
+        st.subheader("Top-10-Karte NRW")
+        st.caption("Die Karte zeigt nur die aktuell besten 10 Kommunen. Anklicken setzt die Detailansicht unten.")
+        map_event = st.plotly_chart(
+            create_top10_map(top10),
+            use_container_width=True,
+            key="top10_map",
+            on_select="rerun",
+            selection_mode="points",
+            config={"scrollZoom": False, "displayModeBar": False, "doubleClick": False},
+        )
+        selected_from_map = _extract_selected_city_from_plotly(map_event)
+        if selected_from_map:
+            st.session_state["selected_city"] = selected_from_map
 
     with ranking_col:
         st.subheader("Top 10 Kommunen")
-        for _, row in ranking.head(10).iterrows():
-            st.metric(
-                label=f"{int(row['ranking'])}. {row['kommune']}",
-                value=f"{row['gesamtscore']:.1f}",
-                help=f"Scoreklasse: {row['scoreklasse']}",
-            )
+        for _, row in top10.iterrows():
+            button_label = f"{int(row['ranking'])}. {row['kommune']} - {row['gesamtscore']:.1f}"
+            if st.button(button_label, key=f"select_{row['gemeindeschluessel']}", use_container_width=True):
+                st.session_state["selected_city"] = str(row["gemeindeschluessel"])
 
-    selected_city = st.selectbox(
-        "Kommune fuer Details auswaehlen",
-        options=ranking["gemeindeschluessel"].tolist(),
-        format_func=lambda city_id: ranking.loc[ranking["gemeindeschluessel"] == city_id, "kommune"].iloc[0],
-    )
+    selected_city = st.session_state.get("selected_city", str(top10.iloc[0]["gemeindeschluessel"]))
+    with st.expander("Andere Kommune suchen"):
+        selected_city = st.selectbox(
+            "Kommune",
+            options=ranking["gemeindeschluessel"].tolist(),
+            index=ranking["gemeindeschluessel"].tolist().index(selected_city)
+            if selected_city in ranking["gemeindeschluessel"].tolist()
+            else 0,
+            format_func=lambda city_id: ranking.loc[ranking["gemeindeschluessel"] == city_id, "kommune"].iloc[0],
+        )
+        st.session_state["selected_city"] = selected_city
+
     selected_row = ranking[ranking["gemeindeschluessel"] == selected_city].iloc[0]
-    city_dimensions = dimension_scores[dimension_scores["gemeindeschluessel"] == selected_city].copy()
+    city_dimensions = own_dimension_scores[own_dimension_scores["gemeindeschluessel"] == selected_city].copy()
+    city_indicator_values = _city_absolute_values(indicator_scores, selected_city)
 
     st.header(str(selected_row["kommune"]))
     metrics = st.columns(4)
-    metrics[0].metric("Ranking", int(selected_row["ranking"]))
-    metrics[1].metric("Gesamtscore", f"{selected_row['gesamtscore']:.1f} / 100")
-    metrics[2].metric("Genutzte Dimensionen", int(selected_row["anzahl_genutzte_dimensionen"]))
-    metrics[3].metric("Einwohnerzahl", f"{int(selected_row['einwohnerzahl']):,}".replace(",", ".") if pd.notna(selected_row["einwohnerzahl"]) else "n/a")
+    metrics[0].metric("Ranking nach Praeferenzen", int(selected_row["ranking"]))
+    metrics[1].metric("Personalisierter Score", f"{selected_row['gesamtscore']:.1f} / 100")
+    metrics[2].metric("Einwohnerzahl", _format_population(selected_row["einwohnerzahl"]))
+    metrics[3].metric("Basiskennzahlen", len(city_indicator_values))
 
     score_col, radar_col = st.columns([1.25, 1])
     with score_col:
-        st.subheader("Separate Scores der Kommune")
+        st.subheader("Feste Scores der Kommune")
+        st.caption("Diese Scores stammen aus den Basisdaten und aendern sich nicht durch deine Praeferenzen.")
         st.plotly_chart(dimension_bar_chart(city_dimensions), use_container_width=True)
 
     with radar_col:
         st.subheader("Vergleich zum NRW-Durchschnitt")
-        st.plotly_chart(radar_chart(city_dimensions, dimension_scores), use_container_width=True)
+        st.caption("Der NRW-Durchschnitt basiert auf den festen kommunalen Basis-Scores.")
+        st.plotly_chart(radar_chart(city_dimensions, own_dimension_scores), use_container_width=True)
 
-    st.subheader("Absolute Basisdaten der ausgewaehlten Kommune")
-    st.caption("Diese Tabelle zeigt die Rohwerte, aus denen die Scores berechnet werden.")
-    st.dataframe(_city_absolute_values(indicator_scores, selected_city), use_container_width=True, hide_index=True)
+    st.subheader("Basisdaten der ausgewaehlten Kommune")
+    st.caption("Diese Tabelle zeigt die konkreten Kennzahlen, aus denen die festen Scores berechnet werden.")
+    st.dataframe(city_indicator_values, use_container_width=True, hide_index=True)
 
     with st.expander("Berechnungslogik kurz erklaert"):
         st.markdown(
@@ -168,8 +240,10 @@ def main() -> None:
             2. Wenn ein niedriger Rohwert besser ist, wird die Skala umgedreht.
             3. Der Score wird mit dem Datenqualitaetsfaktor multipliziert.
             4. Die Indikatoren einer Dimension werden je Kommune gemittelt.
-            5. Optional wird ein gewichteter Nachbarschaftsscore beigemischt.
-            6. Die Praeferenzen von 1 bis 10 gewichten die Dimensionen zum Gesamtscore.
+            5. Fuer das Ranking werden fehlende Dimensionswerte neutral mit dem NRW-Durchschnitt ergaenzt.
+            6. Optional wird fuer das Ranking ein gewichteter Nachbarschaftsscore beigemischt.
+            7. Die Praeferenzen von 1 bis 10 gewichten die Dimensionen zum personalisierten Gesamtscore.
+            8. Die Detailansicht zeigt feste Basiswerte und feste kommunale Scores, nicht die Praeferenzgewichtung.
             """
         )
 
