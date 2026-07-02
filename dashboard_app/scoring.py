@@ -22,6 +22,74 @@ import pandas as pd
 from dashboard_app import config
 
 
+SITE_RATE_THRESHOLDS = {
+    "anzahl_schulen": 8,
+    "anzahl_kitas": 8,
+    "anzahl_hochschulen": 1,
+    "anzahl_forschungseinrichtungen": 2,
+    "anzahl_krankenhaeuser": 1,
+    "anzahl_arztpraxen": 5,
+    "fachrichtungen_anzahl": 4,
+    "supermaerkte_anzahl": 8,
+    "haltestellen_anzahl": 20,
+    "haltestellen_gtfs_anzahl": 20,
+    "haltestellen_osm_anzahl": 20,
+    "bahnhoefe_anzahl": 1,
+}
+
+
+def _rate_factor(unit: str | None) -> float | None:
+    text = str(unit or "")
+    if "100.000 Einwohner" in text:
+        return 100000.0
+    if "10.000 Einwohner" in text:
+        return 10000.0
+    if "1.000 Einwohner" in text:
+        return 1000.0
+    return None
+
+
+def _population_column(frame: pd.DataFrame) -> str | None:
+    for column in ["einwohnerzahl", "einwohnerzahl_2024"]:
+        if column in frame.columns:
+            return column
+    return None
+
+
+def _apply_absolute_availability_adjustment(scored: pd.DataFrame) -> pd.DataFrame:
+    """Daempft reine Pro-Kopf-Vorteile bei Standortindikatoren.
+
+    Kleine Kommunen koennen bei Pro-Kopf-Raten mit wenigen Standorten sehr hohe
+    Werte erreichen. Fuer Standortindikatoren mischen wir deshalb eine einfache
+    absolute Verfuegbarkeit ein. Vier Supermaerkte bleiben gut, zaehlen aber
+    nicht wie ein breites urbanes Angebot.
+    """
+
+    population_col = _population_column(scored)
+    if not population_col:
+        return scored
+
+    adjusted = scored.copy()
+    population = pd.to_numeric(adjusted[population_col], errors="coerce")
+    raw = pd.to_numeric(adjusted["rohwert_numeric"], errors="coerce")
+
+    for indicator_code, threshold in SITE_RATE_THRESHOLDS.items():
+        indicator_mask = adjusted["indikator_code"].eq(indicator_code)
+        if not indicator_mask.any():
+            continue
+        factor = adjusted.loc[indicator_mask, "einheit"].map(_rate_factor)
+        valid = indicator_mask & factor.notna() & population.notna() & raw.notna()
+        if not valid.any():
+            continue
+        absolute_estimate = raw.loc[valid] * population.loc[valid] / factor.loc[valid]
+        availability = (absolute_estimate / threshold).clip(lower=0, upper=1)
+        adjustment = 0.4 + 0.6 * availability
+        adjusted.loc[valid, "score_indikator_roh"] = (
+            1 + (pd.to_numeric(adjusted.loc[valid, "score_indikator_roh"], errors="coerce") - 1) * adjustment
+        )
+    return adjusted
+
+
 def score_class(score: float | int | None) -> str:
     """Ordnet einen 0-100-Score einer leicht lesbaren Klasse zu."""
 
@@ -56,10 +124,21 @@ def _normalize_indicator(group: pd.DataFrame) -> pd.Series:
 
     lower = values.quantile(0.05)
     upper = values.quantile(0.95)
-    if pd.isna(lower) or pd.isna(upper) or lower == upper:
+    if pd.isna(lower) or pd.isna(upper):
         return pd.Series(pd.NA, index=group.index, dtype="Float64")
 
-    normalized = ((values - lower) / (upper - lower) * 100).clip(lower=0, upper=100)
+    if lower == upper:
+        minimum = values.min()
+        maximum = values.max()
+        if pd.isna(minimum) or pd.isna(maximum) or minimum == maximum:
+            normalized = pd.Series(50.0, index=group.index, dtype="Float64")
+        else:
+            # Viele Ersatzwerte koennen die Quantile auf denselben Median ziehen.
+            # Dann nutzen wir fuer die wenigen echten Unterschiede Min/Max statt
+            # den Indikator komplett leer laufen zu lassen.
+            normalized = ((values - minimum) / (maximum - minimum) * 100).clip(lower=0, upper=100)
+    else:
+        normalized = ((values - lower) / (upper - lower) * 100).clip(lower=0, upper=100)
 
     # Bei manchen Indikatoren ist ein hoher Wert schlecht, z.B.
     # Arbeitslosenquote. Dann drehen wir die Skala um.
@@ -100,6 +179,7 @@ def compute_indicator_scores(values: pd.DataFrame, catalog: pd.DataFrame) -> pd.
         .apply(_normalize_indicator, include_groups=False)
     )
     scored["score_indikator_roh"] = pd.to_numeric(scored["score_indikator_roh"], errors="coerce")
+    scored = _apply_absolute_availability_adjustment(scored)
 
     # Qualitaetsfaktor bedeutet: direkte kommunale Werte zaehlen voll,
     # abgeleitete oder vererbte Kontextwerte zaehlen vorsichtiger.
@@ -117,10 +197,13 @@ def compute_dimension_scores(indicator_scores: pd.DataFrame) -> pd.DataFrame:
 
     usable = indicator_scores.dropna(subset=["score_indikator_qualitaet"]).copy()
     grouped = usable.groupby(["gemeindeschluessel", "kommune", "kreis_region", "dimension"], as_index=False).agg(
-        dimensionsscore=("score_indikator_qualitaet", "mean"),
+        score_summe=("score_indikator_qualitaet", "sum"),
+        qualitaet_summe=("qualitaetsfaktor", "sum"),
         anzahl_indikatoren=("indikator_code", "nunique"),
         durchschnitt_qualitaet=("qualitaetsfaktor", "mean"),
     )
+    grouped["dimensionsscore"] = grouped["score_summe"] / grouped["qualitaet_summe"]
+    grouped = grouped.drop(columns=["score_summe", "qualitaet_summe"])
     grouped["dimensionsscore"] = grouped["dimensionsscore"].round(2)
     grouped["durchschnitt_qualitaet"] = grouped["durchschnitt_qualitaet"].round(2)
     return grouped
@@ -177,10 +260,10 @@ def compute_overall_scores(dimension_scores: pd.DataFrame, preferences: dict[str
     - 1 = Faktor ist wenig wichtig
     - 10 = Faktor ist sehr wichtig
 
-    Mathematisch ist es ein gewichteter Durchschnitt:
-    Summe(Dimensionsscore * Praeferenz) / Summe(Praeferenzen)
-    Fehlende Dimensionswerte werden ignoriert, damit fehlende Daten nicht als
-    Nullpunkte missverstanden werden.
+    Mathematisch ist es ein gewichteter Durchschnitt. Die Nutzerpraeferenz wird
+    zusaetzlich mit der Datenqualitaet der Dimension multipliziert. Direkte
+    Kommunalwerte koennen dadurch voll wirken, Kreis-/NRW-Ersatzwerte und andere
+    Kontextwerte dagegen nur abgeschwaecht.
     """
 
     rows = []
@@ -191,8 +274,15 @@ def compute_overall_scores(dimension_scores: pd.DataFrame, preferences: dict[str
 
         for _, row in group.iterrows():
             dimension = row["dimension"]
-            weight = int(preferences.get(dimension, 1))
+            base_weight = int(preferences.get(dimension, 1))
             score = row["dimensionsscore"]
+            quality = pd.to_numeric(row.get("durchschnitt_qualitaet", 1.0), errors="coerce")
+            if pd.isna(quality):
+                quality = 1.0
+            if bool(row.get("wert_ist_nrw_durchschnitt", False)) and quality <= 0:
+                quality = 0.2
+            quality = min(max(float(quality), 0.0), 1.0)
+            weight = base_weight * quality
             if pd.isna(score) or weight <= 0:
                 continue
             weighted_sum += float(score) * weight
@@ -209,6 +299,7 @@ def compute_overall_scores(dimension_scores: pd.DataFrame, preferences: dict[str
                 "gesamtscore": round(final_score, 2) if pd.notna(final_score) else pd.NA,
                 "genutzte_dimensionen": ", ".join(sorted(used_dimensions)),
                 "anzahl_genutzte_dimensionen": len(used_dimensions),
+                "effektive_gewichtssumme": round(weight_sum, 2),
             }
         )
 

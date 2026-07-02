@@ -22,6 +22,7 @@ COMMUNE_FILE = DATA_DIR / "dashboard_kommunen_final_v2.csv"
 COMMUNE_COORDINATE_FILE = DATA_DIR / "dashboard_kommunen_final_mit_nachbarschaft.csv"
 COMMUNE_BASE_FILE = DATA_DIR / "kommunen_basisdaten_2024.csv"
 NEIGHBOR_DISTANCE_FILE = DATA_DIR / "kommune_nachbarschaft_distanzen.csv"
+SUBSCRIPTION_PLANS_FILE = DATA_DIR / "subscription_plans.csv"
 
 
 # Diese Dimensionen duerfen im Dashboard als Ranking-Faktoren erscheinen.

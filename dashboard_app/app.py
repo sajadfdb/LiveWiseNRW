@@ -12,6 +12,8 @@ Die fachliche Berechnung selbst steht in `scoring.py` und `neighborhood.py`.
 
 from __future__ import annotations
 
+import re
+
 import pandas as pd
 import streamlit as st
 
@@ -21,6 +23,7 @@ from dashboard_app.data_loader import (
     load_indicator_catalog,
     load_indicator_values,
     load_neighbor_distances,
+    load_subscription_plans,
 )
 from dashboard_app.neighborhood import blend_own_and_neighbor_scores, compute_neighbor_dimension_scores
 from dashboard_app.scoring import (
@@ -30,6 +33,122 @@ from dashboard_app.scoring import (
     compute_overall_scores,
 )
 from dashboard_app.visualizations import create_top10_map, dimension_bar_chart, radar_chart
+
+
+ROLE_DEFAULTS = {
+    "Standard": {},
+    "Familie": {
+        "Bildung": 10,
+        "Gesundheit": 8,
+        "Wohnen": 8,
+        "Versorgung": 7,
+        "Sicherheit": 7,
+        "Mobilität": 6,
+        "Umwelt": 5,
+        "Arbeit": 4,
+        "Digitalisierung": 3,
+        "Demografie/Integration": 3,
+    },
+    "Studierende/Berufseinsteiger": {
+        "Arbeit": 9,
+        "Wohnen": 8,
+        "Mobilität": 8,
+        "Digitalisierung": 6,
+        "Versorgung": 5,
+        "Bildung": 5,
+        "Gesundheit": 4,
+        "Sicherheit": 4,
+        "Umwelt": 3,
+        "Demografie/Integration": 2,
+    },
+    "Senioren": {
+        "Gesundheit": 10,
+        "Versorgung": 8,
+        "Sicherheit": 8,
+        "Mobilität": 7,
+        "Wohnen": 6,
+        "Umwelt": 5,
+        "Digitalisierung": 3,
+        "Bildung": 2,
+        "Arbeit": 1,
+        "Demografie/Integration": 2,
+    },
+    "Preisbewusst": {
+        "Wohnen": 10,
+        "Arbeit": 7,
+        "Versorgung": 7,
+        "Mobilität": 6,
+        "Digitalisierung": 4,
+        "Sicherheit": 4,
+        "Gesundheit": 4,
+        "Bildung": 3,
+        "Umwelt": 3,
+        "Demografie/Integration": 2,
+    },
+    "Gesundheitsfokus": {
+        "Gesundheit": 10,
+        "Versorgung": 8,
+        "Umwelt": 7,
+        "Mobilität": 6,
+        "Wohnen": 5,
+        "Sicherheit": 5,
+        "Digitalisierung": 3,
+        "Bildung": 3,
+        "Arbeit": 2,
+        "Demografie/Integration": 2,
+    },
+    "Beratungsinstitution": {
+        "Bildung": 7,
+        "Gesundheit": 7,
+        "Wohnen": 7,
+        "Arbeit": 7,
+        "Mobilität": 7,
+        "Versorgung": 6,
+        "Digitalisierung": 5,
+        "Sicherheit": 5,
+        "Umwelt": 5,
+        "Demografie/Integration": 4,
+    },
+}
+
+
+def _render_access_gate() -> None:
+    """Einfacher Zugangs- und Abo-Dialog fuer den Prototyp."""
+
+    if st.session_state.get("access_granted"):
+        return
+
+    st.title("LiveWise NRW")
+    st.caption("Zugang")
+    plans = load_subscription_plans()
+    advisory_plans = plans[plans["target_user_type"].eq("advisory_institution")]
+
+    with st.form("access_form"):
+        account_name = st.text_input("Name oder Institution")
+        usage_type = st.radio("Nutzung", ["Privatperson", "Beratungsinstitution"], horizontal=True)
+        selected_role = st.selectbox("Rolle", list(ROLE_DEFAULTS))
+        selected_plan = "Private Demo"
+        subscription_active = True
+        if usage_type == "Beratungsinstitution":
+            options = advisory_plans["plan_name"].tolist() or ["Beratungsabo Basis"]
+            selected_plan = st.selectbox("Abonnement", options)
+            subscription_active = st.checkbox("Abonnement aktiv")
+        submitted = st.form_submit_button("Anmelden")
+
+    if submitted:
+        if not account_name.strip():
+            st.error("Bitte Name oder Institution angeben.")
+        elif usage_type == "Beratungsinstitution" and not subscription_active:
+            st.error("Beratungsinstitutionen benoetigen ein aktives Abonnement.")
+        else:
+            st.session_state["access_granted"] = True
+            st.session_state["account_name"] = account_name.strip()
+            st.session_state["usage_type"] = usage_type
+            st.session_state["selected_role"] = selected_role
+            st.session_state["subscription_plan"] = selected_plan
+            st.rerun()
+
+    st.stop()
 
 
 DETAIL_CHART_CONFIG = {
@@ -66,15 +185,16 @@ def build_base_scores() -> tuple[pd.DataFrame, pd.DataFrame]:
     return indicator_scores, dimension_scores
 
 
-def _collect_preferences(dimensions: list[str]) -> dict[str, int]:
+def _collect_preferences(dimensions: list[str], defaults: dict[str, int] | None = None) -> dict[str, int]:
     """Zeigt links die Praeferenz-Slider von 1 bis 10."""
 
     preferences = {}
     st.sidebar.header("Präferenzen")
     st.sidebar.caption("1 = wenig wichtig, 10 = sehr wichtig.")
 
+    defaults = defaults or config.DEFAULT_PREFERENCES
     for dimension in dimensions:
-        default = config.DEFAULT_PREFERENCES.get(dimension, 5)
+        default = defaults.get(dimension, config.DEFAULT_PREFERENCES.get(dimension, 5))
         preferences[dimension] = st.sidebar.slider(
             dimension,
             min_value=1,
@@ -86,8 +206,56 @@ def _collect_preferences(dimensions: list[str]) -> dict[str, int]:
     return preferences
 
 
-def _city_absolute_values(indicator_scores: pd.DataFrame, city_id: str) -> pd.DataFrame:
-    """Bereitet die absoluten Basiswerte fuer die Detailtabelle auf."""
+def _rate_factor(unit: str | None) -> float | None:
+    """Erkennt Bezugsraten wie 'je 10.000 Einwohner'."""
+
+    match = re.search(r"je\s+([0-9][0-9. ]*)\s*Einwohner", str(unit or ""), flags=re.IGNORECASE)
+    if not match:
+        return None
+    return float(match.group(1).replace(".", "").replace(" ", ""))
+
+
+def _format_indicator_value(value: float | int | None, unit: str | None) -> str:
+    """Formatiert Rohwerte lesbar, damit Raten nicht wie absolute Mengen wirken."""
+
+    numeric = pd.to_numeric(value, errors="coerce")
+    if pd.isna(numeric):
+        return "nicht vorhanden"
+    if _rate_factor(unit):
+        return f"{float(numeric):.2f}".replace(".", ",")
+    if abs(float(numeric)) >= 100:
+        return f"{float(numeric):,.0f}".replace(",", ".")
+    return f"{float(numeric):.2f}".replace(".", ",")
+
+
+def _absolute_hint(indicator_name: str, value: float | int | None, unit: str | None, population: float | int | None) -> str:
+    """Rechnet normierte Kennzahlen grob zurueck, wenn eine Einwohnerzahl vorliegt."""
+
+    factor = _rate_factor(unit)
+    numeric = pd.to_numeric(value, errors="coerce")
+    pop = pd.to_numeric(population, errors="coerce")
+    if not factor or pd.isna(numeric) or pd.isna(pop) or pop <= 0:
+        return ""
+
+    estimate = float(numeric) * float(pop) / factor
+    name = str(indicator_name).lower()
+    if any(term in name for term in ["supermarkt", "supermärkt", "schule", "kita", "hochschule", "krankenhaus", "arztpraxis", "bahnhof", "haltestelle"]):
+        label = "Standorte"
+    elif "platz" in name or "plätze" in name:
+        label = "Plaetze"
+    elif "haushalt" in name:
+        label = "Haushalte"
+    else:
+        label = "absolute Basisgroesse"
+    return f"entspricht ca. {estimate:,.0f} {label}".replace(",", ".")
+
+
+def _city_absolute_values(
+    indicator_scores: pd.DataFrame,
+    city_id: str,
+    population: float | int | None = None,
+) -> pd.DataFrame:
+    """Bereitet die Basiswerte fuer die Detailtabelle auf."""
 
     city_values = indicator_scores[indicator_scores["gemeindeschluessel"] == city_id].copy()
     city_values["score_indikator_roh"] = pd.to_numeric(city_values["score_indikator_roh"], errors="coerce").round(1)
@@ -100,16 +268,29 @@ def _city_absolute_values(indicator_scores: pd.DataFrame, city_id: str) -> pd.Da
             "rohwert_numeric",
             "einheit",
             "score_indikator_roh",
+            "methodenklasse",
+            "datenqualitaetsstatus",
         ]
     ].rename(
         columns={
             "dimension": "Bereich",
             "indikator_name": "Kennzahl",
-            "rohwert_numeric": "Wert",
+            "rohwert_numeric": "Wert numerisch",
             "einheit": "Einheit",
             "score_indikator_roh": "Score aus Wert",
+            "methodenklasse": "Datenbasis",
+            "datenqualitaetsstatus": "Qualitaet",
         }
     )
+    result["Wert"] = result.apply(
+        lambda row: _format_indicator_value(row["Wert numerisch"], row["Einheit"]),
+        axis=1,
+    )
+    result["Einordnung"] = result.apply(
+        lambda row: _absolute_hint(row["Kennzahl"], row["Wert numerisch"], row["Einheit"], population),
+        axis=1,
+    )
+    result = result[["Bereich", "Kennzahl", "Wert", "Einheit", "Einordnung", "Score aus Wert", "Datenbasis", "Qualitaet"]]
     return result.sort_values(["Bereich", "Kennzahl"])
 
 
@@ -186,6 +367,8 @@ def _extract_selected_city_from_plotly(event) -> str | None:
 def main() -> None:
     st.set_page_config(page_title="LiveWise NRW", page_icon="LW", layout="wide")
 
+    _render_access_gate()
+
     st.title("LiveWise NRW")
     st.caption("Dashboard-Prototyp: Wähle deine persönlichen Präferenzen und erlebe die personalisierte Entscheidungsunterstützung.")
 
@@ -193,7 +376,20 @@ def main() -> None:
     dimensions = sorted(own_dimension_scores["dimension"].unique())
     communes = load_communes()
 
-    preferences = _collect_preferences(dimensions)
+    with st.sidebar:
+        st.header("Zugang")
+        st.write(st.session_state.get("account_name", ""))
+        st.write(st.session_state.get("usage_type", ""))
+        if st.session_state.get("usage_type") == "Beratungsinstitution":
+            st.write(st.session_state.get("subscription_plan", ""))
+        if st.button("Abmelden"):
+            for key in ["access_granted", "account_name", "usage_type", "selected_role", "subscription_plan"]:
+                st.session_state.pop(key, None)
+            st.rerun()
+        st.divider()
+    role_defaults = ROLE_DEFAULTS.get(st.session_state.get("selected_role", "Standard"), {})
+    preference_defaults = {**config.DEFAULT_PREFERENCES, **role_defaults}
+    preferences = _collect_preferences(dimensions, preference_defaults)
     use_neighbors = st.sidebar.checkbox("Nachbarschaftseinfluss berücksichtigen", value=True)
     neighbor_influence = st.sidebar.slider(
         "Stärke des Nachbarschaftseinflusses",
@@ -268,7 +464,7 @@ def main() -> None:
 
     selected_row = ranking[ranking["gemeindeschluessel"] == selected_city].iloc[0]
     city_dimensions = own_dimension_scores[own_dimension_scores["gemeindeschluessel"] == selected_city].copy()
-    city_indicator_values = _city_absolute_values(indicator_scores, selected_city)
+    city_indicator_values = _city_absolute_values(indicator_scores, selected_city, selected_row.get("einwohnerzahl"))
     city_dimension_facts = _city_dimension_facts(selected_city, city_dimensions, own_dimension_scores, dimensions)
 
     st.header(str(selected_row["kommune"]))
@@ -303,7 +499,7 @@ def main() -> None:
         )
 
     st.subheader("Basisdaten der ausgewählten Kommune")
-    st.caption("Diese Tabelle zeigt die konkreten Kennzahlen, aus denen vorhandene Scores berechnet werden.")
+    st.caption("Diese Tabelle zeigt die konkreten Kennzahlen. Kreis-/NRW-Ersatzwerte sind als solche markiert und werden in der Scorelogik abgeschwaecht.")
     st.dataframe(city_indicator_values, use_container_width=True, hide_index=True)
 
     with st.expander("Berechnungslogik kurz erklärt"):

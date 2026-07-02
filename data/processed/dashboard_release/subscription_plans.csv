@@ -1,0 +1,5 @@
+plan_id,plan_name,target_user_type,monthly_price_eur,included_seats,requires_subscription,description
+private_demo,Private Demo,private,0,1,0,Kostenfreie Projektdemo fuer private Orientierung und Praesentation.
+advisory_basic,Beratungsabo Basis,advisory_institution,49,3,1,Einstiegspaket fuer Beratungsinstitutionen mit mehreren Beratenden.
+advisory_team,Beratungsabo Team,advisory_institution,149,10,1,Team-Paket fuer regelmaessige Beratungsnutzung und Organisationszugang.
+campus_demo,Campus-/Projekt-Demo,education_demo,0,30,0,"Nicht-kommerzieller Demo-Zugang fuer Lehre, Abgabe und Projektpraesentation."

@@ -1,144 +1,55 @@
 {
-  "rows": 9549,
+  "rows": 13068,
   "municipalities": 396,
   "indicators": 33,
+  "imputed_rows": 3479,
   "sources": {
-    "V1": {
-      "rows": 6025
-    },
-    "DS1": {
-      "rows": 379,
-      "aus_v1_basis": true
-    },
-    "DS10": {
-      "rows": 714,
-      "aus_v1_basis": true
-    },
-    "DS13": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS14": {
-      "rows": 156,
-      "aus_v1_basis": true
-    },
-    "DS15": {
-      "rows": 22,
-      "aus_v1_basis": true
-    },
-    "DS16b": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS17": {
-      "rows": 792,
-      "aus_v1_basis": true
-    },
-    "DS18": {
-      "rows": 357,
-      "aus_v1_basis": true
-    },
-    "DS20": {
-      "rows": 357,
-      "aus_v1_basis": true
-    },
-    "DS2b": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS3b": {
-      "rows": 1188,
-      "aus_v1_basis": true
-    },
-    "DS4b": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS5": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS7": {
-      "rows": 2,
-      "aus_v1_basis": true
-    },
-    "DS8": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS9b": {
-      "rows": 396,
-      "aus_v1_basis": true
-    },
-    "DS6": {
-      "landeskontext_uebersprungen": 1,
-      "nicht_zuordenbar": 12,
-      "miete_brutto_kalt_eur_qm": 43,
-      "miete_brutto_kalt_eur_monat": 43,
-      "rows": 86
-    },
-    "DS8b": {
-      "kommunen_mit_wert": 8,
-      "nicht_zuordenbar": 23,
-      "rows": 8
-    },
-    "DS9": {
-      "kommunen_mit_wert": 6,
-      "nicht_zuordenbar": 86334,
-      "rows": 4
-    },
-    "DS9c": {
-      "kommunen_mit_wert": 256,
-      "nicht_zuordenbar": 68292,
-      "rows": 230
-    },
-    "DS11": {
-      "vererbte_kommunen": 396,
-      "rows": 788
-    },
-    "DS12": {
-      "vererbte_kommunen": 396,
-      "rows": 788
-    },
-    "DS19": {
-      "region_land_uebersprungen": 6,
-      "kommunen_mit_wert": 396,
-      "nicht_zuordenbar": 6,
-      "rows": 394
-    },
-    "DS21": {
-      "region_land_uebersprungen": 6,
-      "direkt": 355,
-      "nicht_zuordenbar": 15,
-      "vererbt": 39,
-      "rows": 394
-    },
-    "DS22": {
-      "luft_no2_mittelwert_station": 26,
-      "luft_pm10_mittelwert_station": 25,
-      "gemappte_stationen": 36,
-      "nicht_gemappte_stationen": 27,
-      "rows": 51
-    },
-    "DS23": {
-      "kommunen_mit_wert": 396,
-      "werte_aggregiert": 61914,
-      "rows": 396
-    },
-    "DS24": {
-      "kommunen_mit_wert": 385,
-      "werte_aggregiert": 19368,
-      "rows": 385
-    }
+    "DS1": 379,
+    "DS1 + dokumentierter Ersatzwert": 17,
+    "DS11": 792,
+    "DS12": 792,
+    "DS13": 396,
+    "DS14": 156,
+    "DS14 + dokumentierter Ersatzwert": 240,
+    "DS15": 22,
+    "DS15 + dokumentierter Ersatzwert": 374,
+    "DS16b": 396,
+    "DS17": 792,
+    "DS18+DS10": 357,
+    "DS18+DS10 + dokumentierter Ersatzwert": 39,
+    "DS19": 396,
+    "DS20+DS10": 357,
+    "DS20+DS10 + dokumentierter Ersatzwert": 39,
+    "DS21": 396,
+    "DS22": 51,
+    "DS22 + dokumentierter Ersatzwert": 741,
+    "DS23": 396,
+    "DS24": 385,
+    "DS24 + dokumentierter Ersatzwert": 11,
+    "DS2b": 396,
+    "DS3b": 1188,
+    "DS4b": 396,
+    "DS5": 396,
+    "DS6": 86,
+    "DS6 + dokumentierter Ersatzwert": 706,
+    "DS7": 2,
+    "DS7 + dokumentierter Ersatzwert": 394,
+    "DS8": 396,
+    "DS8b": 8,
+    "DS8b + dokumentierter Ersatzwert": 388,
+    "DS9": 6,
+    "DS9 + dokumentierter Ersatzwert": 390,
+    "DS9b": 396,
+    "DS9c": 256,
+    "DS9c + dokumentierter Ersatzwert": 140
   },
   "quality_factors": {
-    "Kommune_direkt": 1.0,
     "Kommune_abgeleitet": 0.8,
+    "Kommune_direkt": 1.0,
+    "Kreis_Ersatzwert": 0.45,
     "Kreis_vererbt": 0.6,
-    "Region_vererbt": 0.6,
+    "NRW_Ersatzwert": 0.25,
     "Polizeibehoerde_vererbt": 0.5,
-    "Station_abgeleitet": 0.5,
-    "Landeskontext": 0.4,
-    "nicht_zuordenbar": 0.0
+    "Station_abgeleitet": 0.5
   }
 }
