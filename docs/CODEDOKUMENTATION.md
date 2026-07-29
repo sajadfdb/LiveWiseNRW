@@ -39,7 +39,7 @@ ausgefuehrt werden.
 Basisdaten je Kommune und Indikator
         |
         v
-Rohwerte je Indikator auf 0-100 normieren
+Rohwerte je Indikator auf 1-100 normieren
         |
         v
 Datenqualitaetsfaktor anwenden
@@ -58,6 +58,9 @@ Nutzerpraeferenzen 1-10 anwenden
         |
         v
 Gesamtscore und Ranking anzeigen
+        |
+        v
+Optional: Ranking nach Kommunengroesse filtern
 ```
 
 ## 4. Praeferenzen links im Dashboard
@@ -91,9 +94,11 @@ Jeder Indikator wird separat betrachtet. Beispiel:
 Die App vergleicht immer nur gleiche Indikatoren miteinander. Eine
 Arbeitslosenquote wird also nicht mit Schulwerten verglichen.
 
-### 5.1 Normierung auf 0 bis 100
+### 5.1 Normierung auf 1 bis 100
 
-Die Rohwerte werden auf eine Skala von 0 bis 100 gebracht.
+Die Rohwerte werden zunaechst rechnerisch auf 0 bis 100 normiert und fuer die
+Darstellung anschliessend auf 1 bis 100 abgebildet. So bleibt ein schlechtester
+Randwert klar von einem fehlenden Wert unterscheidbar.
 
 Die Formel ist:
 
@@ -108,6 +113,12 @@ Warum?
 
 Einzelne extreme Ausreisser sollen nicht die ganze Skala verzerren. Dadurch wird
 die Bewertung stabiler und besser erklaerbar.
+
+Wenn mindestens die Haelfte der Kommunen exakt denselben Wert besitzt, nutzt
+die App stattdessen Minimum und Maximum. Das betrifft vor allem dominante
+Ersatz- oder Kontextwerte. So wird verhindert, dass ein haeufiger Platzhalter
+automatisch die Hoechstpunktzahl erhaelt und leicht abweichende echte Messwerte
+an den unteren Skalenrand gedrueckt werden.
 
 ### 5.2 Richtung des Indikators
 
@@ -277,6 +288,13 @@ Gesamtscore = (80*10 + 50*5) / (10+5) = 70
 
 Karte und Top-10-Liste verwenden diesen personalisierten Gesamtscore.
 
+### 9.1 Kommunengroessenfilter
+
+Die Seitenleiste kann das Ranking auf Grossstaedte, Mittelstaedte oder kleinere
+Kommunen begrenzen. Der Filter veraendert keine Indikator-, Dimensions- oder
+Gesamtscores. Er grenzt nur die Vergleichsgruppe anhand der Einwohnerzahl ein
+und vergibt die Rangnummern innerhalb dieser Gruppe neu.
+
 ## 10. Detailansicht einer Kommune
 
 Wenn unten im Dashboard eine Kommune ausgewaehlt wird, zeigt die App:
@@ -309,7 +327,8 @@ die Detailansicht auf diese Kommune.
 
 Der Prototyp ist bewusst einfach gehalten.
 
-- Die App ist lokal und hat noch keine Benutzerkonten.
+- Die App ist lokal und hat keine persistente Authentifizierung oder
+  Benutzerverwaltung.
 - Die Daten werden aus CSV-Dateien gelesen.
 - Die Nachbarschaftslogik nutzt Luftlinie statt Fahrzeit.
 - Einige Dimensionen sind fachlich nur eingeschraenkt belastbar.

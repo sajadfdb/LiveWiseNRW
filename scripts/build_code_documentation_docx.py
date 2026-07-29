@@ -10,7 +10,6 @@ from __future__ import annotations
 from pathlib import Path
 
 from docx import Document
-from docx.enum.section import WD_SECTION
 from docx.enum.text import WD_ALIGN_PARAGRAPH
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
@@ -100,7 +99,7 @@ def add_title(doc: Document) -> None:
 
     meta = doc.add_paragraph()
     meta.add_run("Stand: ").bold = True
-    meta.add_run("24.06.2026 | Lokaler Streamlit-Prototyp | Datenbasis: Dashboard Release + Destatis GV-ISys 31.12.2024")
+    meta.add_run("29.07.2026 | Lokaler Streamlit-Prototyp | Datenbasis: Dashboard Release + Destatis GV-ISys 31.12.2024")
 
     note = doc.add_table(rows=1, cols=1)
     set_table_width(note)
@@ -123,10 +122,28 @@ def add_number(doc: Document, text: str) -> None:
     doc.add_paragraph(text, style="List Number")
 
 
+def keep_table_row_together(row) -> None:
+    """Verhindert, dass eine Tabellenzeile auf zwei Seiten geteilt wird."""
+
+    tr_pr = row._tr.get_or_add_trPr()
+    tr_pr.append(OxmlElement("w:cantSplit"))
+
+
+def repeat_table_header(row) -> None:
+    """Wiederholt die Kopfzeile, wenn eine Tabelle auf die Folgeseite laeuft."""
+
+    tr_pr = row._tr.get_or_add_trPr()
+    tbl_header = OxmlElement("w:tblHeader")
+    tbl_header.set(qn("w:val"), "true")
+    tr_pr.append(tbl_header)
+
+
 def add_table(doc: Document, headers: list[str], rows: list[list[str]], widths: list[int] | None = None) -> None:
     table = doc.add_table(rows=1, cols=len(headers))
     table.style = "Table Grid"
     set_table_width(table)
+    repeat_table_header(table.rows[0])
+    keep_table_row_together(table.rows[0])
     for idx, header in enumerate(headers):
         cell = table.rows[0].cells[idx]
         set_cell_shading(cell, LIGHT_BLUE)
@@ -139,10 +156,17 @@ def add_table(doc: Document, headers: list[str], rows: list[list[str]], widths: 
             cells[idx].text = value
             if widths:
                 set_cell_width(cells[idx], widths[idx])
+        keep_table_row_together(table.rows[-1])
 
 
 def build() -> None:
     doc = Document()
+    doc.core_properties.title = "LiveWise NRW: Code-, Daten- und Logikdokumentation"
+    doc.core_properties.subject = "Technische Dokumentation des Dashboard-Prototyps"
+    doc.core_properties.creator = ""
+    doc.core_properties.last_modified_by = ""
+    doc.core_properties.comments = ""
+    doc.core_properties.keywords = ""
     style_document(doc)
     add_title(doc)
 
@@ -169,6 +193,7 @@ def build() -> None:
             ["dashboard_app/config.py", "Zentrale Texte, Standardpraeferenzen, Pfade und Kategorie-Erklaerungen."],
             ["dashboard_app/data_loader.py", "Laedt CSV-Daten und bevorzugt die ergaenzten Einwohnerzahlen."],
             ["scripts/update_population_from_destatis.py", "Liest Destatis GV-ISys und ergaenzt Einwohnerzahlen 2024."],
+            ["tests/", "Automatisierte Tests fuer Daten-, Score- und Nachbarschaftslogik."],
             ["docs/CODEDOKUMENTATION.md", "Markdown-Dokumentation fuer schnelle Einsicht im Repository."],
             ["docs/LiveWiseNRW_Code_Dokumentation.docx", "Diese Word-Dokumentation."],
         ],
@@ -224,6 +249,7 @@ def build() -> None:
         "Fehlende Dimensionen werden fuer das Ranking neutral mit dem NRW-Durchschnitt ergaenzt.",
         "Optional wird ein Nachbarschaftsscore beigemischt.",
         "Die Nutzerpraeferenzen von 1 bis 10 erzeugen den personalisierten Gesamtscore.",
+        "Optional wird das Ranking nach Kommunengroesse gefiltert und innerhalb der Gruppe neu nummeriert.",
         "Die Top-10-Karte und die Rankingliste zeigen den personalisierten Score.",
         "Die Detailansicht zeigt feste Basisdaten und feste Scores.",
     ]:
@@ -241,6 +267,7 @@ def build() -> None:
         [
             ["Untere Grenze", "5%-Quantil des jeweiligen Indikators."],
             ["Obere Grenze", "95%-Quantil des jeweiligen Indikators."],
+            ["Dominanter Wert", "Wenn mindestens 50% der Kommunen denselben Wert besitzen, nutzt die App Minimum und Maximum."],
             ["Formel", "(Rohwert - untere Grenze) / (obere Grenze - untere Grenze) * 100."],
             ["Ausreisser", "Werte unter/ueber den Grenzen werden begrenzt."],
             ["Darstellung", "Die App verwendet 1 bis 100 statt 0 bis 100, damit ein schlechtester Randwert nicht wie 'nicht vorhanden' wirkt."],
@@ -306,6 +333,7 @@ def build() -> None:
 
     doc.add_heading("7. UI-Entscheidungen", level=1)
     add_bullet(doc, "Die Karte zeigt nur die Top 10, damit nicht alle 396 Kommunen gleichzeitig unuebersichtlich erscheinen.")
+    add_bullet(doc, "Der Kommunengroessenfilter grenzt nur die Vergleichsgruppe ein; die Scores selbst bleiben unveraendert.")
     add_bullet(doc, "Ein Klick auf einen Kartenpunkt oder Top-10-Eintrag setzt die Detailansicht.")
     add_bullet(doc, "Die Detailansicht zeigt feste Basisdaten, damit Nutzerinnen und Nutzer das Ranking nachvollziehen koennen.")
     add_bullet(doc, "Die zusaetzliche Dimensionsuebersicht im Basisdatenbereich wurde entfernt, weil die Kennzahlentabelle relevanter ist.")
@@ -327,6 +355,7 @@ def build() -> None:
             ["App starten", "streamlit run app.py"],
             ["macOS-Startskript", "./start_mac.sh"],
             ["Einwohnerzahlen aktualisieren", "python scripts/update_population_from_destatis.py"],
+            ["Tests ausfuehren", "python -m unittest discover -s tests -v"],
             ["Abhaengigkeiten installieren", "pip install -r requirements.txt"],
         ],
         [2800, 6560],

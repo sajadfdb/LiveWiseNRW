@@ -68,7 +68,7 @@ def dimension_bar_chart(city_dimensions: pd.DataFrame) -> go.Figure:
     fig.update_layout(
         height=max(320, len(plot_data) * 34),
         margin=dict(l=10, r=35, t=10, b=10),
-        xaxis=dict(title="Score 0-100", range=[0, 105]),
+        xaxis=dict(title="Score 1-100", range=[0, 105]),
         yaxis=dict(title=""),
         showlegend=False,
     )

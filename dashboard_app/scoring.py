@@ -6,7 +6,7 @@ keine Bewertungen der Staedte.
 
 Die Stadtbewertungen entstehen in drei Schritten:
 
-1. Rohwerte je Indikator werden auf eine 0-100-Skala normiert.
+1. Rohwerte je Indikator werden auf eine 1-100-Skala normiert.
 2. Indikator-Scores werden je Kommune zu Dimensionsscores zusammengefasst.
 3. Dimensionsscores werden mit den Nutzerpraeferenzen zu einem Gesamtscore
    kombiniert.
@@ -91,7 +91,7 @@ def _apply_absolute_availability_adjustment(scored: pd.DataFrame) -> pd.DataFram
 
 
 def score_class(score: float | int | None) -> str:
-    """Ordnet einen 0-100-Score einer leicht lesbaren Klasse zu."""
+    """Ordnet einen 1-100-Score einer leicht lesbaren Klasse zu."""
 
     if pd.isna(score):
         return "Sehr schwach"
@@ -107,7 +107,7 @@ def score_class(score: float | int | None) -> str:
 
 
 def _normalize_indicator(group: pd.DataFrame) -> pd.Series:
-    """Normiert die Rohwerte eines Indikators auf 0 bis 100.
+    """Normiert die Rohwerte eines Indikators auf 1 bis 100.
 
     Es werden immer nur Kommunen miteinander verglichen, die denselben
     Indikator haben. Eine Arbeitslosenquote wird also nicht mit Schulwerten
@@ -167,7 +167,7 @@ def compute_indicator_scores(values: pd.DataFrame, catalog: pd.DataFrame) -> pd.
     """Berechnet dynamische Indikator-Scores aus Rohwerten.
 
     Rueckgabe: urspruengliche Indikatorzeilen plus neu berechnete Spalten:
-    - `score_indikator_roh`: Rohwert auf 0-100-Skala
+    - `score_indikator_roh`: Rohwert auf 1-100-Skala
     - `score_indikator_qualitaet`: Rohscore mal Datenqualitaetsfaktor
     """
 

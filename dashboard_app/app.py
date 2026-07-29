@@ -531,7 +531,7 @@ def main() -> None:
     with st.expander("Berechnungslogik kurz erklärt"):
         st.markdown(
             """
-            1. Jeder Indikator wird aus seinem Rohwert neu auf eine Skala von 0 bis 100 normiert.
+            1. Jeder Indikator wird aus seinem Rohwert neu auf eine Skala von 1 bis 100 normiert.
             2. Wenn ein niedriger Rohwert besser ist, wird die Skala umgedreht.
             3. Der Score wird mit dem Datenqualitaetsfaktor multipliziert.
             4. Die Indikatoren einer Dimension werden je Kommune gemittelt.
