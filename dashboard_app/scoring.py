@@ -122,8 +122,18 @@ def _normalize_indicator(group: pd.DataFrame) -> pd.Series:
     if values.notna().sum() < 2:
         return pd.Series(pd.NA, index=group.index, dtype="Float64")
 
-    lower = values.quantile(0.05)
-    upper = values.quantile(0.95)
+    # Wenn ein einzelner Wert die Verteilung dominiert (typisch: viele Kommunen
+    # teilen denselben Ersatz- oder Kontextwert), liegen die 5%/95%-Quantile
+    # praktisch auf diesem Wert. Echte, nur leicht schlechtere Messwerte
+    # wuerden dann auf den unteren Rand gedrueckt, waehrend der Platzhalter die
+    # Hoechstpunktzahl bekommt. In diesem Fall ist Min/Max die fairere Skala.
+    dominant_share = values.value_counts(normalize=True).max()
+    if dominant_share >= 0.5:
+        lower = values.min()
+        upper = values.max()
+    else:
+        lower = values.quantile(0.05)
+        upper = values.quantile(0.95)
     if pd.isna(lower) or pd.isna(upper):
         return pd.Series(pd.NA, index=group.index, dtype="Float64")
 
