@@ -387,6 +387,16 @@ def main() -> None:
                 st.session_state.pop(key, None)
             st.rerun()
         st.divider()
+    size_filter = st.sidebar.selectbox(
+        "Kommunengröße",
+        [
+            "Alle Kommunen",
+            "Großstädte (ab 100.000)",
+            "Mittelstädte (20.000 bis 100.000)",
+            "Kleinere Kommunen (bis 20.000)",
+        ],
+        help="Grenzt Ranking, Karte und Detailauswahl auf eine Größenklasse ein. So vergleichen sich Großstädte mit Großstädten statt mit Kleinstädten.",
+    )
     role_defaults = ROLE_DEFAULTS.get(st.session_state.get("selected_role", "Standard"), {})
     preference_defaults = {**config.DEFAULT_PREFERENCES, **role_defaults}
     preferences = _collect_preferences(dimensions, preference_defaults)
@@ -420,9 +430,25 @@ def main() -> None:
         on="gemeindeschluessel",
         how="left",
     )
+
+    # Groessenfilter: Kommunen treten nur gegen Kommunen aehnlicher Groesse an.
+    # Die Scores bleiben unveraendert, nur die Vergleichsgruppe wird
+    # eingegrenzt und die Rangnummern innerhalb der Gruppe neu vergeben.
+    population = pd.to_numeric(ranking["einwohnerzahl"], errors="coerce")
+    if size_filter == "Großstädte (ab 100.000)":
+        ranking = ranking[population >= 100000].copy()
+    elif size_filter == "Mittelstädte (20.000 bis 100.000)":
+        ranking = ranking[(population >= 20000) & (population < 100000)].copy()
+    elif size_filter == "Kleinere Kommunen (bis 20.000)":
+        ranking = ranking[population < 20000].copy()
+    if ranking.empty:
+        st.warning("In dieser Größenklasse liegen keine Kommunen vor.")
+        st.stop()
+    ranking["ranking"] = ranking["gesamtscore"].rank(method="min", ascending=False, na_option="bottom").astype("Int64")
+
     top10 = ranking.head(10).copy()
 
-    ranking_signature = (tuple(sorted(preferences.items())), use_neighbors, neighbor_influence)
+    ranking_signature = (tuple(sorted(preferences.items())), use_neighbors, neighbor_influence, size_filter)
     if st.session_state.get("ranking_signature") != ranking_signature:
         st.session_state["selected_city"] = str(top10.iloc[0]["gemeindeschluessel"])
         st.session_state["ranking_signature"] = ranking_signature
