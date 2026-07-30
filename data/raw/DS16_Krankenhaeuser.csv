@@ -1,0 +1,494 @@
+﻿osm_id,osm_objekttyp,breitengrad,laengengrad,krankenhaus_name,betreiber,osm_amenity_tag,osm_healthcare_tag,ort,plz,strasse,hausnummer
+269994770,node,51.2115753,6.7606506,St. Martinus,,hospital,hospital,,,,
+271383270,node,51.5375570,7.1590304,St. Anna-Hospital,St. Elisabeth Gruppe,hospital,hospital,Herne,44649,Hospitalstraße,19
+302301862,node,51.3149273,7.5148275,VAMED Klinik Hagen-Ambrock,VAMED,hospital,,Hagen,58091,Ambrocker Weg,60
+330950156,node,51.1379978,7.0126699,Krankenhaus Bethanien,,hospital,hospital,,,Aufderhöher Straße,169
+"343578729,node,50.9631915,7.0037081,""LVR-Klinik Köln, Mülheim"",LVR,hospital,hospital,Köln,51063,Adamsstraße,12",,,,,,,,,,,
+348330324,node,51.2072819,7.6373849,Berglandklinik Lüdenscheid - dauerhaft geschlossen,,hospital,hospital,Lüdenscheid,58511,Am Hundebrink,6
+370769793,node,51.5079809,7.4569014,Klinikzentrum Mitte,Klinikum Dortmund gGmbH,hospital,hospital,Dortmund,44137,Beurhausstraße,40
+428056785,node,50.8183212,6.2385482,Privatklinik Eschweiler,Privatklinik Eschweiler GmbH,hospital,hospital,Eschweiler,52249,Röher Straße,59
+450924327,node,51.4650438,8.8440701,Sankt Marien Hospital,,hospital,hospital,Marsberg,34431,Marienstraße,2
+713259894,node,51.6691324,7.8289880,Klinik für Kinder- und Jugendmedizin,,hospital,hospital,,,,
+740397043,node,51.5082186,7.5548938,Wilfried-Rasch-Klinik,,hospital,hospital,Dortmund,44287,Leni-Rommel-Straße,207
+1965021028,node,50.9364373,6.7748579,Privatklinik Prof. Lenz,,hospital,,,,,
+1985601980,node,51.7618409,7.7934557,Tagesklinik Walstedde,,hospital,hospital,,,,
+2361717478,node,51.1442407,8.3243853,Fachkrankenhaus Kloster Grafschaft,Fachkrankenhaus Kloster Grafschaft GmbH,hospital,hospital,,,,
+2467724187,node,50.9312366,6.9411745,Klinik am Ring,,hospital,hospital,Köln,50674,Hohenstaufenring,28
+2639768512,node,51.9441642,7.1700403,Christophorus Kliniken Coesfeld,,hospital,hospital,Coesfeld,48653,Südring,41
+2767157340,node,51.5364042,7.6851426,Palliativstation,,hospital,,Unna,59423,Obere Husemannstraße,2
+3068150492,node,50.6915387,6.6499293,Ambulantes OP-Zentrum Zülpich,Kreiskrankenhaus Mechernich GmbH,hospital,hospital,Zülpich,53909,Kölnstraße,14f
+3076859556,node,51.2379255,7.1020061,Rehazentrum Burgerland GmbH,,hospital,rehabilitation,Wuppertal,42327,Sonnborner Ufer,2
+3177985857,node,51.1941919,6.8111248,Krankenhaus Elbroich - Tagesklinik für Psychiatrie und Psychotherapie,,hospital,hospital,,,,
+3603277078,node,51.6524330,6.6129454,Interdisziplinäre Frühförderstelle IFF,,hospital,hospital,,,,
+4341676208,node,52.2786120,7.7138100,Klinikum Ibbenbüren,,hospital,hospital,Ibbenbüren,49477,Große Straße,41
+4623477306,node,51.1816571,7.1906590,Haus für Seelische Gesundheit,,hospital,rehabilitation,Remscheid,42853,Konrad-Adenauer-Straße,2
+4734082621,node,51.3003466,6.7493957,Florence-Nightingale-Krankenhaus,Kaiserswerther Diakonie,hospital,hospital,,,,
+4794132973,node,51.1745154,6.8249818,Krankenhaus Elbroich,,hospital,hospital,Düsseldorf,40589,Am Falder,6
+5333256140,node,51.3098140,7.2379577,Dr. Becker Klinik Juliana,,hospital,,,,,
+5639231379,node,51.2347233,6.8208559,Luisenkrankenhaus,Luisenkrankenhaus GmbH,hospital,hospital,Düsseldorf,40235,Luise-Rainer-Straße,6-10
+"6209341492,node,51.2050628,7.3480612,""Fachklinik Curt-von-Knobelsdorff-Haus, Blaues Kreuz Diakoniewerk mGmbH"",Blaues Kreuz,hospital,hospital,Radevormwald,42477,Hermannstraße,17",,,,,,,,,,,
+6801766880,node,51.2345078,6.8208326,Grafental Klinik,,hospital,hospital,Düsseldorf,40235,Luise-Rainer-Straße,6-10
+6938450895,node,50.7041756,7.1010546,Medizinisches Versorgungszentrum (MVZ) Geschäftsführung,,hospital,hospital,,,,
+6938450896,node,50.7042056,7.1010527,MVZ Psychiatrie,,hospital,hospital,,,,
+6938450897,node,50.7042853,7.1021384,Strahlenschutz,,hospital,hospital,,,,
+6938450898,node,50.7042356,7.1010508,Hausarztmedizin,,hospital,hospital,,,,
+6938450900,node,50.7025585,7.1036028,Klinische Chemie und Pharmakologie / Biochemie,,hospital,,,,,
+6938450901,node,50.7025938,7.1036028,Molekularmedizin und Experimentelle Immunologie,,hospital,,,,,
+6938450902,node,50.7026146,7.1024166,Zentrales OP Management,,hospital,,,,,
+6938450904,node,50.7022446,7.1022295,Orthopädie und Unfallchirurgie,,hospital,,,,,
+6938450906,node,50.7023279,7.1022143,Anästhesiologie und Operative Intensivmedizin,,hospital,,,,,
+6938450907,node,50.7029614,7.1021485,Zentrum für ambulantes Operieren (ZAO),,hospital,hospital,,,,
+6938450908,node,50.7030479,7.1021498,Medizinische Kliniken III,,hospital,hospital,,,,
+6938450909,node,50.7030191,7.1021494,Centrum für Integrierte Onkologie (CIO),,hospital,hospital,,,,
+6938450910,node,50.7029902,7.1021489,Ambulantes Operieren,,hospital,hospital,,,,
+6977229862,node,50.7006913,7.1052038,Kreißsaal,,hospital,hospital,,,,
+7503740357,node,50.7027418,7.1034671,Radiologische Klinik,,hospital,,,,,
+8623308617,node,51.0317792,7.0343144,Ambulanz-Zentrum,,hospital,,,,,
+8654097852,node,50.6837556,6.6449733,Cellitinnen-Marienborn Fachklinik für Psychiatrie und Psychotherapie,Marienborn GmbH,hospital,hospital,Zülpich,53909,Luxemburger Straße,1
+8862814013,node,50.9709807,7.0158376,PhysioSport Performance Athletic Center,PhysioSport Köln,hospital,hospital,Köln,51063,Schanzenstraße,33
+9219468330,node,51.3630017,6.4116776,Hospital zum Hl. Geist,,hospital,hospital,,,,
+9468211141,node,51.4214936,7.0005595,Augenklinik,,hospital,hospital,,,,
+10280195919,node,51.8328956,6.2386321,Willibrord-Spital,,hospital,hospital,Emmerich am Rhein,46446,Lilienstraße,4
+10657430805,node,51.4049169,7.2228327,Diabeteszentrum Bochum/Hattingen,Katholisches Klinikum Bochum gGmbH,hospital,hospital,Hattingen,45527,Im Vogelsang,9
+12039870750,node,51.3810848,6.7854008,Notaufnahme liegend,BG Klinik Duisburg,hospital,hospital,,,,
+"12042208335,node,51.1982136,6.7912367,""Phoniatrie, Pädaudiologie, Klinikseelsorge"",UKD,hospital,hospital,,,,",,,,,,,,,,,
+12064448392,node,51.1950912,6.7901610,ME 04,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+12064461209,node,51.1950552,6.7901781,KMT,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+12093734805,node,51.1982379,6.7892364,AOZ Ambulantes Operatives Zentrum,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+12293448682,node,51.1984772,6.7900967,IAC Interdisziplinäres ambulantes Chemotherapiezentrum,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+12293448683,node,51.1980794,6.7894339,Schmerzambulanz 13.72,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+12293448684,node,51.1983798,6.7908840,UNIKID Kinderwunschzentrum 14.75 13.72,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+12293448685,node,51.1978519,6.7914614,Phoniatrie und Pädaudiologie 13.77,UKD,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+"12946876804,node,51.4995123,7.0058575,Gesundheitspark Altenessen,Contilia;Katholisches Klinikum Essen,hospital,hospital,Essen,45329,Hospitalstraße,24",,,,,,,,,,,
+13253808939,node,51.5075617,7.4589924,Haus E,,hospital,hospital,,,,
+13253829918,node,51.5083897,7.4549677,Haus D,,hospital,hospital,,,,
+13760830759,node,50.6912291,6.6501560,Brabenderklinik Zülpich,Geriatrisches Zentrum Zülpich GmbH,hospital,hospital,Zülpich,53909,Kölnstraße,12
+4247991,way,51.6188451,7.5180027,St.-Marien-Hospital,Katholisches Klinikum Lünen/Werne GmbH,hospital,hospital,,,,
+4832357,way,51.4242013,7.1584019,Augusta-Kranken-Anstalt Bochum-Linden,,hospital,hospital,,,,
+7286536,way,50.9412983,7.0093887,Evangelisches Krankenhaus Kalk,,hospital,hospital,,,,
+9413352,way,50.8174585,7.1602286,GFO Kliniken Troisdorf Betriebsstätte St. Josef Troisdorf,,hospital,hospital,,,,
+14444280,way,52.1935285,8.7974569,Krankenhaus Bad Oeynhausen,,hospital,hospital,Bad Oeynhausen,32545,Wielandstraße,28
+16101829,way,50.7465382,7.0895745,LVR-Klinik Bonn,Landschaftsverband Rheinland,hospital,hospital,,,,
+18617925,way,51.1581384,6.4186197,Elisabeth-Krankenhaus Rheydt,Städtische Kliniken Mönchengladbach GmbH,hospital,hospital,,,,
+21881235,way,51.9783641,7.6176104,LWL-Klinik Münster,Landschaftsverband Westfalen-Lippe,hospital,hospital,Münster,48147,Friedrich-Wilhelm-Weber-Straße,30
+23009256,way,51.2437226,6.8442609,LVR-Klinikum Düsseldorf für Psychiatrie und Psychotherapie,,hospital,hospital,Düsseldorf,40629,Bergische Landstraße,2
+23010744,way,51.1915587,6.6719386,Lukaskrankenhaus,Rheinland Klinikum Neuss GmbH,hospital,hospital,Neuss,41464,Preußenstraße,84
+23072552,way,51.5097676,7.0889406,Evangelische Kliniken,,hospital,hospital,,,,
+23204777,way,51.2433200,6.8553740,Sana Kliniken Düsseldorf Gerresheim,Sana Kliniken,hospital,hospital,Düsseldorf,40625,Gräulinger Straße,120
+23594196,way,51.4785067,7.4421086,Marienhospital,,hospital,hospital,Dortmund,44225,Gablonzstraße,9
+23604019,way,50.8273822,6.9004652,GFO Klinik Brühl - Marienhospital,Gemeinnützige Gesellschaft der Franziskanerinnen zu Olpe mbH (GFO),hospital,hospital,Brühl,50321,Mühlenstraße,21-25
+23704673,way,50.9627397,6.9664631,Kinderkrankenhaus Amsterdamer Straße,Kliniken der Stadt Köln,hospital,hospital,Köln,50735,Amsterdamer Straße,59
+23710112,way,50.9668479,6.9458978,St. Vinzenz Hospital,Celitinnen zur hl. Maria,hospital,hospital,Köln,50733,Merheimer Straße,
+24269418,way,51.0681805,7.0054361,Remigius-Krankenhaus-Opladen,,hospital,hospital,Leverkusen,51379,An St. Remigius,26
+24428338,way,51.6752528,7.6165850,St. Christophorus-Krankenhaus,Katholisches Klinikum Lünen/Werne GmbH,hospital,hospital,,,,
+24484732,way,50.7727068,6.2289172,Bethlehem Gesundheitszentrum,,hospital,hospital,,,,
+24593880,way,51.4050086,7.2229969,Klinik Blankenstein,,hospital,hospital,,,,
+24678195,way,51.2752817,7.1738834,Helios Universitätsklinkum Wuppertal,Helios Kliniken,hospital,hospital,Wuppertal,42283,Heusnerstraße,40
+24766009,way,51.4259830,7.9996734,Karolinen-Hospital,Klinikum Hochsauerland GmbH,hospital,hospital,Arnsberg,59759,Stolte Ley,5
+24859937,way,51.5677623,7.2071942,Elisabeth-Krankenhaus Recklinhausen,St. Franziskus-Stiftung Münster,hospital,hospital,Recklinghausen,45661,Röntgenstraße,10
+24895128,way,51.3891577,7.0063882,St. Josef Krankenhaus Essen-Werden,Universitätsklinikum Essen,hospital,hospital,Essen,45239,Propsteistraße,2
+25009781,way,51.7673246,7.8846321,St. Franziskus Hospital,St. Franziskus-Stiftung Münster,hospital,hospital,Ahlen,59227,Robert-Koch-Straße,55
+25009784,way,51.7681276,7.8841868,Kinderklinik,St. Franziskus-Stiftung Münster,hospital,hospital,,,,
+25056586,way,51.5020732,6.8896557,St. Marien-Hospital,,hospital,hospital,Oberhausen,46117,Nürnberger Straße,10
+25318953,way,51.2937271,7.3123069,Helios Klinikum Schwelm,Helios Kliniken,hospital,hospital,Schwelm,58332,Dr.-Moeller-Straße,15
+25456106,way,50.6424263,6.7910058,Marien-Hospital Euskirchen,,hospital,hospital,,,,
+25691350,way,51.6171539,7.5902013,LWL Ambulante Jugendpsychiatrie,,hospital,,,,,
+26169512,way,51.6853579,7.8625228,LWL-Universitätsklinik Hamm,,hospital,hospital,Hamm,59071,Heithofer Allee,64
+26242288,way,51.0997230,6.8161483,MEDIAN Klinik Dormagen,,hospital,hospital,Dormagen,41539,Kurt-Tucholsky-Straße,4
+26244980,way,51.2505231,6.9698152,Evangelisches Krankenhaus Mettmann,,hospital,hospital,Mettmann,40822,Gartenstraße,4-8
+27204213,way,51.8273616,7.2803578,Christophorus Kliniken,,hospital,hospital,Dülmen,48249,Vollenstraße,10
+27348779,way,52.0880291,7.6105761,Maria-Josef-Hospital Greven,St. Franziskus-Stiftung Münster,hospital,hospital,Greven,48268,Lindenstraße,29
+27378035,way,51.5369694,7.6848663,Christliches Klinikum Unna gGmbH / Standort Mitte (CKU Mitte),,hospital,hospital,Unna,59423,Obere Husemannstraße,2
+27601685,way,51.3899944,7.0058848,Evangelisches Krankenhaus Essen-Werden,Kliniken Essen Mitte,hospital,hospital,Essen,45239,Pattbergstraße,1-3
+27757946,way,51.4419557,7.0613849,Evangelisches Krankenhaus Essen-Steele,Evangelische Kliniken Essen-Mitte,hospital,hospital,Essen,45276,Am Deimelsberg,34a
+28228027,way,50.9251984,6.9193020,Universitätsklinikum Köln,,hospital,hospital,,,,
+28231952,way,51.5707569,7.0606777,Bergmannsheil und Kinderklinik Buer,,hospital,hospital,,,,
+28285563,way,51.3916489,7.0855385,St.Josef Krankenhaus,,hospital,hospital,Essen,45257,Heidbergweg,22-24
+28535496,way,51.5411287,7.0277616,St. Josef-Hospital Gelsenkirchen-Horst,,hospital,hospital,,,,
+29034650,way,51.4614653,6.8546089,Helios St. Elisabeth Klinik,Helios Kliniken,hospital,hospital,,,,
+30799527,way,50.8184661,6.2642569,Sankt Antonius Hospital,,hospital,hospital,Eschweiler,52249,Dechant-Deckers-Straße,8
+31059660,way,51.2911266,6.3550015,LVR-Klinik Viersen,,hospital,hospital,,,,
+31537349,way,51.1990776,6.4246818,Evangelisches Krankenhaus Bethesda,,hospital,hospital,,,,
+31544289,way,51.1712219,6.4372407,LVR Klinik Mönchengladbach,,hospital,hospital,,,,
+32197734,way,51.9412451,8.8797905,Klinikum Lippe-Detmold,,hospital,hospital,Detmold,32756,Röntgenstraße,18
+32320506,way,50.7755886,7.1816343,Asklepios Kinderklinik Sankt Augustin,Asklepios Kliniken,hospital,hospital,,,,
+32487691,way,51.5083657,7.4574824,Städtische Kliniken,,hospital,hospital,Dortmund,44137,Beurhausstraße,40
+32634281,way,51.4111022,7.3989687,Gemeinschaftskrankenhaus Herdecke,,hospital,hospital,,,,
+32803161,way,51.9632720,8.2253845,St. Lucia,,hospital,hospital,Harsewinkel,33428,Dechant-Budde-Weg,3
+32937837,way,52.1989767,8.8057380,Klinik Porta Westfalica,,hospital,hospital,Bad Oeynhausen,32547,Steinstraße,65
+33692992,way,50.8146199,6.1426600,Rhein-Maas Klinikum,Rhein-Maas Klinikum GmbH,hospital,hospital,,,,
+33707710,way,51.5173063,8.7015778,Aatalklinik,,hospital,hospital,,,,
+33749183,way,52.2073319,8.7869673,Auguste-Viktoria-Klinik,,hospital,hospital,Bad Oeynhausen,32545,Am Kokturkanal,2
+34058003,way,50.8169127,6.4829758,Landschaftsverband Rheinland - Klinik Düren,Landschaftsverband Rheinland,hospital,hospital,Düren,52353,Meckerstraße,15
+34221676,way,52.1999327,8.7926040,Klinik am Rosengarten,,hospital,hospital,,,,
+34320260,way,50.8081304,6.4978276,Krankenhaus Düren,,hospital,hospital,Düren,52351,Roonstraße,30
+34913523,way,52.2028107,8.7931992,Gollwitzer-Meier-Klinik,,hospital,hospital,Bad Oeynhausen,32545,Herforder Straße,43
+34913524,way,52.1991657,8.7907481,Klinik am Park,Klinik am Park Quellenh.KG Salze-K.GmbH & Co.,hospital,hospital,Bad Oeynhausen,32545,Westkorso,14
+34913525,way,52.1995132,8.7890577,Johanniter Ordenshäuser,,hospital,hospital,Bad Oeynhausen,32545,Johanniterstraße,7
+34913526,way,52.1979503,8.7881767,Klinik am Osterbach,Werner Wicker GmbH & Co. KG,hospital,hospital,Bad Oeynhausen,32545,Am Osterbach,2
+35679013,way,51.5026753,7.5474760,LWL-Klinik Dortmund Elisabeth-Klinik,Landschaftsverband Westfalen-Lippe,hospital,hospital,,,,
+36815622,way,51.5071063,7.5505077,LWL-Klinik Dortmund,,hospital,hospital,,,,
+37496523,way,50.8781432,7.6313965,Kreiskrankenhaus Waldbröl,,hospital,hospital,Waldbröl,51545,Dr.-Goldenbogen-Straße,10
+37973796,way,51.7179384,8.7593034,Sankt Vincenz-Krankenhaus,,hospital,hospital,,,,
+38026652,way,51.7087817,8.7645748,Sankt Vincenz Frauen- und Kinderklinik Sankt Louise,,hospital,hospital,,,,
+38182794,way,51.7104939,8.7593553,Christliches Klinikum Paderborn,,hospital,hospital,Paderborn,33098,Husener Straße,46
+"38455222,way,51.3629089,6.9895264,Ruhrlandklinik,""Ruhrlandklinik, Westdeutsches Lungenzentrum am Universitätsklinikum Essen gGmbH"",hospital,hospital,Essen,45239,Tüschener Weg,40",,,,,,,,,,,
+38576170,way,51.7229357,8.7466193,Sankt Johannisstift,,hospital,hospital,Paderborn,33102,Reumontstraße,28
+38842507,way,52.2612497,8.8889772,Johannes Wesling Klinikum,Klinikum Minden - Mühlenkreiskliniken AöR,hospital,hospital,Minden,32429,Hans-Nolte-Straße,1
+38882141,way,51.6910707,7.8499028,Klinik für Manuelle Therapie Haus 2/3,,hospital,,Hamm,59071,Ostenallee,107
+39179415,way,51.4577438,8.8397187,LWL-Klinik Marsberg,,hospital,hospital,,,,
+42453387,way,50.8993187,7.8647381,Bethesda Krankenhaus,,hospital,hospital,Freudenberg,57258,Euelsbruchstraße,39
+42608275,way,51.2544319,6.7595047,Paracelsus-Klinik Golzheim,,hospital,hospital,Düsseldorf,40474,Friedrich-Lau-Straße,11
+42968837,way,52.2038558,8.8048911,Artemed Fachklinik,,hospital,hospital,,,,
+42973621,way,52.2015943,8.7992434,Klinik am Korso,,hospital,hospital,Bad Oeynhausen,32545,Ostkorso,4
+45038853,way,50.9248651,6.9570199,Krankenhaus der Augustinerinnen „Klösterchen“,,hospital,hospital,Köln,50678,Jakobstraße,27–31
+45131620,way,50.6822036,7.1283967,Johanniter-Kliniken Bonn – Waldkrankenhaus,Johanniter GmbH – Zweigniederlassung Bonn,hospital,hospital,Bonn,53177,Waldstraße,73
+48071708,way,51.2795469,6.6277459,St. Mauritius Therapieklinik,,hospital,hospital,,,,
+48285804,way,51.7695585,7.4474909,Sankt-Marien-Hospital,St. Franziskus-Stiftung Münster,hospital,hospital,,,Neustraße,1
+48853173,way,51.8414284,7.8211426,St. Josef-Stift,,hospital,hospital,,,,
+50217951,way,51.4748241,6.8669468,Evangelisches Krankenhaus Oberhausen,,hospital,hospital,,,,
+50894418,way,50.8978869,7.0426540,Alexianer-Krankenhaus Köln,,hospital,,,,,
+51335650,way,50.9984077,8.1148667,Celenus Klinik für Neurologie Hilchenbach,Celenus-Kliniken GmbH,hospital,hospital,Hilchenbach,57271,Ferndorfstraße,14
+51698936,way,51.4411514,7.0300314,Huyssens-Stiftung - Kliniken Essen-Mitte,,hospital,hospital,,,,
+51698937,way,51.4451811,7.0328691,Elisabeth Krankenhaus,Contilia Gruppe,hospital,hospital,,,,
+52040326,way,51.6697311,7.8272206,Johanniter-Kliniken Hamm,,hospital,hospital,,,,
+53603890,way,51.7596012,6.1816625,LVR-Klinik Bedburg-Hau,,hospital,hospital,,,,
+53792435,way,51.5197496,7.5333304,Knappschaft Kliniken Dortmund,Knappschaft Kliniken Westfalen GmbH,hospital,hospital,Dortmund,44309,Am Knappschaftskrankenhaus,1
+54971070,way,50.8223937,6.4668872,St. Marienhospital Birkesdorf,,hospital,hospital,Düren,52353,Hospitalstraße,44
+55070005,way,51.5046294,7.5481647,Allgemeinpsychiatrische Tagesklinik,,hospital,hospital,Dortmund,44287,Allerstraße,1
+55343229,way,52.0687879,6.9931937,St. Marien-Krankenhaus Ahaus,Klinikum Westmünsterland GmbH,hospital,hospital,Ahaus,48683,Wüllener Straße,101
+57914420,way,51.7620875,7.7939097,Klinik Walstedde,,hospital,hospital,Drensteinfurt,48317,Nordholter Weg,3
+58616499,way,51.4500988,7.0916184,Alfried Krupp Krankenhaus Steele,,hospital,hospital,,,,
+59696409,way,51.3899250,7.2167650,VAMED Klinik Hattingen,,hospital,hospital,,,,
+62035569,way,52.2759896,7.4257392,Mathias-Spital (Klinikum Rheine),Stiftung Mathias-Spital Rheine,hospital,hospital,Rheine,48431,Frankenburgstraße,31
+66882104,way,51.5415036,6.6082167,St. Nikolaus Hospital Rheinberg,St. Josef Krankenhaus GmbH Moers,hospital,hospital,Rheinberg,47495,Orsoyer Straße,55
+70315759,way,50.8921931,7.0502406,Krankenhaus Porz am Rhein,,hospital,hospital,,,,
+72666225,way,51.1260573,7.8975003,HELIOS Klinik Attendorn,Helios Kliniken,hospital,hospital,Attendorn,57439,Hohler Weg,9
+73580426,way,51.4541768,8.8599228,LWL-Klinik Marsberg,,hospital,hospital,,,,
+73580434,way,51.4564163,8.8555236,LWL-Klinik Marsberg,,hospital,hospital,,,,
+74906653,way,51.4459545,7.3439016,Evangelisches Krankenhaus Witten,,hospital,hospital,Witten,58455,Pferdebachstraße,27
+75017635,way,51.5949056,8.1765830,Klinik Lindenplatz,,hospital,hospital,Bad Sassendorf,59505,Weslarner Straße,29
+75017639,way,51.5920900,8.1727088,Klinik Wiesengrund,,hospital,hospital,Bad Sassendorf,59505,Wiesenstraße,20
+75136163,way,51.0949877,6.9627374,LVR-Klinik Langenfeld,,hospital,hospital,,,,
+75501440,way,51.5152140,7.1822115,St. Marien Hospital Eickel,St. Elisabeth Gruppe,hospital,hospital,Herne,44651,Marienstraße,2
+76486826,way,51.4265137,7.0083380,Alfried-Krupp-Krankenhaus,,hospital,,,,,
+79505205,way,50.7676232,6.0764444,Luisenhospital,,hospital,hospital,Aachen,52064,Boxgraben,99
+81521740,way,50.7626072,6.0948822,Marienhospital,,hospital,hospital,Aachen,52066,Zeise,4
+83842594,way,52.1921322,8.7952590,Herz- und Diabeteszentrum NRW,Universitätsklinik der Ruhr-Universität Bochum,hospital,hospital,Bad Oeynhausen,32545,Georgstraße,11
+86111140,way,51.3796535,7.6907257,St. Elisabeth Hospital,Kath. Kliniken im Märkischen Kreis gem. GmbH,hospital,hospital,,,,
+88279401,way,51.0155028,7.5674969,Kreiskrankenhaus Gummersbach,,hospital,hospital,Gummersbach,51643,Wilhelm-Breckow-Allee,20
+89421537,way,51.1988689,7.0207852,Praxisklinik Haan,GZBL Praxiskliniken GmbH,hospital,hospital,Haan,42781,Robert-Koch-Straße,16
+89456491,way,51.3568215,8.4731100,Elisabeth-Klinik,Elisabeth-Klinik gGmbH,hospital,hospital,Olsberg,59939,Heinrich-Sommer-Straße,4
+89832062,way,50.9873221,7.3837234,Aggertalklinik Engelskirchen,,hospital,,,,,
+89901365,way,51.6730396,8.3383455,Dreifaltigkeits Hospital,,hospital,hospital,Lippstadt,59555,Klosterstraße,31
+90502978,way,51.5655545,8.0775502,Christliches Klinikum Soest - West,,hospital,hospital,,,,
+91000351,way,51.3934037,7.1930621,ev. Krankenhaus Hattingen,,hospital,hospital,,,,
+91234323,way,51.6849622,7.8595620,Tagesklinik Hamm,,hospital,,,,,
+92730415,way,50.9228673,6.8096778,St.-Katharinen - Hospital,,hospital,hospital,,,,
+95020112,way,51.3501320,7.0112669,HELIOS Klinikum Niederberg,Helios Kliniken,hospital,hospital,,,,
+95750918,way,51.5583910,6.7302513,Evangelisches Krankenhaus Dinslaken,,hospital,hospital,,,,
+95750919,way,51.5592377,6.7274565,St. Vinzenz-Hospital Dinslaken,,hospital,hospital,,,,
+96073900,way,51.4682212,7.2111606,Berufsgenossenschaftliches Universitätsklinikum Bergmannsheil GmbH,,hospital,hospital,Bochum,44789,Bürkle de la Camp-Platz,1
+96115778,way,51.5924426,8.1535886,Klinik Quellenhof,,hospital,hospital,Bad Sassendorf,59505,Hepper Straße,3
+96723373,way,51.4851446,7.2237617,Augusta-Klinik Bochum-Mitte,,hospital,hospital,,,,
+97115387,way,51.4920611,7.2301822,Universitätsklinikum St.-Josef-Hospital Bochum,,hospital,hospital,Bochum,44791,Gudrunstraße,56
+97901787,way,51.8962346,8.3504278,LWL-Klinik Gütersloh,Landschaftsverband Westfalen-Lippe,hospital,hospital,Gütersloh,33334,Buxelstraße,50
+98210682,way,51.2760807,7.3309653,Klinik Königsfeld,Deutsche Rentenversicherung Westfalen,hospital,hospital,Ennepetal,58256,Holthauser Talstraße,2
+98215605,way,50.9657287,6.1237685,St. Elisabeth-Krankenhaus Geilenkirchen,St. Elisabeth-Krankenhaus Geilenkirchen gemeinnützige Gesellschaft mbH,hospital,hospital,,,,
+98591251,way,51.3546556,7.4664931,Agaplesion Klinikum Hagen,Agaplesion Klinikum Hagen gGmbH,hospital,hospital,,,,
+98654214,way,51.8824224,8.3814439,Sankt Elisabeth Hospital,,hospital,hospital,Gütersloh,33332,Stadtring Kattenstroth,130
+100261826,way,50.9318445,6.9238012,St. Hildegardis Krankenhaus,,hospital,hospital,,,,
+106299660,way,51.2359753,6.7855856,Marien Hospital Düsseldorf,,hospital,hospital,Düsseldorf,40479,Rochusstraße,2
+107289568,way,51.5877663,8.1684542,Klinik am Hellweg,,hospital,hospital,Bad Sassendorf,59505,Bismarckstraße,2
+107289569,way,51.5872248,8.1693950,Diagnose und Therapiezentrum / Kurmittelhaus,,hospital,hospital,Bad Sassendorf,59505,Kaiserstraße,16
+107289571,way,51.5900203,8.1723743,Medical Park,Medical Park,hospital,hospital,Bad Sassendorf,59505,Berliner Straße,9
+107489926,way,51.8974159,8.3850299,Klinikum Gütersloh,,hospital,hospital,Gütersloh,33332,Reckenberger Straße,19
+108377791,way,51.5179265,6.8449462,AMEOS Klinikum St. Clemens,AMEOS Holding AG,hospital,hospital,,,,
+109436485,way,51.6791169,7.8181886,Johanniter-Kliniken Hamm,,hospital,hospital,Hamm,59065,Nassauerstraße,13 - 19
+112785489,way,51.3375788,7.4481570,Fachklinik Im Deerth,AWO Unterbezirk Hagen-Märkischer Kreis,hospital,,,,,
+112876913,way,51.3254581,6.5858315,Krankenhaus Maria-Hilf,,hospital,hospital,Krefeld,,Oberdießemer Straße,94
+113177604,way,51.3206185,6.5675991,Helios Klinikum Krefeld,Helios Kliniken,hospital,hospital,,,,
+113619137,way,51.6883631,7.8504702,Johanniter-Kliniken Hamm,Johanniter-Kliniken Hamm,hospital,hospital,,,Knappenstraße,19
+117917704,way,51.4031581,7.1353422,St. Elisabeth Krankenhaus,Katholische Kliniken Ruhrhalbinsel,hospital,hospital,Hattingen,45529,Essener Straße,31
+117917712,way,51.4025391,7.1345099,St. Elisabeth Krankenhaus,Katholische Kliniken Ruhrhalbinsel,hospital,hospital,Hattingen,45529,Essener Straße,31a
+119441167,way,51.1643533,6.9383058,Klinik im Park,Remigius Klinik im Park GmbH,hospital,hospital,Hilden,40721,Hagelkreuzstraße,37
+120569242,way,51.2424958,6.7913819,St. Vinzenz-Krankenhaus,,hospital,hospital,Düsseldorf,40477,Schloßstraße,85
+121131790,way,51.3648723,6.7548584,Helios St. Anna Klinik,Helios Kliniken,hospital,hospital,Duisburg,47259,Albertus-Magnus-Straße,33
+125151805,way,51.3832137,7.9743939,Sauerlandklinik Hachen,,hospital,hospital,Sundern (Sauerland),59846,Siepenstraße,44
+126743191,way,51.9612769,7.6506070,Sankt Franziskus-Hospital,St. Franziskus-Stiftung Münster,hospital,hospital,,,,
+"128217009,way,50.7743789,6.0430355,""Uniklinik RWTH Aachen: Phoniatrie, Psychiatrische Tagesklinik für Erwachsene und Institutsambulanz"",,hospital,hospital,Aachen,52074,Kullenhofstraße,52",,,,,,,,,,,
+128778391,way,50.9900892,7.1374880,Evangelisches Krankenhaus,,hospital,hospital,,,,
+128981906,way,51.5954270,7.6626895,Knappschaft Kliniken Kamen,Knappschaft Kliniken Westfalen GmbH,hospital,hospital,Kamen,59174,Nordstraße,34
+129026467,way,51.3670536,7.4658960,Sankt-Josefs-Hospital,,hospital,hospital,Hagen,58097,Dreieckstraße,17
+130738024,way,52.1270427,8.6998588,Klinikum Herford,,hospital,hospital,,,,
+131293702,way,51.1595930,7.1161281,Rehazentrum Burgerland,,hospital,hospital,Solingen,42659,Burger Landstraße,55
+136026421,way,51.3806975,6.7846759,BG Klinikum Duisburg,BG Kliniken,hospital,hospital,Duisburg,47249,Großenbaumer Allee,260
+138102202,way,51.0910803,6.5937835,Kreiskrankenhaus Grevenbroich St. Elisabeth,Rhein-Kreis Neuss,hospital,,Grevenbroich,41515,Von-Werth-Straße,5
+138373483,way,51.2759479,7.1909085,Kliniken St. Antonius - Petrus Krankenhaus,,hospital,hospital,,,,
+140089965,way,51.8772642,7.5638781,Alexianer Münster GmbH,,hospital,,,,Alexianerweg,9
+142680602,way,51.9324405,7.6140017,Clemenshospital,Alexianer Misericordia GmbH,hospital,hospital,Münster,48153,Düesbergweg,124
+143539232,way,50.7972676,7.1171181,GFO Kliniken Troisdorf St. Johannes Krankenhaus,,hospital,hospital,Troisdorf,53844,Wilhelm-Busch-Straße,9
+144905091,way,50.8790914,8.0298466,Marien Kliniken Siegen,,hospital,hospital,Siegen,57072,Kampenstraße,51
+145018388,way,51.3173413,7.3378236,Fliedner Tagesklinik,,hospital,,Gevelsberg,58285,Sudfeldstraße,1
+146810796,way,51.4504518,7.9639921,St. Johannes-Hospital,Klinikum Arnsberg,hospital,hospital,Arnsberg,59755,Springufer,7
+147728893,way,51.2190284,6.4202787,Kliniken Maria Hilf GmbH,Kliniken Maria Hilf GmbH,hospital,hospital,,,,
+148315169,way,50.9103270,7.0169235,Forensische Psychiatrie der LVR-Klinik Köln,,hospital,hospital,Köln,51149,Porzer Ringstraße,25
+149016026,way,51.3927624,7.7654113,Lungenklinik Hemer,Deutscher Gemeinschafts-Diakonieverband,hospital,hospital,,,,
+149550013,way,50.9024873,8.0205265,Klinikum Siegen,,hospital,hospital,,57076,Weidenauer Straße,76
+149622704,way,51.3903088,7.7574648,DGD Stadtklinik Hemer,,hospital,hospital,,,,
+154292527,way,51.3710884,7.6931512,Krankenhaus Bethanien Iserlohn,Katholische Kliniken im Märkischen Kreis,hospital,hospital,Iserlohn,58644,Bethanienallee,3
+155054895,way,52.2728965,7.4444890,Jakobi-Krankenhaus (Klinikum Rheine),Stiftung Mathias-Spital Rheine,hospital,hospital,Rheine,48431,Hörstkamp,12
+158179398,way,51.0759619,7.5236851,Landesklinik Marienheide - Zentrum für seelische Gesundheit,,hospital,,Marienheide,51709,Leppestraße,65-67
+159485889,way,50.9987685,6.5772290,Tagesklinik Bedburg,Landschaftsverband Rheinland,hospital,,Bedburg,50181,Augustinerallee,1
+160900623,way,51.4617499,6.6336809,Krankenhaus Bethanien,Stiftung Krankenhaus Bethanien für die Grafschaft Moers,hospital,hospital,Moers,47441,Bethanienstraße,21
+162363407,way,50.9325047,6.9808828,Eduardus-Krankenhaus,,hospital,hospital,Köln,50679,Custodisstraße,3-17
+164764226,way,51.5198254,7.2723217,St. Maria-Hilf-Krankenhaus,,hospital,hospital,,,,
+165196496,way,51.3475519,7.4124516,Ev. Krankenhaus Hagen-Haspe,Ev. Stiftung Volmarstein,hospital,hospital,,,,
+165697077,way,51.5151179,6.9070596,Knappschaftskrankenhaus,,hospital,hospital,,,,
+166971885,way,51.4439057,7.5676702,Marienkrankenhaus Goethestraße,Marienkrankenhaus gGmbH,hospital,hospital,Schwerte,58239,Goethestraße,19
+168986558,way,50.9475069,6.9622107,St. Marien-Hospital,,hospital,hospital,Köln,50668,Kunibertskloster,11-13
+169374902,way,51.4454808,6.6405211,St. Josef Krankenhaus,St. Josef Krankenhaus GmbH Moers,hospital,hospital,Moers,47441,Asberger Straße,4
+172391699,way,51.4902321,7.2295131,Psychiatrie Bochum,LWL-Universitätsklinik,hospital,hospital,Bochum,44791,Alexandrinenstraße,1-3
+173867519,way,51.3334884,6.8186108,Fliedner Krankenhaus Ratingen,,hospital,hospital,,,,
+175615387,way,51.6518374,7.3449656,St.Vincenz-Krankenhaus Datteln,Vestische Caritas-Kliniken GmbH,hospital,,Datteln,45711,Rottstraße,11
+175934362,way,51.1922557,6.5195938,Niederrhein-Klinik Korschenbroich,,hospital,hospital,Korschenbroich,41352,Regentenstraße,22-24
+176373173,way,51.3044348,6.6767774,St. Elisabeth-Hospital,St. Franziskus-Stiftung Münster,hospital,hospital,Meerbusch,40668,Hauptstraße,74-76
+176754904,way,51.6428020,7.3380359,Vestische Kinder- und Jugendklinik Datteln,,hospital,hospital,,,,
+180953654,way,52.1120115,8.6750338,Mathilden-Hospital Herford,Katholische Hospitalvereinigung Ostwestfalen,hospital,hospital,,,,
+180976545,way,51.3589040,7.5663104,Zentrum für Seelische Gesundheit Elsey,Katholisches Krankenhaus Hagen gem. GmbH,hospital,yes,Hagen,58119,Iserlohner Straße,43
+181221215,way,51.4827507,7.2211891,Sankt Elisabeth-Hospital,,hospital,hospital,Bochum,44787,Bleichstraße,15
+183193504,way,50.7721299,6.0429705,Gut Großer Neuenhof - Klinik für Kinder- und Jugendpsychiatrie,Uniklinik RWTH Aachen,hospital,hospital,Aachen,52074,Neuenhofer Weg,21
+184231481,way,50.9860325,7.3791623,St. Josef Krankenhaus,Katholische Kliniken Oberberg gGmbH,hospital,,Engelskirchen,51766,Wohlandstraße,30
+186261455,way,52.1265238,7.4004494,UKM Marienhospital Steinfurt,UKM Marienhospital Steinfurt GmbH,hospital,hospital,,,,
+191419855,way,51.8328460,6.2396204,St. Willibrord Spital Emmerich-Rees,,hospital,hospital,Emmerich am Rhein,46446,Willibrordstraße,9
+191535500,way,51.2668595,6.8246961,Augusta Krankenhaus,Krankenhaus Mörsenbroich-Rath GmbH,hospital,hospital,Düsseldorf,40472,Amalienstraße,9
+192772501,way,52.1263464,8.6991914,Kinderklinik,Klinikum Herford,hospital,hospital,,,,
+198625088,way,51.6912609,7.1827946,LWL-Klinik Marl-Sinsen - Haardklinik -,LWL,hospital,hospital,Marl,45770,Halterner Straße,525
+201950240,way,51.5918187,7.1272955,LWL-Klinik Herten,LWL,hospital,hospital,Herten,45699,Im Schloßpark,20
+202754119,way,51.4838166,7.1393068,Marienhospital Bochum-Wattenscheid,,hospital,hospital,,,,
+203032581,way,51.4825873,7.1432330,Martin-Luther-Krankenhaus,Katholisches Klinikum Bochum,hospital,hospital,Bochum,44866,Voedestraße,79
+"206623084,way,51.4173778,6.7613769,Evangelisches Krankenhaus Bethesda Duisburg GmbH,""Evangelische Kirchengemeinden Alt-Duisburg, Hochfeld, Wanheimerort, Neudorf-Ost und Neudorf-West sowie der Evangelische Kirchenkreis Duisburg"",hospital,hospital,Duisburg,47053,Heerstraße,219",,,,,,,,,,,
+206624188,way,51.4134628,6.7550697,HELIOS Marien Klinik Duisburg,Helios Kliniken,hospital,hospital,Duisburg,47053,Grunewaldstraße,96
+215230626,way,51.5749376,8.1123508,Christliches Klinikum Soest - Mitte,,hospital,hospital,Soest,59494,Widumgasse,5
+215301541,way,52.1398741,8.5648676,Evangelische Krankenhaus Enger,,hospital,hospital,Enger,32130,Hagenstraße,47
+215483426,way,51.2868238,6.3512482,LVR Verbund Heilpädagogischer Hilfen (HPH),LVR-HPH-Netz West,hospital,hospital,,,,
+215485612,way,51.2956429,6.3460926,Kinder- und Jugendpsychiatrie,,hospital,,,,,
+219239729,way,51.5324607,7.6758324,LWL Tagesklinik,,hospital,hospital,Unna,59423,Falkstraße,10
+223159917,way,51.6366454,8.5098743,Hospital zum Hl. Geist Geseke,,hospital,hospital,Geseke,59590,Bachstraße,76
+224511842,way,51.1811776,7.1776943,Praxisklinik Remscheid,,hospital,hospital,Remscheid,42853,Freiheitstraße,203-205
+229677737,way,51.1912809,6.7019633,Alexius/Josef Krankenhaus,St. Augustinus-Kliniken gGmbH,hospital,hospital,Neuss,41464,Nordkanalallee,99
+230424385,way,51.7273958,9.1807095,St. Vincenz Hospital,Kath. Hospitalvereinigung Weser-Egge gGmbH,hospital,hospital,,,,
+232920747,way,50.7275458,7.1027037,Gemeinschaftskrankenhaus Bonn Haus Sankt Elisabeth,Gemeinschaftskrankenhaus Bonn gGmbH,hospital,hospital,,,,
+235603309,way,51.4912520,6.5161086,St. Bernhard-Hospital,St. Franziskus-Stiftung Münster,hospital,hospital,,,,
+236790255,way,51.3967835,6.7842709,Sana Kliniken Duisburg,Sana,hospital,hospital,Duisburg,47055,Zu den Rehwiesen,9-11
+237529813,way,51.6572066,6.9563976,St. Elisabeth-Krankenhaus,KKRN Katholisches Klinikum Ruhrgebiet Nord GmbH,hospital,hospital,,,,
+242436287,way,51.1685229,6.9438916,Facharztzentrum Mediplus Hilden,,hospital,centre,Hilden,40724,Walder Straße,38
+244226296,way,51.4899264,6.7610278,Helios St. Johannes Klinik Duisburg,Helios Kliniken,hospital,hospital,Duisburg,47166,An der Abtei,7-11
+245905758,way,52.1981840,8.5946289,Lukas-Krankenhaus,,hospital,hospital,Bünde,32257,Hindenburgstraße,56
+246780434,way,51.2507988,6.3817080,Allgemeines Krankenhaus Viersen,,hospital,hospital,,,,
+248377031,way,50.9230859,6.8967971,St.-Elisabeth-Krankenhaus Hohenlind,St.-Elisabeth-Krankenhaus GmbH,hospital,hospital,,,,
+248735444,way,51.2092500,7.6651103,Reha-Klinik Lüdenscheid,,hospital,hospital,Lüdenscheid,58515,Paulmannshöher Straße,14
+249751286,way,51.7726173,6.1355496,Sankt Antonius Hospital,Katholische Kliniken im Kreis Kleve Trägergesellschaft mbH,hospital,hospital,,,,
+253206947,way,51.1071896,7.1183823,Klinik Wersbach,,hospital,hospital,,,,
+254691520,way,51.7400610,6.2935893,St. Nikolaus-Hospital,,hospital,hospital,Kalkar,47546,Grabenstraße,86-88
+255894040,way,51.4955001,7.1012550,Marienhospital Gelsenkirchen,,hospital,hospital,,,,
+261756353,way,50.9103481,6.9668519,St. Antonius Krankenhaus,,hospital,hospital,,,,
+263962007,way,51.7419517,9.0116909,St. Josef Hospital Bad Driburg,Kath. Hospitalvereinigung Weser-Egge gGmbH,hospital,hospital,,,,
+264003247,way,51.3693590,7.3748619,Orthopädische Klinik - Volmarstein,Evangelische Stiftung Volmarstein,hospital,,Wetter (Ruhr),58300,Lothar-Gau-Straße,11
+265212607,way,51.5919027,8.1729118,Klinik Wiesengrund,,hospital,hospital,Bad Sassendorf,59505,Berliner Straße,100
+265326584,way,51.3495788,7.9505313,Neurologische Klinik Sorpesee,Neurologische Klinik Sorpesee GmbH & Co. KG,hospital,hospital,,,,
+267420257,way,51.0315272,7.0346073,Städtisches Klinikum Leverkusen - Kinderklinikum,,hospital,hospital,,,,
+283424567,way,51.4241861,6.8831971,Evangelisches Krankenhaus Mülheim,,hospital,hospital,,,,
+286692096,way,52.2167356,7.0299803,Ev. Lukas-Krankenhaus Gronau,Ev. Lukas-Krankenhaus Gronau gemeinnützige GmbH,hospital,hospital,,,,
+295545841,way,52.0377286,8.9002791,Klinikum Lippe Lemgo,Klinikum Lippe GmbH,hospital,hospital,Lemgo,32657,Rintelner Straße,85
+299484537,way,51.9320891,7.6154076,Medical Center,,hospital,,,,,
+301034645,way,52.0872455,8.7440895,vita nova Klinik,Vita Nova Klinikbetreibergesellschaft mbH,hospital,clinic,Bad Salzuflen,32105,Roonstraße,9 - 13
+304525673,way,50.7724061,6.0440423,Klinik für Kinder- und Jugendpsychiatrie - Erweiterung,Uniklinik RWTH Aachen,hospital,hospital,Aachen,52074,Neuenhofer Weg,22
+"307723807,way,51.4995544,7.0052113,Gesundheitspark Altenessen,Contilia; Katholisches Klinikum Essen,hospital,hospital,,,,",,,,,,,,,,,
+307775786,way,51.3416742,8.2900458,St. Walburga Krankenhaus,Klinikum Hochsauerland GmbH,hospital,hospital,Meschede,59872,Schederweg,12
+310637411,way,52.0941986,8.7610544,Salzetalklinik,Deutschen Rentenversicherung Westfalen,hospital,rehabilitation,Bad Salzuflen,,,
+316020165,way,50.9873383,6.9604557,St. Agatha Krankenhaus,,hospital,,Köln,50735,Feldgärtenstraße,97
+317851800,way,51.3547584,6.9412661,MediClin Fachklinik Rhein/Ruhr,MediClin,hospital,hospital,,,,
+320346745,way,51.6620049,7.1241505,Paracelsus-Klinik,Klinikum Vest GmbH,hospital,hospital,Marl,45770,Lipper Weg,11
+320834129,way,51.5106093,7.1757205,Evangelisches Krankenhaus Herne-Eickel,Ev. Krankenhausgemeinschaft Herne | Castrop-Rauxel gGmbH,hospital,hospital,,,,
+321459120,way,51.4782102,7.7826614,Justizvollzugskrankenhaus Nordrhein-Westfalen,,hospital,hospital,,,,
+329780309,way,51.2856539,6.3753429,St. Irmgardis-Krankenhaus,St. Franziskus-Stiftung Münster,hospital,hospital,,,,
+330969840,way,51.9590757,7.6304729,Raphaelsklinik,,hospital,hospital,,,,
+331095121,way,51.1083281,8.0698833,St. Josefs-Hospital,Katholische Hospitalgesellschaft Südwestfalen gGmbH Olpe,hospital,,Lennestadt,57368,Uferstraße,7
+332362693,way,50.9374513,7.0523589,Krankenhaus Köln-Merheim,Kliniken der Stadt Köln gGmbH,hospital,hospital,Köln,51109,Ostmerheimer Straße,200
+333041540,way,52.0900728,8.7566064,Reha-Klinik Lipperland,Deutschen Rentenversicherung Bund,hospital,rehabilitation,Bad Salzuflen,32105,,
+333041543,way,52.0930222,8.7567341,Klinik am Lietholz,Deutsche Rentenversicherung Bund,hospital,hospital,Bad Salzuflen,32105,Lietholzstraße,31
+333041544,way,52.0963209,8.7615904,MEDIAN Klinik am Burggraben Bad Salzuflen,MEDIAN Unternehmensgruppe B.V. & Co. KG,hospital,rehabilitation,Bad Salzuflen,32105,Alte Vlothoer Straße,47-49
+334757372,way,51.4908948,7.2284387,LWL-Klinik für Psychosomatische Medizin und Psychotherapie,Landschaftsverband Westfalen-Lippe,hospital,hospital,Bochum,44791,Klinikstraße,56
+337945668,way,51.9334029,7.3539893,Christophorus Kliniken,,hospital,hospital,,,,
+356895301,way,51.8328322,8.3305795,Sankt Vinzenz Hospital,,hospital,hospital,,,,
+357147507,way,51.3362354,6.8157406,Haus Siloah,Theodor Fliedner Stiftung,hospital,,,,,
+364619027,way,50.7654183,6.0693066,Franziskushospital,Uniklinik RWTH Aachen,hospital,hospital,Aachen,52074,Morillenhang,27
+364905341,way,51.4260383,6.8867307,St. Marien-Hospital,,hospital,hospital,Mülheim an der Ruhr,45468,Kaiserstraße,50
+371413873,way,51.7890648,9.3762815,Asklepios Weserbergland-Klinik,Asklepios Kliniken,hospital,hospital,Höxter,37671,Grüne Mühle,90
+372167726,way,51.5286910,7.2265212,Marienhospital Herne,St. Elisabeth Gruppe,hospital,hospital,Herne,44625,Hölkeskampring,40
+372180307,way,51.5338627,7.2306001,Evangelisches Krankenhaus Herne Mitte,Ev. Krankenhausgemeinschaft Herne Castrop-Rauxel gGmbH,hospital,hospital,Herne,44623,Wiescherstraße,24
+378375466,way,50.8836169,6.8874454,Sana-Krankenhaus Hürth,,hospital,hospital,,,,
+379118027,way,51.2911213,6.3498661,LVR-Klinik für Orthopädie Viersen,,hospital,,,,,
+380356063,way,51.8421489,6.8608995,St. Marien-Hospital Borken,,hospital,hospital,,,,
+380357947,way,51.8398402,6.6927135,St. Vinzenz-Hospital Rhede,,hospital,hospital,,,,
+380548095,way,51.8555909,6.6270529,St. Agnes Hospital,Stiftung St. Agnes Hospital,hospital,hospital,Bocholt,46397,Barloer Weg,125
+381446537,way,51.6431235,6.4520034,Sankt Josef-Hospital,,hospital,,,,,
+387260152,way,51.7454709,7.1941866,St.-Sixtus-Hospital,Katholisches Klinikum Ruhrgebiet Nord GmbH,hospital,hospital,Haltern am See,45721,Gartenstraße,2
+388890634,way,51.9880491,7.8175660,Maria Frieden,Franziskus-Stiftung Münster,hospital,rehabilitation,Telgte,48291,Am Krankenhaus,1
+392690455,way,51.0279623,7.8465989,St. Martinus-Hospital,Katholische Hospitalgesellschaft Südwestfalen gGmbH Olpe,hospital,hospital,Olpe,57462,Hospitalweg,6
+396697731,way,51.2131737,6.7730583,Evangelisches Krankenhaus,,hospital,hospital,Düsseldorf,40217,Kirchfeldstraße,40
+398121867,way,51.2677048,7.1301853,Bethesda-Krankenhaus,,hospital,hospital,Wuppertal,42109,Hainstraße,15-35
+398419394,way,51.2076814,7.6623278,Klinikum Lüdenscheid,,hospital,hospital,Lüdenscheid,58515,Paulmannshöher Straße,14
+398603393,way,51.2083329,7.6576303,Sportklinik Hellersen,,hospital,hospital,,,,
+"412481217,way,50.7738775,6.0431219,""Klinik für Psychiatrie, Psychotherapie und Psychosomatik"",Uniklinik RWTH Aachen,hospital,hospital,Aachen,52074,Hans-Böckler-Allee,155",,,,,,,,,,,
+413460941,way,51.9607739,8.0023675,Josephs-Hospital,Stiftung Josephs-Hospital Warendorf,hospital,,Warendorf,48231,Am Krankenhaus,2
+418123569,way,51.5110291,7.4566492,St.-Johannes-Hospital,,hospital,hospital,Dortmund,44137,Johannesstraße,9-17
+425621859,way,51.8564146,9.0888281,St. Rochus Krankenhaus,Katholische Hospitalvereinigung Weser-Egge,hospital,hospital,Steinheim,32839,Nieheimer Straße,34
+429345297,way,50.7717545,6.0820052,Alexianer Krankenhaus,Alexianer Aachen GmbH,hospital,hospital,,,,
+430620067,way,51.5748129,6.9873998,St. Barbara-Hospital,Katholische Kliniken Emscher-Lippe GmbH,hospital,hospital,Gladbeck,45964,Barbarastraße,1
+436368371,way,51.7190025,8.7636941,LWL-Klinik Paderborn,,hospital,hospital,Paderborn,33098,Agathastraße,1
+436567572,way,51.4451899,7.3374023,Marien-Hospital,St. Elisabeth Gruppe,hospital,hospital,Witten,58452,Marienplatz,2
+437468773,way,50.9937501,7.1305487,Marien-Krankenhaus,,hospital,hospital,,,,
+441505932,way,51.5154027,6.7657308,Evangelisches Krankenhaus Duisburg-Nord,Evangelisches Klinikum Niederrhein,hospital,hospital,Duisburg,47169,Fahrner Straße,133
+442947225,way,51.5845028,6.2496949,Marienhospital,Katholisches Karl-Leisner-Klinikum gGmbH,hospital,hospital,,,,
+446087063,way,51.1344507,7.2223201,Krankenhaus Wermelskirchen,Krankenhaus Wermelskirchen GmbH,hospital,hospital,,,,
+448887023,way,50.7125609,7.1324916,Johanniter-Krankenhaus,,hospital,hospital,,,,
+450647402,way,50.9621118,7.1761970,Vinzenz-Pallotti-Hospital,,hospital,hospital,,,,
+462301448,way,51.6766025,6.1816030,Katholisches Karl-Leisner-Klinikum Wilhelm-Anton-Hospital Goch,,hospital,hospital,,,,
+464786917,way,51.1890873,6.3615640,Herzpark Hardterwald Kardiologische Rehabilitation,MedNation AG,hospital,hospital,,,,
+465250303,way,50.7678133,7.4518754,St. Franziskus Krankenhaus Eitorf,,hospital,hospital,Eitorf,53783,Hospitalstraße,7
+480265175,way,51.7872763,8.7996146,Klinik am Park,Medizinisches Zentrum für Gesundheit,hospital,hospital,Bad Lippspringe,33175,Auguste-Viktoria-Allee,25
+481443719,way,51.7888224,8.8041712,Kurwald-Klinik,,hospital,hospital,,,,
+483420390,way,51.7870058,8.8100806,Klinik Martinusquelle,Medizinisches Zentrum für Gesundheit Bad Lippspringe,hospital,hospital,,,,
+485026171,way,51.7822674,8.8263057,Karl-Hansen-Klinik,,hospital,hospital,,,,
+513702241,way,52.2957885,8.6038136,Krankenhaus Lübbecke,Mühlenkreisklinik AöR,hospital,hospital,Lübbecke,32312,Virchowstraße,65
+524872330,way,51.6783150,8.6180250,St. Josefs-Krankenhaus,,hospital,hospital,,,,
+530472275,way,51.5343161,7.4541768,Klinikzentrum Nord,,hospital,hospital,Dortmund,44145,Münsterstraße,240
+533910938,way,51.3089948,6.2708798,Städtisches Krankenhaus Nettetal,Städtisches Krankenhaus Nettetal GmbH,hospital,hospital,,,,
+537960045,way,50.9539691,6.9171562,Sankt Franzikus-Hospital,Cellitinnen zur hl. Maria,hospital,hospital,Köln,50825,Schönsteinstraße,63
+538743357,way,50.9915588,6.9252613,Heilig Geist-Krankenhaus,Stiftung der Cellitinnen zur hl. Maria,hospital,hospital,Köln,50737,Graseggerstraße,105
+571838954,way,51.4640955,7.3272049,Universitätsklinikum Knappschaftskrankenhaus Bochum,,hospital,hospital,Bochum,44892,In der Schornau,23-25
+609619809,way,51.9823661,8.5323312,Klinikum Bielefeld Rosenhöhe,Klinikum Bielefeld gem. GmbH,hospital,hospital,Bielefeld,33647,An der Rosenhöhe,27
+613933698,way,52.0971412,8.7502872,MEDIAN Klinik NRZ Bad Salzuflen,MEDIAN Unternehmensgruppe B.V. & Co. KG,hospital,rehabilitation,Bad Salzuflen,32105,,
+"615458015,way,51.2242748,6.4705263,""Krankenhaus Neuwerk """"Maria von den Aposteln"""""",St. Augustinus-Kliniken gGmbH,hospital,hospital,,,,",,,,,,,,,,,
+625744582,way,50.8072976,6.8086500,Marien-Hospital,Stiftung Marien-Hospital Erftstadt-Frauenthal,hospital,,,,,
+630714489,way,50.7698902,6.4879086,St. Augustinus Krankenhaus,,hospital,hospital,Düren,52355,Renkerstraße,45
+651706682,way,51.2943454,6.3493896,Kinder- und Jugendpsychiatrie,,hospital,,,,,
+656849970,way,51.2939835,6.3481954,Kinder- und Jugendpsychiatrie,,hospital,,,,,
+664877936,way,51.4768780,6.8628217,AMEOS Klinikum St. Josef Oberhausen,Ameos,hospital,hospital,Oberhausen,46045,Mülheimer Straße,83
+670540651,way,51.8942436,8.9840147,Rose Klinik,Mediclin,hospital,hospital,,,,
+671793552,way,51.5910609,7.1259954,LWL-Klinik Herten,LWL,hospital,,,,,
+671793553,way,51.5922184,7.1241373,St. Elisabeth Hospital,St. Elisabeth-Hospital Herten gGmbH,hospital,hospital,Herten,45699,Im Schloßpark,12
+671795348,way,51.5999101,7.0856080,Gertrudis-Hospital Westerholt,KKRN Katholisches Klinikum Ruhrgebiet Nord GmbH,hospital,hospital,Herten,45701,Kuhstraße,23
+686629699,way,51.4417984,8.3556930,Krankenhaus Maria-Hilf,Krankenhaus Maria Hilf GmbH,hospital,hospital,,,,
+689365264,way,52.0144103,8.5445336,Klinikum Bielefeld Mitte,Klinikum Bielefeld gem. GmbH,hospital,hospital,Bielefeld,33604,Teutoburger Straße,50
+690262430,way,52.0134833,8.5255207,Evangelisches Klinikum Bethel,Evangelisches Klinikum Bethel gGmbH,hospital,hospital,Bielefeld,33617,Kantensiek,11
+704961354,way,50.7522838,7.0434075,Kinderneurologisches Zentrum KiNZ im Gustav-Heinemann-Haus,LVR-Klinik Bonn,hospital,hospital,Bonn,53119,Waldenburger Ring,46
+706220475,way,51.0603711,8.4026673,Vitrea Klinik Bad Berleburg,VITREA Klinik Bad Berleburg GmbH,hospital,hospital,Bad Berleburg,57319,An der Gontardslust,7
+707911629,way,52.0119323,8.5300139,Kinderzentrum Bethel,Evangelisches Klinikum Bethel gGmbH,hospital,hospital,Bielefeld,33617,Grenzweg,10
+713683252,way,50.8218698,6.4802244,Forensische Klinik,Landschaftsverband Rheinland,hospital,hospital,Düren,52353,Akazienstraße,67-69
+757520095,way,51.5240469,7.3672633,Katholisches Krankenhaus Dortmund-West,Katholische St. Lukas Gesellschaft,hospital,hospital,Dortmund,44379,Zollernstraße,40
+762065814,way,51.5341244,6.9179798,Marienhospital Bottrop,,hospital,hospital,,,,
+767846867,way,51.6199652,7.1759926,Klinikum Vest Recklinghausen,Klinikum Vest GmbH,hospital,hospital,Recklinghausen,45657,Dorstener Straße,151
+767846868,way,51.6524123,7.0840208,Marien-Hospital Marl,KKRN Katholisches Klinikum Ruhrgebiet Nord GmbH,hospital,hospital,Marl,45768,Hervester Straße,57
+767846869,way,51.5468489,7.3159072,St. Rochus-Hospital,,hospital,hospital,Castrop-Rauxel,44575,Glückaufstraße,10
+767846870,way,51.5673914,7.3200068,Evangelisches Krankenhaus Castrop-Rauxel,,hospital,hospital,,,,
+767846871,way,51.6208689,7.3873629,St.-Laurentius-Stift,,hospital,hospital,Waltrop,45731,Hochstraße,20
+780990367,way,51.3759004,6.5149234,Helios Cäcilien-Hospital Hüls,Helios Kliniken,hospital,hospital,,,,
+781282377,way,51.4729035,6.7112415,Helios Rhein Klinik,Helios Kliniken,hospital,hospital,Duisburg,47139,Ahrstraße,100
+781309414,way,51.3970798,6.7008209,Bertha-Krankenhaus,Sana,hospital,hospital,Duisburg,47229,Maiblumenstraße,5
+784582241,way,51.2132298,6.6585845,Johanna-Etienne Krankenhaus,Sankt-Augustinus-Gruppe,hospital,hospital,Neuss,41462,Am Hasenberg,46
+789811538,way,51.2313187,6.7272689,Schön Klinik Düsseldorf,Schön Klinik,hospital,hospital,Düsseldorf,40549,Am Heerdter Krankenhaus,2
+794999307,way,51.5513040,7.9063043,Mariannen-Hospital Werl,Katholischer Hospitalverbund Hellweg,hospital,hospital,Werl,59457,Unnaer Straße,15
+814329300,way,50.5925620,6.6511944,Kreiskrankenhaus Mechernich,Kreiskrankenhaus Mechernich GmbH,hospital,hospital,Mechernich,53894,Sankt-Elisabeth-Straße,2-6
+814527674,way,51.0650983,6.0949377,Städtisches Krankenhaus Heinsberg,,hospital,hospital,,,,
+814529576,way,50.9260294,6.3638991,Krankenhaus Jülich,Stadt Jülich,hospital,hospital,Jülich,52428,Kurfürstenstraße,22
+814906030,way,51.3859744,8.5819695,Städtisches Krankenhaus Maria-Hilf,Städt. Krankenhaus Maria-Hilf Brilon gGmbH,hospital,hospital,Brilon,59929,Am Schönschede,1
+820476055,way,51.1044965,7.0380879,Klinik Roderbirken,Deutsche Rentenversicherung Rheinland,hospital,hospital,,,,
+822801635,way,51.4754955,6.9496125,Kath. Klinikum Philippusstift,,hospital,hospital,,,,
+823074280,way,50.6476461,7.2259944,Cura Krankenhaus Bad Honnef,Gemeinnützige Gesellschaft der Franziskanerinnen zu Olpe mbH,hospital,hospital,,,,
+823077474,way,50.7360583,7.1186239,Sankt Josef,Gemeinnützige Gesellschaft der Franziskanerinnen zu Olpe mbH,hospital,hospital,,,,
+823388726,way,50.7992103,7.2062373,Helios Klinikum Siegburg,Helios Kliniken,hospital,hospital,,,,
+823505773,way,51.0745480,6.3126399,Hermann-Josef Krankenhaus,,hospital,hospital,,,,
+825051396,way,51.7350197,9.0364953,Marcus Klinik,Marcus Klinik GmbH & Co. KG,hospital,rehabilitation,,,,
+828707961,way,51.5096489,6.8539064,Johanniter-Krankenhaus,Johanniterorden,hospital,hospital,,,,
+828728271,way,52.2082895,7.0208279,St. Antonius-Hospital,,hospital,hospital,,,,
+828743452,way,52.1987656,7.8434526,Helios Klinik Lengerich,Helios Kliniken,hospital,hospital,Lengerich,49525,Martin-Luther-Straße,49
+828745613,way,52.0545192,8.3548009,Klinikum Halle (Westf.),Betriebsleitung der Klinikum Bielefeld gem. GmbH,hospital,hospital,,,,
+829213973,way,51.7854303,9.3654636,St. Ansgar Krankenhaus,Kath. Hospitalvereinigung Weser-Egge gGmbH,hospital,hospital,,,,
+838288581,way,51.7082938,7.8410150,St. Barbara Klinik,,hospital,hospital,,,,
+859201589,way,52.0227162,8.5231108,Franziskus Hospital,Franziskus Hospital Bielefeld,hospital,hospital,Bielefeld,33615,Kiskerstraße,26
+878240809,way,50.8217851,6.9853126,Dreifaltigkeits-Krankenhaus,Katharina Kasper ViaSalus GmbH,hospital,hospital,Wesseling,50389,Bonner Straße,84
+886242301,way,51.4028625,7.1350495,St. Elisabeth-Krankenhaus,Kath.Kliniken Ruhrhalbinsel,hospital,hospital,,,,
+891248338,way,50.9276265,6.9255891,Evangelisches Krankenhaus Köln-Weyertal,,hospital,hospital,Köln,50931,Weyertal,76
+891603853,way,51.1847942,7.0701213,Klinikum Solingen,,hospital,hospital,,,,
+894962571,way,52.0424293,8.5402014,Johannesstift,Evangelisches Klinikum Bethel gGmbH,hospital,hospital,Bielefeld,33611,Schildescher Straße,99
+896299841,way,50.7283290,7.0983726,Gemeinschaftskrankenhaus Bonn Haus Sankt Petrus,Gemeinschaftskrankenhaus Bonn gGmbH,hospital,hospital,Bonn,53113,Bonner Talweg,4-6
+915399609,way,51.4922400,8.1173597,Dr. Becker Klinik Möhnesee,Dr. Becker Klinikgesellschaft mbH & Co. KG,hospital,rehabilitation,Möhnesee,59519,Schnappweg,2
+922845813,way,50.9521023,6.6374387,Maria-Hilf-Krankenhaus,Maria-Hilf-Krankenhaus Bergheim/Erft gGmbH,hospital,hospital,,,,
+950128470,way,50.7172056,7.0938969,Sankt-Marien-Hospital Bonn,Gemeinnützige Gesellschaft der Franziskanerinnen zu Olpe mbH,hospital,hospital,Bonn,53115,Robert-Koch-Straße,1
+1000033463,way,51.2500355,7.1440753,Sana Kinder- und Jugendpsychiatrie,,hospital,hospital,,,,
+1010295641,way,51.4120651,6.6992298,Johanniter Krankenhaus Rheinhausen,,hospital,hospital,Duisburg,47228,Kreuzacker,1-7
+1010349145,way,51.1984382,7.3511309,Sana-Krankenhaus Radevormwald,Sana Krankenhaus Radevormwald gGmbH,hospital,hospital,Radevormwald,42477,Siepenstraße,33
+1013352675,way,51.2595431,7.1429700,Krankenhaus St. Josef,Klinikverbund St. Antonius und St. Josef GmbH,hospital,hospital,,,,
+1021515220,way,51.7154290,8.3403924,Klinik Eichholz,,hospital,rehabilitation,,,,
+1035382903,way,51.2501479,7.1331649,HELIOS-Klinik Elberfeld,Helios Kliniken,hospital,hospital,,,Arrenberger Straße,20
+1046163358,way,50.8437102,6.1108483,VIALIFE Campus Bardenberg,VIALIFE Reha Bardenberg GmbH,hospital,rehabilitation,Würselen,52146,Dr.-Hans-Böckler-Platz,1
+1078499559,way,51.6847853,8.3423690,Christliches Krankenhaus (Wiedenbrücker Straße),Klinikum Lippstadt GmbH,hospital,hospital,Lippstadt,59555,Wiedenbrücker Straße,33
+1088863587,way,51.2056692,7.2259558,Evangelische Stiftung Tannenhof,,hospital,hospital,Remscheid,42899,Remscheider Straße,76
+1095577939,way,51.1932756,8.5373788,St. Franziskus-Hospital Winterberg,St. Franziskus-Hospital Winterberg gGmbH,hospital,hospital,Winterberg,59955,Franziskusstraße,2
+1113597988,way,51.8219153,8.1424854,Marienhospital,,hospital,hospital,,,,
+1119494161,way,51.5818964,7.0480760,Sankt-Marien-Hospital Buer,,hospital,hospital,Gelsenkirchen,45894,Mühlenstraße,5
+1127489372,way,51.8265562,7.2819221,Christophorus Klinik am Schlossgarten,,hospital,hospital,,,,
+1137007058,way,52.3259828,7.5392679,LWL-Therapiezentrum für Forensische Psychiatrie Münsterland,Landschaftsverband Westfalen-Lippe,hospital,hospital,Hörstel,48477,An der Startbahn,1
+1158134985,way,52.0113194,8.5314571,Kinderzentrum Haus 2,Evangelisches Klinikum Bethel gGmbH,hospital,hospital,Bielefeld,33617,Grenzweg,14
+1159316092,way,52.0069768,8.5281024,Krankenhaus Mara,,hospital,hospital,Bielefeld,33617,Maraweg,21
+1167768612,way,51.5027431,7.3300121,Knappschaftskrankenhaus Lütgendortmund,,hospital,hospital,Dortmund,44388,Volksgartenstraße,40
+1175607876,way,50.8517284,8.0182242,Diakonie Klinikum Jung-Stilling,Diakonie Klinikum GmbH,hospital,hospital,,,,
+1192128822,way,51.0730179,6.8086842,Rheinland Klinikum Dormagen,,hospital,hospital,Dormagen,41540,Dr.-Geldmacher-Straße,20
+1228899871,way,51.5282294,6.3272743,St.-Clemens-Hospital,,hospital,hospital,Geldern,47608,Clemensstraße,6
+1230191964,way,50.9665107,7.0581037,Krankenhaus Holweide,Kliniken der Stadt Köln gGmbH,hospital,hospital,,,,
+1248295361,way,51.9098530,7.6345117,Herz-Jesu-Krankenhaus,St. Franziskus-Stiftung Münster,hospital,hospital,,,,
+1271102549,way,51.4532651,6.7099550,Helios Klinik Duisburg Homberg,Helios Kliniken,hospital,hospital,Duisburg,47198,Johannisstraße,21
+1271122319,way,51.1132924,7.3854987,Helios Klinik Wipperfürth,Helios Kliniken,hospital,hospital,Wipperfürth,51688,Alte-Kölner-Straße,9
+1274650636,way,51.2131947,7.8867037,Krankenhaus Plettenberg,radprax Krankenhaus Plettenberg GmbH,hospital,,,,,
+1274654638,way,51.2570778,7.7654125,Stadtklinik Werdohl,,hospital,hospital,,,,
+1274662685,way,51.4368749,7.8006684,St. Vincent Krankenhaus,,hospital,hospital,,,,
+"1350870577,way,51.1303956,6.9416178,GFO Kliniken Mettmann-Süd St. Martinus Krankenhaus,""Gemeinnützige Gesellschaft der Franziskanerinnen zu Olpe, Maria-Theresia-Str. 30a, 57462 Olpe"",hospital,hospital,,,,",,,,,,,,,,,
+1377747448,way,51.4014473,8.0727986,Marienhospital,,hospital,hospital,,,,
+1396830777,way,52.4305234,8.6105212,Krankenhaus Rahden,,hospital,hospital,Rahden,32369,Hohe Mühle,3
+1464107327,way,51.3525109,6.6480287,Helios St. Josefshospital Uerdingen,Helios Kliniken,hospital,hospital,Krefeld,47829,Kurfürstenstraße,69
+1506663964,way,50.7023793,7.1005497,Klinik für Palliativmedizin,Uniklinikum Bonn,hospital,hospital,,,,
+75267,relation,51.5027431,7.3300121,Knappschaftskrankenhaus Lütgendortmund,,hospital,,,,,
+109614,relation,51.5083657,7.4574824,Klinikzentrum Mitte,Klinikum Dortmund gGmbH,hospital,,Dortmund,44137,Beurhausstraße,40
+547818,relation,51.5027166,7.3268089,Wohn- und Pflegezentrum St. Barbara,Caritas Dortmund,hospital,,,,,
+1263798,relation,51.6596685,6.6550799,Evangelisches Krankenhaus Wesel,Evangelisches Krankenhaus Wesel GmbH,hospital,hospital,Wesel,46485,Schermbecker Landstraße,88
+1326884,relation,51.1681662,6.9430442,GFO-Kliniken Mettmann-Süd,GFO-Gruppe,hospital,hospital,Hilden,40724,Walder Straße,34-38
+1437871,relation,51.1801037,7.1805716,Fabricius-Klinik,,hospital,hospital,Remscheid,42853,Brüderstraße,65
+1464095,relation,51.1959746,6.7894365,Universitätsklinikum Düsseldorf,,hospital,hospital,Düsseldorf,40225,Moorenstraße,5
+1810266,relation,50.7768538,6.0433717,Uniklinik RWTH Aachen,,hospital,hospital,Aachen,52074,Pauwelsstraße,30
+1851113,relation,50.7077079,7.0325135,Helios Klinikum Bonn/Rhein-Sieg,Helios Kliniken,hospital,hospital,Bonn,53123,Von-Hompesch-Straße,1
+2326560,relation,51.1614079,7.1893804,Sana-Klinikum Remscheid,,hospital,hospital,,,,
+2560523,relation,51.6555368,6.6110822,Marien-Hospital,,hospital,hospital,Wesel,46483,Pastor-Janßen-Straße,8-38
+3018999,relation,51.6151728,8.3387207,Marien-Hospital Erwitte,Dreifaltigkeits-Hospital gGmbH,hospital,hospital,Erwitte,59597,Von-Droste-Straße,14
+3523663,relation,51.5871717,8.1705369,Klinik am Hellweg,,hospital,hospital,Bad Sassendorf,59505,Friedrichstraße,6
+4172369,relation,51.6902634,7.8431249,Klinik für Manuelle Therapie,,hospital,,Hamm,,Ostenallee,83
+5587209,relation,51.4874585,9.1409444,HELIOS Klinikum Warburg,Helios Kliniken,hospital,hospital,Warburg,34414,Hüffertstraße,50
+5598673,relation,51.3000991,6.8591670,Fachklinik 360°,,hospital,hospital,Ratingen,40882,Rosenstraße,2
+6074673,relation,51.0323413,7.0331652,Städtisches Klinikum Leverkusen,,hospital,hospital,Leverkusen,51375,Am Gesundheitspark,11
+6923168,relation,50.6047475,6.3014279,Eifelklinik St. Brigida,Eifelklinik St. Brigida GmbH & Co. KG,hospital,hospital,Simmerath,52152,Kammerbruchstraße,8
+7092221,relation,51.4444800,7.5746686,Marienkrankenhaus Schützenstraße,Marienkrankenhaus gGmbH,hospital,hospital,Schwerte,58239,Schützenstraße,9
+8659195,relation,50.5333723,6.4874190,Krankenhaus Schleiden,,hospital,hospital,Schleiden,53937,Am Hähnchen,36
+9237389,relation,51.5900766,7.4421823,Klinik am Park,,hospital,hospital,Lünen,44536,Brechtener Straße,59
+9980832,relation,51.9625689,7.5957500,Universitätsklinikum Münster,,hospital,hospital,Münster,48149,Albert-Schweitzer-Straße,33
+12463879,relation,51.4807130,7.5098542,Hüttenhospital,,hospital,hospital,Dortmund,44269,Am Marksbach,28
+13028891,relation,51.1130653,7.3853560,Helios Klinik Wipperfürth,Helios Kliniken,hospital,hospital,Wipperfürth,51688,Alte-Kölner-Straße,9
+13363262,relation,51.5543461,7.5829378,St.-Elisabeth Krankenhaus Dortmund-Kurl,,hospital,hospital,Dortmund,44319,Kurler Straße,130
+13431437,relation,51.4851208,7.5052045,St.-Josefs-Hospital K14,,hospital,hospital,Dortmund,44263,Wilhelm-Schmidt-Straße,4
+13756264,relation,50.7000917,7.1042362,Universitätsklinikum Bonn,Universitätsklinikum Bonn AöR,hospital,hospital,,,Venusberg-Campus,1
+15700968,relation,51.9790205,7.7639045,Sankt Rochus-Hospital Telgte,St. Franziskus-Stiftung Münster,hospital,hospital,,,,
+18240909,relation,51.4347056,6.9883548,Universitätsklinikum Essen,Universitätsklinikum Essen,hospital,hospital,,,,
+18690596,relation,51.7526753,8.0388477,St. Elisabeth-Hospital,St. Franziskus-Stiftung Münster,hospital,hospital,Beckum,59269,Elisabethstraße,10
+19117004,relation,51.5333427,7.6765396,Christliches Klinikum Unna gGmbH / Standort West (CKU West),,hospital,hospital,Unna,59423,Holbeinstraße,10
+"19724581,relation,51.1523406,6.8717482,Sana Krankenhaus Benrath,""Sana Kliniken Düsseldorf GmbH, Gräulinger Straße 120, 40625 Düsseldorf"",hospital,hospital,,,,",,,,,,,,,,,

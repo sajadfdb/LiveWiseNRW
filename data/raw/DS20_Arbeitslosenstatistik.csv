@@ -1,0 +1,500 @@
+jahr;regionalcode;raumname;arbeitslose_insgesamt_anzahl;arbeitslose_auslaender_anzahl
+2025;5;Nordrhein-Westfalen;783416;305282
+2025;51;  Düsseldorf, Regierungsbezirk;255097;105071
+2025;5111;    Düsseldorf, krfr. Stadt;28819;12229
+2025;5112;    Duisburg, krfr. Stadt;35261;16697
+2025;5113;    Essen, krfr. Stadt;35270;15648
+2025;5114;    Krefeld, krfr. Stadt;13818;5505
+2025;5116;    Mönchengladbach, krfr. Stadt;15604;5752
+2025;5117;    Mülheim an der Ruhr, krfr. Stadt;7172;3375
+2025;5119;    Oberhausen, krfr. Stadt;12743;5061
+2025;5120;    Remscheid, krfr. Stadt;5066;2087
+2025;5122;    Solingen, krfr. Stadt;7460;3169
+2025;5124;    Wuppertal, krfr. Stadt;20162;9467
+2025;5154;    Kleve, Kreis;10866;4262
+2025;5154004;      Bedburg-Hau;410;186
+2025;5154008;      Emmerich am Rhein, Stadt;1277;546
+2025;5154012;      Geldern, Stadt;1317;497
+2025;5154016;      Goch, Stadt;1245;470
+2025;5154020;      Issum;313;148
+2025;5154024;      Kalkar, Stadt;426;143
+2025;5154028;      Kerken;324;142
+2025;5154032;      Kevelaer, Stadt;899;346
+2025;5154036;      Kleve, Stadt;2332;874
+2025;5154040;      Kranenburg;222;112
+2025;5154044;      Rees, Stadt;751;207
+2025;5154048;      Rheurdt;182;97
+2025;5154052;      Straelen, Stadt;386;191
+2025;5154056;      Uedem;287;134
+2025;5154060;      Wachtendonk;202;82
+2025;5154064;      Weeze;296;86
+2025;5158;    Mettmann, Kreis;18978;7251
+2025;5158004;      Erkrath, Stadt;1880;752
+2025;5158008;      Haan, Stadt;1027;366
+2025;5158012;      Heiligenhaus, Stadt;1104;442
+2025;5158016;      Hilden, Stadt;2016;711
+2025;5158020;      Langenfeld (Rhld.), Stadt;1870;614
+2025;5158024;      Mettmann, Stadt;1323;492
+2025;5158026;      Monheim am Rhein, Stadt;2022;813
+2025;5158028;      Ratingen, Stadt;3399;1249
+2025;5158032;      Velbert, Stadt;3636;1546
+2025;5158036;      Wülfrath, Stadt;703;266
+2025;5162;    Rhein-Kreis Neuss;15892;6085
+2025;5162004;      Dormagen, Stadt;2098;810
+2025;5162008;      Grevenbroich, Stadt;2311;941
+2025;5162012;      Jüchen, Stadt;659;190
+2025;5162016;      Kaarst, Stadt;1180;497
+2025;5162020;      Korschenbroich, Stadt;734;247
+2025;5162022;      Meerbusch, Stadt;1669;592
+2025;5162024;      Neuss, Stadt;6948;2715
+2025;5162028;      Rommerskirchen;295;92
+2025;5166;    Viersen, Kreis;9763;2825
+2025;5166004;      Brüggen;463;141
+2025;5166008;      Grefrath;385;128
+2025;5166012;      Kempen, Stadt;906;248
+2025;5166016;      Nettetal, Stadt;1368;443
+2025;5166020;      Niederkrüchten;453;125
+2025;5166024;      Schwalmtal;667;192
+2025;5166028;      Tönisvorst, Stadt;791;239
+2025;5166032;      Viersen, Stadt;3287;829
+2025;5166036;      Willich, Stadt;1443;480
+2025;5170;    Wesel, Kreis;18221;5660
+2025;5170004;      Alpen;252;82
+2025;5170008;      Dinslaken, Stadt;2880;980
+2025;5170012;      Hamminkeln, Stadt;626;162
+2025;5170016;      Hünxe;346;120
+2025;5170020;      Kamp-Lintfort, Stadt;1752;522
+2025;5170024;      Moers, Stadt;5271;1825
+2025;5170028;      Neukirchen-Vluyn, Stadt;1018;294
+2025;5170032;      Rheinberg, Stadt;877;198
+2025;5170036;      Schermbeck;391;130
+2025;5170040;      Sonsbeck;227;80
+2025;5170044;      Voerde (Niederrhein), Stadt;1410;347
+2025;5170048;      Wesel, Stadt;2668;786
+2025;5170052;      Xanten, Stadt;504;137
+2025;53;  Köln, Regierungsbezirk;183143;68036
+2025;5313;    Aachen, krfr. Stadt;-;-
+2025;5314;    Bonn, krfr. Stadt;13710;5453
+2025;5315;    Köln, krfr. Stadt;56541;22705
+2025;5316;    Leverkusen, krfr. Stadt;6800;2659
+2025;5334;    Städteregion Aachen (einschl. Stadt Aachen);24645;9164
+2025;5334002;      Aachen, krfr. Stadt (ab 21.10.2009);12046;4943
+2025;5334004;      Alsdorf, Stadt (ab 21.10.2009);2491;815
+2025;5334008;      Baesweiler, Stadt (ab 21.10.2009);1190;429
+2025;5334012;      Eschweiler, Stadt (ab 21.10.2009);2383;786
+2025;5334016;      Herzogenrath, Stadt (ab 21.10.2009);1691;551
+2025;5334020;      Monschau, Stadt (ab 21.10.2009);308;102
+2025;5334024;      Roetgen (ab 21.10.2009);185;65
+2025;5334028;      Simmerath (ab 21.10.2009);427;103
+2025;5334032;      Stolberg (Rhld.), Stadt (ab 21.10.2009);2474;877
+2025;5334036;      Würselen, Stadt (ab 21.10.2009);1451;493
+2025;5354;    Aachen, Kreis;-;-
+2025;5354004;      Alsdorf, Stadt;-;-
+2025;5354008;      Baesweiler, Stadt;-;-
+2025;5354012;      Eschweiler, Stadt;-;-
+2025;5354016;      Herzogenrath, Stadt;-;-
+2025;5354020;      Monschau, Stadt;-;-
+2025;5354024;      Roetgen;-;-
+2025;5354028;      Simmerath;-;-
+2025;5354032;      Stolberg (Rhld.), Stadt;-;-
+2025;5354036;      Würselen, Stadt;-;-
+2025;5358;    Düren, Kreis;11324;3967
+2025;5358004;      Aldenhoven;635;194
+2025;5358008;      Düren, Stadt;5585;2103
+2025;5358012;      Heimbach, Stadt;153;55
+2025;5358016;      Hürtgenwald;218;73
+2025;5358020;      Inden;208;84
+2025;5358024;      Jülich, Stadt;1237;404
+2025;5358028;      Kreuzau;480;126
+2025;5358032;      Langerwehe;394;146
+2025;5358036;      Linnich, Stadt;521;185
+2025;5358040;      Merzenich;311;112
+2025;5358044;      Nideggen, Stadt;261;73
+2025;5358048;      Niederzier;495;150
+2025;5358052;      Nörvenich;328;108
+2025;5358056;      Titz;252;82
+2025;5358060;      Vettweiß;245;72
+2025;5362;    Rhein-Erft-Kreis;17334;6532
+2025;5362004;      Bedburg, Stadt;778;274
+2025;5362008;      Bergheim, Stadt;2913;1276
+2025;5362012;      Brühl, Stadt;1695;705
+2025;5362016;      Elsdorf, Stadt;758;243
+2025;5362020;      Erftstadt, Stadt;1315;346
+2025;5362024;      Frechen, Stadt;1939;768
+2025;5362028;      Hürth, Stadt;2212;709
+2025;5362032;      Kerpen, Stadt;2661;1041
+2025;5362036;      Pulheim, Stadt;1401;456
+2025;5362040;      Wesseling, Stadt;1662;714
+2025;5366;    Euskirchen, Kreis;6417;1852
+2025;5366004;      Bad Münstereifel, Stadt;425;106
+2025;5366008;      Blankenheim;288;76
+2025;5366012;      Dahlem;121;36
+2025;5366016;      Euskirchen, Stadt;2460;768
+2025;5366020;      Hellenthal;231;64
+2025;5366024;      Kall;328;86
+2025;5366028;      Mechernich, Stadt;819;224
+2025;5366032;      Nettersheim;166;37
+2025;5366036;      Schleiden, Stadt;469;135
+2025;5366040;      Weilerswist;499;159
+2025;5366044;      Zülpich, Stadt;613;162
+2025;5370;    Heinsberg, Kreis;8705;2595
+2025;5370004;      Erkelenz, Stadt;1236;331
+2025;5370008;      Gangelt;327;108
+2025;5370012;      Geilenkirchen, Stadt;1072;367
+2025;5370016;      Heinsberg, Stadt;1521;459
+2025;5370020;      Hückelhoven, Stadt;1631;501
+2025;5370024;      Selfkant;238;119
+2025;5370028;      Übach-Palenberg, Stadt;1041;297
+2025;5370032;      Waldfeucht;216;67
+2025;5370036;      Wassenberg, Stadt;650;173
+2025;5370040;      Wegberg, Stadt;773;173
+2025;5374;    Oberbergischer Kreis;8611;2815
+2025;5374004;      Bergneustadt, Stadt;876;375
+2025;5374008;      Engelskirchen;460;141
+2025;5374012;      Gummersbach, Stadt;2099;781
+2025;5374016;      Hückeswagen, Stadt;473;123
+2025;5374020;      Lindlar;447;151
+2025;5374024;      Marienheide;354;131
+2025;5374028;      Morsbach;268;73
+2025;5374032;      Nümbrecht;382;77
+2025;5374036;      Radevormwald, Stadt;830;275
+2025;5374040;      Reichshof;518;126
+2025;5374044;      Waldbröl, Stadt;767;238
+2025;5374048;      Wiehl, Stadt;598;173
+2025;5374052;      Wipperfürth, Stadt;539;151
+2025;5378;    Rheinisch-Bergischer Kreis;9584;3289
+2025;5378004;      Bergisch Gladbach, Stadt;4151;1494
+2025;5378008;      Burscheid, Stadt;723;255
+2025;5378012;      Kürten;610;173
+2025;5378016;      Leichlingen (Rhld.), Stadt;897;309
+2025;5378020;      Odenthal;337;96
+2025;5378024;      Overath, Stadt;820;293
+2025;5378028;      Rösrath, Stadt;945;303
+2025;5378032;      Wermelskirchen, Stadt;1101;367
+2025;5382;    Rhein-Sieg-Kreis;19471;7007
+2025;5382004;      Alfter;662;213
+2025;5382008;      Bad Honnef, Stadt;662;260
+2025;5382012;      Bornheim, Stadt;1212;454
+2025;5382016;      Eitorf;830;363
+2025;5382020;      Hennef (Sieg), Stadt;1395;442
+2025;5382024;      Königswinter, Stadt;1170;442
+2025;5382028;      Lohmar, Stadt;763;256
+2025;5382032;      Meckenheim, Stadt;728;275
+2025;5382036;      Much;391;98
+2025;5382040;      Neunkirchen-Seelscheid;509;172
+2025;5382044;      Niederkassel, Stadt;1120;441
+2025;5382048;      Rheinbach, Stadt;729;259
+2025;5382052;      Ruppichteroth;312;82
+2025;5382056;      Sankt Augustin, Stadt;2118;785
+2025;5382060;      Siegburg, Stadt;1902;710
+2025;5382064;      Swisttal;453;124
+2025;5382068;      Troisdorf, Stadt;3241;1269
+2025;5382072;      Wachtberg;458;162
+2025;5382076;      Windeck;818;201
+2025;55;  Münster, Regierungsbezirk;103396;40691
+2025;5512;    Bottrop, krfr. Stadt;5117;1768
+2025;5513;    Gelsenkirchen, krfr. Stadt;20770;9547
+2025;5515;    Münster, krfr. Stadt;9600;3209
+2025;5554;    Borken, Kreis;10360;3978
+2025;5554004;      Ahaus, Stadt;860;321
+2025;5554008;      Bocholt, Stadt;2757;965
+2025;5554012;      Borken, Stadt;1143;385
+2025;5554016;      Gescher, Stadt;396;153
+2025;5554020;      Gronau (Westf.), Stadt;1855;745
+2025;5554024;      Heek;141;63
+2025;5554028;      Heiden;202;94
+2025;5554032;      Isselburg, Stadt;313;121
+2025;5554036;      Legden;218;116
+2025;5554040;      Raesfeld;234;92
+2025;5554044;      Reken;278;124
+2025;5554048;      Rhede, Stadt;401;139
+2025;5554052;      Schöppingen;86;38
+2025;5554056;      Stadtlohn, Stadt;538;248
+2025;5554060;      Südlohn;103;26
+2025;5554064;      Velen, Stadt;310;124
+2025;5554068;      Vreden, Stadt;524;224
+2025;5558;    Coesfeld, Kreis;5436;2383
+2025;5558004;      Ascheberg;295;147
+2025;5558008;      Billerbeck, Stadt;212;106
+2025;5558012;      Coesfeld, Stadt;1042;416
+2025;5558016;      Dülmen, Stadt;1164;478
+2025;5558020;      Havixbeck;269;136
+2025;5558024;      Lüdinghausen, Stadt;686;290
+2025;5558028;      Nordkirchen;268;121
+2025;5558032;      Nottuln;490;212
+2025;5558036;      Olfen, Stadt;312;132
+2025;5558040;      Rosendahl;169;79
+2025;5558044;      Senden;529;266
+2025;5562;    Recklinghausen, Kreis;28709;10607
+2025;5562004;      Castrop-Rauxel, Stadt;2923;922
+2025;5562008;      Datteln, Stadt;1615;556
+2025;5562012;      Dorsten, Stadt;2679;804
+2025;5562014;      Gladbeck, Stadt;4396;1908
+2025;5562016;      Haltern am See, Stadt;841;281
+2025;5562020;      Herten, Stadt;3051;1253
+2025;5562024;      Marl, Stadt;4683;1705
+2025;5562028;      Oer-Erkenschwick, Stadt;1342;499
+2025;5562032;      Recklinghausen, Stadt;6186;2373
+2025;5562036;      Waltrop, Stadt;994;306
+2025;5566;    Steinfurt, Kreis;14034;5529
+2025;5566004;      Altenberge;270;128
+2025;5566008;      Emsdetten, Stadt;1045;412
+2025;5566012;      Greven, Stadt;1155;435
+2025;5566016;      Hörstel, Stadt;523;233
+2025;5566020;      Hopsten;171;72
+2025;5566024;      Horstmar, Stadt;209;94
+2025;5566028;      Ibbenbüren, Stadt;1582;542
+2025;5566032;      Ladbergen;162;65
+2025;5566036;      Laer;185;80
+2025;5566040;      Lengerich, Stadt;624;248
+2025;5566044;      Lienen;221;89
+2025;5566048;      Lotte;498;189
+2025;5566052;      Metelen;191;95
+2025;5566056;      Mettingen;272;108
+2025;5566060;      Neuenkirchen;397;184
+2025;5566064;      Nordwalde;253;125
+2025;5566068;      Ochtrup, Stadt;663;285
+2025;5566072;      Recke;291;134
+2025;5566076;      Rheine, Stadt;2991;1091
+2025;5566080;      Saerbeck;177;87
+2025;5566084;      Steinfurt, Stadt;1405;502
+2025;5566088;      Tecklenburg, Stadt;204;85
+2025;5566092;      Westerkappeln;327;129
+2025;5566096;      Wettringen;221;118
+2025;5570;    Warendorf, Kreis;9371;3672
+2025;5570004;      Ahlen, Stadt;2651;1146
+2025;5570008;      Beckum, Stadt;1543;528
+2025;5570012;      Beelen;178;87
+2025;5570016;      Drensteinfurt, Stadt;392;143
+2025;5570020;      Ennigerloh, Stadt;648;239
+2025;5570024;      Everswinkel;232;99
+2025;5570028;      Oelde, Stadt;886;364
+2025;5570032;      Ostbevern;281;103
+2025;5570036;      Sassenberg, Stadt;363;140
+2025;5570040;      Sendenhorst, Stadt;381;149
+2025;5570044;      Telgte, Stadt;479;177
+2025;5570048;      Wadersloh;298;108
+2025;5570052;      Warendorf, Stadt;1040;390
+2025;57;  Detmold, Regierungsbezirk;73960;26343
+2025;5711;    Bielefeld, krfr. Stadt;17086;7027
+2025;5754;    Gütersloh, Kreis;11055;4357
+2025;5754004;      Borgholzhausen, Stadt;233;84
+2025;5754008;      Gütersloh, Stadt;3805;1552
+2025;5754012;      Halle (Westf.), Stadt;572;179
+2025;5754016;      Harsewinkel, Stadt;758;319
+2025;5754020;      Herzebrock-Clarholz;401;180
+2025;5754024;      Langenberg;183;55
+2025;5754028;      Rheda-Wiedenbrück, Stadt;1584;726
+2025;5754032;      Rietberg, Stadt;811;308
+2025;5754036;      Schloß Holte-Stukenbrock, Stadt;669;235
+2025;5754040;      Steinhagen;520;166
+2025;5754044;      Verl, Stadt;618;228
+2025;5754048;      Versmold, Stadt;614;226
+2025;5754052;      Werther (Westf.), Stadt;288;98
+2025;5758;    Herford, Kreis;8964;2939
+2025;5758004;      Bünde, Stadt;1516;507
+2025;5758008;      Enger, Stadt;597;183
+2025;5758012;      Herford, Stadt;3226;1132
+2025;5758016;      Hiddenhausen;590;184
+2025;5758020;      Kirchlengern;458;125
+2025;5758024;      Löhne, Stadt;1447;481
+2025;5758028;      Rödinghausen;233;64
+2025;5758032;      Spenge, Stadt;378;122
+2025;5758036;      Vlotho, Stadt;519;142
+2025;5762;    Höxter, Kreis;3525;1026
+2025;5762004;      Bad Driburg, Stadt;518;136
+2025;5762008;      Beverungen, Stadt;397;110
+2025;5762012;      Borgentreich, Stadt;163;29
+2025;5762016;      Brakel, Stadt;388;128
+2025;5762020;      Höxter, Stadt;716;228
+2025;5762024;      Marienmünster, Stadt;104;32
+2025;5762028;      Nieheim, Stadt;145;52
+2025;5762032;      Steinheim, Stadt;287;82
+2025;5762036;      Warburg, Stadt;601;172
+2025;5762040;      Willebadessen, Stadt;204;57
+2025;5766;    Lippe, Kreis;11350;3350
+2025;5766004;      Augustdorf;269;82
+2025;5766008;      Bad Salzuflen, Stadt;2176;807
+2025;5766012;      Barntrup, Stadt;226;50
+2025;5766016;      Blomberg, Stadt;326;72
+2025;5766020;      Detmold, Stadt;2963;916
+2025;5766024;      Dörentrup;194;34
+2025;5766028;      Extertal;382;69
+2025;5766032;      Horn-Bad Meinberg, Stadt;654;197
+2025;5766036;      Kalletal;364;64
+2025;5766040;      Lage, Stadt;1160;322
+2025;5766044;      Lemgo, Stadt;1086;286
+2025;5766048;      Leopoldshöhe;390;121
+2025;5766052;      Lügde, Stadt;222;64
+2025;5766056;      Oerlinghausen, Stadt;478;144
+2025;5766060;      Schieder-Schwalenberg, Stadt;162;39
+2025;5766064;      Schlangen;298;83
+2025;5770;    Minden-Lübbecke, Kreis;11102;4038
+2025;5770004;      Bad Oeynhausen, Stadt;1762;693
+2025;5770008;      Espelkamp, Stadt;818;285
+2025;5770012;      Hille;382;130
+2025;5770016;      Hüllhorst;319;87
+2025;5770020;      Lübbecke, Stadt;761;248
+2025;5770024;      Minden, Stadt;4218;1714
+2025;5770028;      Petershagen, Stadt;683;223
+2025;5770032;      Porta Westfalica, Stadt;1050;298
+2025;5770036;      Preußisch Oldendorf, Stadt;334;98
+2025;5770040;      Rahden, Stadt;463;172
+2025;5770044;      Stemwede;312;92
+2025;5774;    Paderborn, Kreis;10879;3606
+2025;5774004;      Altenbeken;272;98
+2025;5774008;      Bad Lippspringe, Stadt;752;255
+2025;5774012;      Borchen;334;129
+2025;5774016;      Büren, Stadt;572;163
+2025;5774020;      Delbrück, Stadt;770;243
+2025;5774024;      Hövelhof;411;120
+2025;5774028;      Lichtenau, Stadt;242;98
+2025;5774032;      Paderborn, Stadt;6586;2159
+2025;5774036;      Salzkotten, Stadt;626;211
+2025;5774040;      Bad Wünnenberg, Stadt;315;130
+2025;59;  Arnsberg, Regierungsbezirk;167820;65140
+2025;5911;    Bochum, krfr. Stadt;18079;6536
+2025;5913;    Dortmund, krfr. Stadt;39689;17559
+2025;5914;    Hagen, krfr. Stadt;12682;6037
+2025;5915;    Hamm, krfr. Stadt;8463;3033
+2025;5916;    Herne, krfr. Stadt;10086;4173
+2025;5954;    Ennepe-Ruhr-Kreis;12790;4722
+2025;5954004;      Breckerfeld, Stadt;249;74
+2025;5954008;      Ennepetal, Stadt;1185;488
+2025;5954012;      Gevelsberg, Stadt;1178;480
+2025;5954016;      Hattingen, Stadt;1797;662
+2025;5954020;      Herdecke, Stadt;759;282
+2025;5954024;      Schwelm, Stadt;1518;595
+2025;5954028;      Sprockhövel, Stadt;554;186
+2025;5954032;      Wetter (Ruhr), Stadt;897;328
+2025;5954036;      Witten, Stadt;4654;1629
+2025;5958;    Hochsauerlandkreis;7498;2673
+2025;5958004;      Arnsberg, Stadt;2936;1018
+2025;5958008;      Bestwig;339;148
+2025;5958012;      Brilon, Stadt;554;195
+2025;5958016;      Eslohe (Sauerland);184;91
+2025;5958020;      Hallenberg, Stadt;96;40
+2025;5958024;      Marsberg, Stadt;510;189
+2025;5958028;      Medebach, Stadt;202;84
+2025;5958032;      Meschede, Stadt;784;271
+2025;5958036;      Olsberg, Stadt;359;116
+2025;5958040;      Schmallenberg, Stadt;540;177
+2025;5958044;      Sundern (Sauerland), Stadt;681;230
+2025;5958048;      Winterberg, Stadt;311;115
+2025;5962;    Märkischer Kreis;18729;7051
+2025;5962004;      Altena, Stadt;892;243
+2025;5962008;      Balve, Stadt;290;100
+2025;5962012;      Halver, Stadt;621;224
+2025;5962016;      Hemer, Stadt;1433;473
+2025;5962020;      Herscheid;205;59
+2025;5962024;      Iserlohn, Stadt;4614;1726
+2025;5962028;      Kierspe, Stadt;524;126
+2025;5962032;      Lüdenscheid, Stadt;4189;1790
+2025;5962036;      Meinerzhagen, Stadt;718;226
+2025;5962040;      Menden (Sauerland), Stadt;1873;642
+2025;5962044;      Nachrodt-Wiblingwerde;226;67
+2025;5962048;      Neuenrade, Stadt;441;184
+2025;5962052;      Plettenberg, Stadt;1129;471
+2025;5962056;      Schalksmühle;395;148
+2025;5962060;      Werdohl, Stadt;1179;571
+2025;5966;    Olpe, Kreis;3642;1277
+2025;5966004;      Attendorn, Stadt;776;289
+2025;5966008;      Drolshagen, Stadt;274;103
+2025;5966012;      Finnentrop;458;152
+2025;5966016;      Kirchhundem;281;99
+2025;5966020;      Lennestadt, Stadt;801;300
+2025;5966024;      Olpe, Stadt;603;188
+2025;5966028;      Wenden;450;146
+2025;5970;    Siegen-Wittgenstein, Kreis;9453;3509
+2025;5970004;      Bad Berleburg, Stadt;495;203
+2025;5970008;      Burbach;335;126
+2025;5970012;      Erndtebrück;173;66
+2025;5970016;      Freudenberg, Stadt;388;99
+2025;5970020;      Hilchenbach, Stadt;466;172
+2025;5970024;      Kreuztal, Stadt;1186;521
+2025;5970028;      Bad Laasphe, Stadt;343;104
+2025;5970032;      Netphen, Stadt;655;229
+2025;5970036;      Neunkirchen;369;142
+2025;5970040;      Siegen, Stadt;4702;1749
+2025;5970044;      Wilnsdorf;343;99
+2025;5974;    Soest, Kreis;10394;3262
+2025;5974004;      Anröchte;262;87
+2025;5974008;      Bad Sassendorf;365;118
+2025;5974012;      Ense;288;88
+2025;5974016;      Erwitte, Stadt;495;193
+2025;5974020;      Geseke, Stadt;625;171
+2025;5974024;      Lippetal;321;111
+2025;5974028;      Lippstadt, Stadt;2960;1063
+2025;5974032;      Möhnesee;260;48
+2025;5974036;      Rüthen, Stadt;314;121
+2025;5974040;      Soest, Stadt;1868;463
+2025;5974044;      Warstein, Stadt;755;229
+2025;5974048;      Welver;313;78
+2025;5974052;      Werl, Stadt;1224;400
+2025;5974056;      Wickede (Ruhr);345;92
+2025;5978;    Unna, Kreis;16314;5311
+2025;5978004;      Bergkamen, Stadt;2316;773
+2025;5978008;      Bönen;739;281
+2025;5978012;      Fröndenberg / Ruhr, Stadt;611;180
+2025;5978016;      Holzwickede;497;157
+2025;5978020;      Kamen, Stadt;1823;586
+2025;5978024;      Lünen, Stadt;4785;1793
+2025;5978028;      Schwerte, Stadt;1719;557
+2025;5978032;      Selm, Stadt;859;167
+2025;5978036;      Unna, Stadt;2106;594
+2025;5978040;      Werne, Stadt;858;223
+__________;;;;
+"Quelle: Statistik der Bundesagentur für Arbeit
+
+Die arithmetische Summierung von ausgewiesenen,
+tiefergegliedeten Regionalergebnissen kann in Einzelfällen
+leicht von den übergeordneten Regionalgebnissen abweichen.
+
+zu ""Langzeitarbeitslose""
+Arbeitslos seit 12 Monate und mehr
+
+Ab Januar 2009:
+Durch das Gesetz zur Neuausrichtung der
+arbeitsmarktpolitischen Instrumente wurde mit Wirkung zum
+1.Januar 2009 eine ganze Reihe von Instrumenten verändert,
+abgeschafft oder neu gestaltet.
+Dadurch entfallen insbesondere die bisherige Beauftragung
+von Dritten mit der Vermittlung nach § 37 SGB III alter
+Fassung und die Eignungsfeststellungs- und
+Trainingsmaßnahmen nach § 48 SGB III alte Fassung.
+Die Neuausrichtung der Instrumente hat indirekt Auswirkungen
+auf die Vergleichbarkeit der Arbeitslosenzahlen im
+Zeitablauf.
+ 
+Beachten Sie bitte hierzu die Informationen zur Arbeits-
+marktstatistik der Bundesagentur für Arbeit
+  
+---
+ 
+*1. Methodischer Hinweis:
+ 
+Ab Januar 2005 sind die Daten über registrierte Arbeitslose
+der Bundesagentur für Arbeit auf Grund der Zusammenlegung
+von Arbeitslosen- und Sozialhilfe mit früheren Daten nicht
+mehr vergleichbar.
+ 
+Beachten Sie bitte hierzu die Informationen zur Arbeits-
+marktstatistik der Bundesagentur für Arbeit
+(Informationsfeld zur Statistik 13211).
+ 
+---
+ 
+*2. Methodischer Hinweis:
+ 
+Der Erhebungsstichtag der Statistiken der Bundesagentur für
+Arbeit wurde ab 2005 auf die Monatsmitte gelegt, bisher
+wurden statistische Erhebungen jeweils am Monatsende durch-
+geführt.
+Damit kann in der Regel schon am Ende des Berichtsmonats
+über den Arbeitsmarkt berichtet werden, zudem passen
+Monatsmitte-Zahlen besser zu den Monats-Durchschnittswerten
+der ILO-Erwerbsstatistik.
+Der Vergleich mit den Jahren vor 2005 ist wegen der unter-
+schiedlicher Stichtage etwas verzerrt.";;;;
+© IT.NRW, Düsseldorf, 2026. Dieses Werk ist lizenziert unter der Datenlizenz Deutschland - Namensnennung - Version 2.0.;;;;
+Stand: 28.05.2026 / 12:16:47;;;;

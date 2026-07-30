@@ -1,0 +1,571 @@
+osm_id|osm_objekttyp|breitengrad|laengengrad|bahnhof_name|betreiber|osm_railway_tag|osm_station_tag|ort|plz
+21303996|node|52.2022460|8.5743329|Bünde (Westf)|DB Netz AG|station|||
+21304009|node|52.1967257|8.6439681|Kirchlengern|DB Netz AG|station|||
+25723981|node|51.5570255|7.5852785|Dortmund-Kurl|DB InfraGO AG|station|||
+25743078|node|51.5188789|7.3275594|Dortmund-Bövinghausen|DB InfraGO AG|station|||
+25895645|node|51.9077658|8.6114163|Schloß Holte|DB Netz AG|station|||
+25895646|node|51.8240084|8.6616455|Hövelhof|DB InfraGO AG|station|||
+25895648|node|51.7703723|8.7137798|Paderborn-Sennelager|DB Station&Service AG|station|||
+25900008|node|51.5532388|7.6877760|Unna-Königsborn|DB InfraGO AG|station|||
+25900368|node|51.6452218|8.5103020|Geseke|DB InfraGO AG|station|||
+26112734|node|52.1965102|8.7139521|Löhne (Westf)|DB InfraGO AG|station|||
+26945519|node|50.7150242|7.1593141|Bonn-Oberkassel|DB Netz AG|station|||
+28126956|node|50.9417015|6.9738248|Köln Messe/Deutz (tief)|DB InfraGO AG|station|||
+28384804|node|52.0225015|8.8949914|Lemgo|Verkehrsbetriebe Extertal|station||Lemgo|32657
+29282396|node|51.8444649|8.9710978|Leopoldstal|DB Netz AG|station|||
+29282420|node|51.8815659|8.9551479|Horn-Bad Meinberg|DB Netz AG|station|||
+35879657|node|50.7940258|7.2026578|Siegburg/Bonn|DB InfraGO AG|station||Siegburg|53721
+35973333|node|51.5131599|6.3194152|Geldern|DB Netz AG|station|||
+36050314|node|51.6561632|6.6271721|Wesel|DB Netz AG|station|||
+36492131|node|50.8714326|6.0946010|Herzogenrath|DB InfraGO AG|station||Herzogenrath|52134
+41829585|node|51.9503614|8.2777387|Marienfeld||station|||
+41829591|node|51.9091312|8.3872415|Gütersloh Nord||station|||
+41829819|node|51.8807295|8.5090287|Verl||station|||
+41829902|node|51.8580903|8.5674561|Kaunitz|Dorfgemeinschaft Kaunitz|station|||
+41926249|node|52.4332341|8.6239261|Rahden|DB Netz AG|station|||
+45037315|node|51.6597263|6.4453715|Xanten|DB Netz AG|station|||
+45173930|node|51.5599480|6.5568504|Millingen|DB Netz AG|station|||
+49109521|node|51.7509458|6.9483979|Rhade|DB Netz AG|station|||
+60049754|node|50.9518357|6.6457923|Bergheim (Erft)|DB InfraGO AG|station|||
+74880878|node|50.9409887|6.9751312|Köln Messe/Deutz|DB InfraGO AG|station|||
+90124531|node|51.4931771|7.8700197|Wickede (Ruhr)|DB Netz AG|station|||
+90124720|node|51.4054067|8.0675274|Arnsberg (Westf)|DB Netz AG|station|||
+191080709|node|52.1722214|8.8640214|Vlotho|DB Netz AG|station|||
+"194109128|node|51.0400311|6.6991122|Rommerskirchen|DB Netz AG;DB Station&Service AG|station|||"|||||||||
+204189162|node|52.0572773|8.3577677|Halle (Westf)|DB Netz AG|station|||
+205288256|node|51.8479254|6.8666835|Borken (Westf)|DB InfraGO AG|station|||
+245494415|node|51.5376670|7.1107718|Gelsenkirchen Zoo|DB InfraGO AG|station|||
+248666350|node|51.2781696|6.7668377|Düsseldorf Flughafen Terminal|DB InfraGO AG|station|||
+251192761|node|51.5145302|7.3743716|Dortmund-Marten|DB InfraGO AG|station|||
+254699078|node|51.5192869|7.4696730|Brügmannplatz||station|subway||
+256328937|node|51.5748875|6.9763484|Gladbeck West|DB Netz AG|station|||
+259047139|node|51.3628127|7.6183327|Iserlohn-Letmathe|DB Netz AG|station|||
+260800216|node|51.8750853|8.4554824|Varensell||station|||
+261031551|node|51.3018435|7.6689744|Altena (Westfalen)|DB InfraGO AG|station|||
+261043682|node|51.2594522|7.7576643|Werdohl|DB Netz AG|station|||
+261769153|node|52.2890668|8.5459231|Bad Holzhausen|DB Station&Service AG|station|||
+262619907|node|50.7944455|6.2173543|Stolberg (Rheinl) Hbf|DB InfraGO AG|station|||
+266600397|node|52.1757032|7.8783228|Lengerich (Westf)|DB InfraGO AG|station||Lengerich|49525
+267696164|node|51.2584369|8.4738841|Siedlinghausen|DB Netz AG|station|||
+267697105|node|51.1990382|8.5323923|Winterberg (Westf)|DB Netz AG|station|||
+269763316|node|50.8759626|8.0164616|Siegen Hauptbahnhof|DB InfraGO AG|station|||
+278280206|node|51.8340575|6.6203238|Bocholt|DB InfraGO AG|station|||
+278495790|node|51.3325681|7.8631341|Balve|DB Netz AG|station|||
+282566830|node|50.9859228|7.5438991|Gummersbach-Dieringhausen|DB Netz AG|station|||
+287991975|node|51.4008893|7.1692053|Hattingen (Ruhr)|DB InfraGO AG|station|||
+289045542|node|51.7860883|6.0068235|Draisinenbahnhof Kranenburg||station|||
+290283221|node|52.0286769|9.1236705|Alverdissen||station|||
+290283977|node|52.0701901|9.1087507|Extertal-Bösingfeld||station|||
+293470374|node|52.3786947|8.6132708|Espelkamp|DB Netz AG|station|||
+293524295|node|52.3063710|8.6057511|Lübbecke (Westf)|DB Netz AG|station|||
+293530804|node|52.0173749|8.4209164|Steinhagen (Westf)|DB Netz AG|station|||
+293548081|node|51.5852133|7.6611059|Kamen|DB InfraGO AG|station|||
+295157397|node|51.4901533|7.5527839|Dortmund-Aplerbeck|DB InfraGO AG|station|||
+295969841|node|50.9594338|8.0090747|Ferndorf|DB InfraGO AG|station|||
+304833979|node|51.4379642|7.9704112|Arnsberg-Neheim-Hüsten|DB InfraGO AG|station|||
+306196724|node|52.3679903|9.0097770|Petershagen-Lahde|DB Netz AG|station|||
+306597576|node|50.9469526|7.5484458|Wiehl|Wiehltalbahn|station|||
+309448038|node|50.9472048|6.9725633|Tanzbrunnen|Kleinbahn.Koeln GmbH|station|miniature||
+310256969|node|51.2263144|7.2155577|Wuppertal-Ronsdorf|DB Netz AG|station|||
+310349029|node|51.0645183|6.0996221|Heinsberg (Rheinl)|Rurtalbahn GmbH|station|||
+322090933|node|51.4253091|7.6720572|Kalthof (Kr Iserlohn)|DB InfraGO AG|station|||
+325107873|node|51.6697497|7.6228994|Werne a d Lippe|DB InfraGO AG|station|||
+330093296|node|50.6366292|6.4735506|Heimbach (Eifel)|Rurtalbahn GmbH|station|||
+338177823|node|51.0137652|6.0381883|Schierwaldenrath||station|||
+338177828|node|51.0088359|6.0586820|Birgden||station|||
+367537461|node|51.2319049|7.8687782|Plettenberg|DB Netz AG|station|||
+371230571|node|51.6691357|7.4563247|Bork (Westf)|DB InfraGO AG|station|||
+378287029|node|51.6217211|9.0118937|Willebadessen|DB InfraGO AG|station|||
+387411404|node|51.0230819|7.5661103|Gummersbach|DB InfraGO AG|station|||
+409544668|node|51.4283321|7.3250378|Gruben- und Feldbahnmuseum||station|||
+410954399|node|51.7987149|6.4162860|Empel-Rees|DB Netz AG|station|||
+449557707|node|51.4687598|6.7802970|Duisburg-Meiderich Süd|DB Netz AG|station|||
+449582627|node|51.4749062|6.8516806|Oberhausen Hbf|DB Netz AG|station|||
+449584825|node|51.7131368|6.9708588|Deuten|DB Netz AG|station|||
+452075437|node|51.2144579|7.0110839|Haan-Gruiten|DB InfraGO AG|station|||
+457460284|node|50.9468506|7.5804850|Oberwiehl||station|||
+463526463|node|50.7845957|8.0061778|Neunkirchen (Siegen)|DB Netz AG|station|||
+497026637|node|51.8175981|7.5985283|Davensberg|DB InfraGO AG|station|||
+510601695|node|52.2768900|7.7214524|Ibbenbüren|DB InfraGO AG|station|||
+528282581|node|52.1502880|7.9761549|Lienen|LWS Lappwaldbahn Service GmbH|station|||
+529022111|node|50.7490212|8.0777116|Burbach (Kr Siegen)|DB Netz AG|station|||
+554461146|node|51.5047677|7.1022983|Gelsenkirchen Hauptbahnhof|DB InfraGO AG|station|||
+571631992|node|50.6690597|7.2078611|Schloß Drachenburg||station|||
+574311823|node|51.2947108|6.2409843|Breyell|DB Netz AG|station|||
+598665825|node|51.4559465|8.6180967|Alme||station|||
+601488329|node|52.1590012|7.9209530|Höste|Lappwaldbahn|station|||
+606504127|node|50.8764974|6.9101655|Hürth-Kalscheuren|DB InfraGO AG|station||Hürth|50354
+668434268|node|51.3722296|7.8593593|Binolen|DB Netz AG|station|||
+671587747|node|51.5383114|7.5364322|Dortmund-Scharnhorst|DB InfraGO AG|station|||
+671651584|node|51.5096247|7.4390205|Dortmund West|DB InfraGO AG|station|||
+672373389|node|51.5673369|7.5286081|Dortmund-Derne|DB InfraGO AG|station|||
+675278558|node|51.5206764|7.5496544|Dortmund-Brackel|DB InfraGO AG|station|||
+676062559|node|51.5703117|7.3744529|Dortmund-Mengede|DB InfraGO AG|station|||
+720777125|node|51.4907602|7.4578740|Dortmund Signal-Iduna-Park|DB InfraGO AG|station|||
+722265396|node|51.8292399|8.1428962|Oelde|DB InfraGO AG|station|||
+722873505|node|51.4323045|7.1231799|Bochum-Dahlhausen Eisenbahnmuseum||station|||
+726845977|node|51.4511129|6.6415115|Moers|DB Netz AG|station|||
+766824997|node|51.4627272|8.8547223|Marsberg|DB Netz AG|station|||
+767265619|node|51.1657099|7.0886373|Solingen Mitte|DB Netz AG|station|||
+767273819|node|51.1690119|7.1631088|Remscheid-Güldenwerth|DB Netz AG|station|||
+773252339|node|50.8805735|7.6219053|Waldbröl||station|||
+773252343|node|50.8918409|7.6561801|Hermesdorf||station|||
+793247353|node|51.6592415|8.0301233|Lippborg-Heintrop|Gesellschaft der Förderer der Museumseisenbahn Hamm e. V.|station|||
+793247367|node|51.6915703|7.9483622|Hamm-Uentrop|Regionalverkehr Ruhr-Lippe GmbH|station|||
+849632818|node|51.4135019|6.6690107|Trompet|DB Netz AG|station|||
+868386475|node|51.6579147|6.9705057|Dorsten|DB Netz AG|station|||
+903359590|node|51.3989183|8.5753814|Brilon Stadt|DB Netz AG|station|||
+932753122|node|51.3932883|8.6800428|Messinghausen|DB Netz AG|station|||
+971008267|node|51.3173144|7.3139407|Gevelsberg West|DB InfraGO AG|station||Gevelsberg|58285
+971081214|node|51.2905428|7.2896552|Schwelm|DB InfraGO AG|station|||
+978701451|node|51.5675421|6.7381238|Dinslaken|DB InfraGO AG|station|||
+995951643|node|51.4713430|7.7617558|Fröndenberg|DB Netz AG|station|||
+997600677|node|51.6162709|7.9563967|Welver|DB InfraGO AG|station|||
+1024305784|node|51.5735198|7.3040977|Castrop-Rauxel Hbf|DB Netz AG|station|||
+1164660922|node|50.7600345|8.1418189|Würgendorf|DB Netz AG|station|||
+1201312360|node|51.2953000|6.8636330|Ratingen Ost|DB InfraGO AG|station|||
+1202746817|node|52.2905618|8.9344598|Minden (Westf)|DB InfraGO AG|station|||
+1219783357|node|51.5620864|7.1955216|Recklinghausen Süd|DB Netz AG|station|||
+1240604017|node|51.5811529|6.2520337|Kevelaer|DB Netz AG|station|||
+1248816490|node|52.1585358|8.6682967|Hiddenhausen-Schweicheln|DB InfraGO AG|station|||
+1251426065|node|51.6730620|8.6009134|Salzkotten|DB InfraGO AG|station|||
+1271017705|node|50.7385235|7.1276816|Bonn-Beuel|DB Netz AG|station|||
+1293148815|node|50.7532001|7.0160622|Roisdorf|DB Netz AG|station|||
+1293240517|node|51.6170577|7.5294230|Lünen Hbf|DB InfraGO AG|station|||
+1298632860|node|50.7737652|7.6566394|Au (Sieg)|DB Netz AG|station|||
+1299991277|node|51.0312322|7.0152723|Leverkusen-Manfort|DB Netz AG|station|||51377
+1346673112|node|51.4347472|6.9373168|Eichbaum||station|subway||
+1369432523|node|51.8019046|7.0498333|Reken|DB Netz AG|station|||
+1427472464|node|51.5580491|7.9142842|Werl|DB Netz AG|station|||
+1444302733|node|51.4849748|7.4133270|Campus Süd||station|monorail||
+1453632158|node|51.7369659|7.1828829|Haltern am See|DB InfraGO AG|station||Haltern am See|45721
+1458488633|node|51.5178935|7.4592831|Dortmund Hbf|DB InfraGO AG|station|||
+1467560252|node|50.9722745|7.4892747|Weiershagen|Wiehltalbahn|station|||
+1578683190|node|51.4785335|7.2232341|Bochum Hauptbahnhof|DB InfraGO AG|station|||
+1580088708|node|51.8016430|8.0203106|Beckum-Neubeckum|DB InfraGO AG|station|||
+1611636589|node|50.9581466|7.0135261|Köln-Mülheim|DB Netz AG|station|||
+1637907807|node|52.4349992|8.6237537|Rahden Museumsbahn|Museumseisenbahn Rahden-Uchte e. V.|station|||
+1664241566|node|51.3617785|8.3979730|Bestwig|DB Netz AG|station|||
+1676735263|node|51.5422809|6.5921693|Rheinberg (Rheinland)|DB Netz AG|station|||
+1710321887|node|51.3659802|8.1699167|Freienohl|DB Netz AG|station|||
+1834638798|node|51.7830559|7.6007728|Ascheberg|DB InfraGO AG|station|||
+1840058461|node|50.7796847|7.1495827|Menden (Rheinland)|DB InfraGO AG|station|||
+1867687997|node|52.0332467|8.9992442|Dörentrup||station|||
+1867710401|node|52.0276969|9.0318118|Farmbeck||station|||
+1867710404|node|52.0124444|9.0578297|Bega||station|||
+1867710418|node|51.9925823|9.1194689|Barntrup||station|||
+1868965214|node|51.2044376|6.6846709|Neuss Hbf|DB InfraGO AG|station|||
+1868965217|node|51.1601708|6.7319654|Norf|DB Netz AG|station|||
+1872487762|node|51.9406455|8.5673319|Bielefeld-Sennestadt|DB Netz AG|station||Bielefeld|33689
+1874467318|node|51.8572204|8.2865189|Rheda-Wiedenbrück|DB InfraGO AG|station|||
+1874467369|node|51.9501568|7.9840382|Warendorf|DB Netz AG|station|||
+1874497571|node|52.0696425|8.6051711|Brake (b Bielefeld)|DB InfraGO AG|station||Bielefeld|33729
+1874501382|node|52.0293323|8.5327135|Bielefeld Hauptbahnhof|DB InfraGO AG|station||Bielefeld|33602
+1874549822|node|51.9811648|7.7809927|Telgte|DB Netz AG|station|||
+1874626916|node|51.9972661|8.4984841|Bielefeld-Brackwede|DB InfraGO AG|station||Bielefeld|33647
+1874776402|node|52.0239811|8.5592813|Bielefeld Ost|DB InfraGO AG|station||Bielefeld|33607
+1875417136|node|52.0003263|8.4612100|Quelle|DB Netz AG|station||Bielefeld|33649
+1880180223|node|51.2197340|6.7943015|Düsseldorf Hauptbahnhof|DB InfraGO AG|station|||
+1972571762|node|50.8959489|8.0298278|Siegen-Weidenau|DB Netz AG|station|||
+1973513055|node|50.9704146|8.0534651|Dahlbruch|DB InfraGO AG|station|||
+1981218131|node|52.1902324|7.8547753|Lengerich (Westf) Stadt|LWS Lappwaldbahn Service GmbH|station|||
+1981227553|node|51.9606135|8.2334583|Harsewinkel||station|||
+1994625303|node|51.4353047|7.7919706|Menden (Sauerland)|DB Netz AG|station|||
+1994668471|node|51.1228572|8.0651231|Lennestadt-Meggen|DB Netz AG|station|||
+1994668495|node|51.1731935|7.9645839|Finnentrop|DB InfraGO AG|station|||
+1994668518|node|51.1039499|8.0713828|Lennestadt-Altenhundem|DB InfraGO AG|station|||
+2006579988|node|51.3376542|6.6300195|Krefeld-Linn|DB Netz AG|station|||
+2015926135|node|51.9916163|8.8013296|Lage (Lippe)|DB Netz AG|station|||
+2026248147|node|51.1956189|6.5119771|Korschenbroich|DB InfraGO AG|station|||
+2037964450|node|50.8179036|6.3534794|Langerwehe|DB InfraGO AG|station|||
+2060026899|node|50.8392021|8.1440474|Wilnsdorf-Rudersdorf|DB Netz AG|station|||
+2123637609|node|50.6509480|6.8808952|Swisttal-Odendorf|DB Netz AG|station|||
+2125271624|node|50.8292719|6.9126407|Brühl|DB Netz AG|station||Brühl|50321
+2146217850|node|51.6785747|7.8077130|Hamm (Westf) Hbf|DB InfraGO AG|station||Hamm|59065
+2174217422|node|51.3549680|7.1224840|Velbert-Langenberg|DB InfraGO AG|station|||
+2195511188|node|50.8125249|6.0424712|Vetschau|Zuid-Limburgse Stoomtrein Maatschappij|station|||
+2204326323|node|51.1611221|7.0042230|Solingen Hauptbahnhof|DB Netz AG|station|||
+2335209052|node|50.6274490|7.0146958|Meckenheim|DB Netz AG|station|||
+2359305669|node|50.6230508|6.7131903|Satzvey|DB InfraGO AG|station|||
+2392697096|node|51.6678796|7.1733118|Marl-Sinsen|DB Netz AG|station|||
+2393909506|node|50.6896913|7.0261289|Alfter-Witterschlick|DB Netz AG|station|||
+2397237606|node|51.4425888|7.5592083|Schwerte (Ruhr)|DB InfraGO AG|station|||
+2397306450|node|51.3629600|7.4606062|Hagen Hbf|DB InfraGO AG|station||Hagen|58089
+2399559029|node|50.9427839|6.9590705|Köln Hauptbahnhof|DB InfraGO AG|station||Köln|50667
+2400134512|node|51.4355898|7.3293869|Witten Hbf|DB Netz AG|station|||
+2400154078|node|51.3881374|7.4336701|Hagen-Vorhalle|DB Netz AG|station|||
+2422538263|node|51.1956586|6.5519063|Kleinenbroich|DB InfraGO AG|station|||
+2428355974|node|50.6838092|7.1596754|Bonn-Bad Godesberg|DB Netz AG|station|||
+2442991182|node|51.2690859|6.6259121|Meerbusch-Osterath|DB Netz AG|station|||
+2469225742|node|51.5048161|7.6192918|Holzwickede|DB InfraGO AG|station|||
+2481148776|node|51.0997047|6.8145602|Dormagen|DB Netz AG|station|||
+2529192010|node|50.6292472|6.9478747|Rheinbach|DB Netz AG|station|||
+2554016455|node|51.4364236|6.8884496|Aktienstraße||station|subway||
+2554016633|node|51.4279604|6.8803401|Stadtmitte||station|subway||
+2554016635|node|51.4279961|6.8939550|Von-Bock-Straße||station|subway||
+2576190023|node|51.3257368|6.5701629|Krefeld Hbf|DB Netz AG|station|||
+2578030414|node|51.4334841|6.9247539|Heißen Kirche||station|subway||
+2578030415|node|51.4337605|6.9163526|Mühlenfeld||station|subway||
+2579903458|node|51.3970674|6.5357247|Hülser Berg|Hafen Krefeld GmbH & Co. KG|station|||
+2579903459|node|51.3391295|6.5521236|Krefeld Nord|Hafen Krefeld GmbH & Co. KG|station|||
+2579903460|node|51.3713688|6.5066683|Hüls|Hafen Krefeld GmbH & Co. KG|station|||
+2579903771|node|51.3200734|6.5006376|St. Tönis|Hafen Krefeld GmbH & Co. KG|station|||
+2631683231|node|51.1967199|6.4462733|Mönchengladbach Hbf|DB InfraGO AG|station||Mönchengladbach|41061
+2639048632|node|51.7896840|6.1462027|Kleve|DB Netz AG|station|||
+2639868390|node|52.2295394|9.0412542|Besucherbergwerk Kleinenbremen||station|||
+2640970110|node|51.0317740|6.9916768|Leverkusen Mitte|DB Netz AG|station|||
+2645643979|node|51.0540076|6.1328869|Heinsberg-Oberbruch|Rurtalbahn GmbH|station|||
+2672700496|node|51.2743564|6.2746487|Boisheim|DB Netz AG|station|||
+2675283037|node|51.7128598|8.7404385|Paderborn Hauptbahnhof|DB InfraGO AG|station|||
+2677877169|node|50.9490803|6.9526445|Köln Hansaring|DB Netz AG|station|||
+2677877171|node|50.9421702|6.9328532|Köln West|DB InfraGO AG|station|||
+2706250003|node|50.7954311|6.9577218|Sechtem|DB Netz AG|station|||
+2713060210|node|50.7320436|7.0967647|Bonn Hauptbahnhof|DB Netz AG|station|light_rail|Bonn|53111
+2719476432|node|50.9870556|6.5729516|Bedburg (Erft)|DB InfraGO AG|station|||
+2725676502|node|51.0671326|6.5700517|Gustorf|DB Netz AG|station|||
+"2725732468|node|51.0937713|6.5805114|Grevenbroich|DB Netz AG;DB Station&Service AG|station||Grevenbroich|41515"|||||||||
+2750667866|node|50.9982365|6.9014803|Köln-Longerich|DB Netz AG|station||Köln|50739
+2752279582|node|51.1233751|6.7825813|Nievenheim|DB Netz AG|station|||
+2753808505|node|51.2548242|6.4040894|Viersen|DB Netz AG|station|||
+2753966033|node|51.0114001|6.9965901|Leverkusen Chempark|DB Netz AG|station|||
+2807355528|node|51.7587867|6.1739201|Bedburg-Hau|DB Netz AG|station|||
+2807355529|node|51.6818085|6.1609241|Goch|DB Netz AG|station|||
+2807355535|node|51.6243478|6.1978591|Weeze|DB Netz AG|station|||
+2822532892|node|51.2778627|7.5283996|Rummenohl|DB Netz AG|station|||
+2882500461|node|51.3414011|6.8929255|Hösel|DB InfraGO AG|station|||
+2911579600|node|51.1386495|6.4469538|Rheydt-Odenkirchen|DB InfraGO AG|station|||
+2917414153|node|50.8351319|6.2019318|Eschweiler-St.Jöris|EVS EUREGIO Verkehrsschienennetz GmbH|station|||
+2949341746|node|50.8139480|7.1508684|Troisdorf|DB Netz AG|station|||
+2966666085|node|51.2284203|6.7981599|Düsseldorf Wehrhahn|DB InfraGO AG|station|||
+2970328245|node|51.4296701|6.7761771|Duisburg Hauptbahnhof|DB InfraGO AG|station|||
+2970328246|node|51.2764682|6.7888379|Düsseldorf-Unterrath|DB InfraGO AG|station||Düsseldorfj|40468
+2970328247|node|51.4842762|7.0068439|Essen-Altenessen|DB InfraGO AG|station|||
+2983201162|node|51.2738901|7.2212549|Wuppertal-Oberbarmen|DB InfraGO AG|station|||
+2983201163|node|51.2589854|7.1714744|Wuppertal-Unterbarmen|DB InfraGO AG|station|||
+3001148799|node|51.4491773|6.8526869|Mülheim (Ruhr)-Styrum|DB Netz AG|station|||
+3007217223|node|51.5883045|7.5396722|Preußen|DB InfraGO AG|station|||
+3007489637|node|51.4544016|6.9802402|Essen West|DB InfraGO AG|station|||
+3010827615|node|51.4514769|7.0144679|Essen Hauptbahnhof|DB InfraGO AG|station|||
+3013018448|node|50.8072763|6.8330118|Erftstadt|DB InfraGO AG|station|||
+3027980569|node|50.7069611|6.8168319|Weilerswist-Derkum|DB InfraGO AG|station|||
+3039826739|node|51.2510287|6.9871082|Mettmann Stadtwald|Regiobahn GmbH|station|||
+3039835136|node|51.1655916|6.6645356|Holzheim (bei Neuss)|DB Netz AG|station|||
+3044304327|node|50.9276006|6.9372707|Köln Süd|DB InfraGO AG|station|||
+3047893978|node|50.6577860|6.7921979|Euskirchen|DB InfraGO AG|station||Euskirchen|53879
+3067887863|node|52.2997104|7.6561874|Ibbenbüren-Esch|DB InfraGO AG|station||Ibbenbüren|49479
+3070631211|node|50.7677663|6.0913818|Aachen Hauptbahnhof|DB InfraGO AG|station||Aachen|52064
+3081632907|node|51.2022903|6.8532798|Düsseldorf-Eller|DB Netz AG|station|||
+3081981061|node|51.2202703|6.8639380|Düsseldorf-Gerresheim|DB InfraGO AG|station|||
+3084501515|node|51.2648940|6.8215655|Düsseldorf-Rath|DB InfraGO AG|station|||
+3092357936|node|51.3647409|6.7774822|Duisburg-Großenbaum|DB InfraGO AG|station|||
+3105669905|node|52.2320627|9.0401283|Bergwerk Kleinenbremen||station|||
+3114398224|node|51.6160957|7.2032730|Recklinghausen Hauptbahnhof|DB InfraGO AG|station|||
+3153879289|node|51.5094892|6.9367187|Bottrop Hbf|DB Netz AG|station|||
+3160131450|node|50.4964285|6.4594268|Blumenthal (Eifel)|RSE Rhein-Sieg-Eisenbahn GmbH|station|||
+3160131451|node|50.4906795|6.4430928|Hellenthal|RSE Rhein-Sieg-Eisenbahn GmbH|station|||
+3160131452|node|50.5383588|6.5568859|Kall|DB InfraGO AG|station|||
+3160133374|node|50.5260045|6.4730638|Schleiden (Eifel)|RSE Rhein-Sieg-Eisenbahn GmbH|station|||
+3178988705|node|51.4263805|7.1407653|Bochum-Dahlhausen|DB Netz AG|station|||
+3181565886|node|51.2266891|6.5940142|Kaarster See|Regiobahn GmbH|station|||
+3202809396|node|51.4877621|7.5002259|Dortmund-Hörde|DB InfraGO AG|station|||
+3213886863|node|50.9969420|6.2078443|Lindern|DB InfraGO AG|station|||
+3214194322|node|51.5120843|6.8435953|Oberhausen-Sterkrade|DB Netz AG|station||Oberhausen|46145
+3218812644|node|51.1632253|6.4396734|Rheydt Hauptbahnhof|DB Netz AG|station|||
+3229712459|node|51.4313214|6.8865323|Mülheim (Ruhr) Hauptbahnhof|Deutsche Bahn|station|||
+3229747444|node|51.5312379|7.1661165|Herne-Wanne-Eickel Hbf|DB InfraGO AG|station|||
+3231229495|node|51.4506842|7.0755469|Essen-Steele|DB InfraGO AG|station|||
+3231563544|node|51.1772300|7.2000080|Remscheid Hbf|DB Netz AG|station|||
+3235460878|node|51.7286137|8.7583626|Paderborn Nord|DB Netz AG|station|||
+3237973064|node|50.6554603|6.8337515|Euskirchen-Kuchenheim|DB Netz AG|station|||
+3246508187|node|51.0521660|6.8520763|Köln-Worringen|DB InfraGO AG|station|||
+3286791663|node|51.4452814|7.0000360|Planckstraße|Ruhrbahn|station|subway||
+3318362889|node|51.4840804|7.0090769|Altenessen Bf|Ruhrbahn|station|subway||
+3318362890|node|51.4958722|7.0084195|Altenessen Mitte|Ruhrbahn|station|subway||
+3318362893|node|51.4910383|7.0094364|Kaiser-Wilhelm-Park|Ruhrbahn|station|subway||
+3318371326|node|51.4660330|7.0018777|Universität Essen|Ruhrbahn|station|subway||
+3318452880|node|51.5093052|7.0073357|Heßlerstraße|Ruhrbahn|station|subway||
+3318452882|node|51.5056859|7.0076861|II. Schichtstraße|Ruhrbahn|station|subway||
+3326348275|node|50.9154189|7.0515293|Köln Frankfurter Straße|DB Netz AG|station|||
+3326707725|node|50.8236550|6.3196177|Eschweiler-Weisweiler|EVS EUREGIO Verkehrsschienennetz GmbH|station|||
+3337740066|node|50.6897304|6.4657896|Nideggen-Brück|Rurtalbahn GmbH|station|||
+3358323636|node|50.7264949|6.4598315|Untermaubach-Schlagstein|Rurtalbahn GmbH|station|||
+3374898279|node|51.9564055|7.6357920|Münster (Westf) Hauptbahnhof|DB InfraGO AG|station|||
+3376700270|node|51.5092739|7.4242947|Dortmund-Dorstfeld|DB InfraGO AG|station|||
+3392353018|node|51.3934978|6.7060777|Rheinhausen|DB Netz AG|station|||
+3394529177|node|50.7506462|6.4885314|Kreuzau|Rurtalbahn GmbH|station|||
+3398516896|node|51.8839894|7.5989563|Münster-Amelsbüren|DB InfraGO AG|station|||
+3400717493|node|50.6690703|7.1814245|Bonn-Mehlem|DB Netz AG|station|||
+3405469009|node|50.9013936|7.1826894|Rösrath|DB InfraGO AG|station|||
+3405493622|node|50.9863323|7.4078560|Engelskirchen|DB InfraGO AG|station|||
+3405493623|node|50.9113199|7.1965092|Hoffnungsthal|DB Netz AG|station|||
+3405493625|node|50.9327353|7.2887564|Overath|DB InfraGO AG|station||Overath|51491
+3405493657|node|50.9948722|7.4650150|Ründeroth|DB Netz AG|station|||
+3410872224|node|50.7749768|6.4904732|Lendersdorf|Rurtalbahn GmbH|station|||
+3416627720|node|50.8100625|6.4831958|Düren|DB InfraGO AG|station||Düren|52351
+3419910096|node|51.3488616|7.5717819|Hohenlimburg|DB Netz AG|station|||
+3421260019|node|51.2915724|6.7869558|Düsseldorf Flughafen|DB InfraGO AG|station|||
+3428788689|node|51.3272758|6.2031729|Kaldenkirchen|DB Netz AG|station|||
+3429267208|node|51.4299203|6.9015674|Gracht||station|subway||
+3450444902|node|51.9069041|8.3849458|Gütersloh Hbf|DB InfraGO AG|station|||
+3451020543|node|52.2761700|7.4340189|Rheine|DB InfraGO AG|station|||
+3451673948|node|51.5010146|7.4589719|Polizeipräsidium||station|subway||
+3452207597|node|51.2339487|7.0718314|Wuppertal-Vohwinkel|DB InfraGO AG|station|||
+3454122171|node|51.4231174|7.0232774|Essen-Stadtwald|DB InfraGO AG|station|||
+3457077364|node|51.3865008|6.9977869|Essen-Werden|DB InfraGO AG|station|||
+3459168296|node|51.3635478|6.9540871|Kettwig|DB InfraGO AG|station|||
+3482710766|node|51.5182926|7.0072669|Arenbergstraße|Ruhrbahn|station|subway||
+3489805006|node|50.5913997|6.6421733|Mechernich|DB InfraGO AG|station|||
+3493177832|node|51.7664557|8.9430232|Altenbeken|DB InfraGO AG|station|||
+3497404181|node|51.2170440|6.6297225|Kaarst IKEA|Regiobahn GmbH|station|||
+3524019033|node|50.6980858|6.6625885|Zülpich|Rurtalbahn GmbH|station|||
+3528602039|node|51.3678079|6.4253593|Kempen (Niederrhein)|DB InfraGO AG|station||Kempen|47906
+3537016721|node|51.9222867|9.1517050|Schieder|DB Netz AG|station|||
+3544632900|node|50.6742616|7.1985092|Königswinter Drachenfelsbahn|Bergbahnen im Siebengebirge AG|station|||
+3559626193|node|51.5390214|7.6922227|Unna|DB InfraGO AG|station|||
+3596445200|node|51.1961936|7.8346089|Köbbinghauser Hammer||station|||
+3601214539|node|51.1082493|7.0051833|Leichlingen|DB Netz AG|station|||
+3619620965|node|51.7350575|6.6018227|Hamminkeln|DB InfraGO AG|station|||
+3655287869|node|51.4047419|7.4325817|Herdecke|DB InfraGO AG|station|||
+3677652428|node|51.1671422|6.9215849|Hilden|DB Netz AG|station|||
+3701965953|node|51.1416433|8.0180325|Lennestadt-Grevenbrück|DB Netz AG|station|||
+3734819023|node|52.0816192|8.7404483|Bad Salzuflen|DB Netz AG|station|||
+3735046925|node|52.1196393|8.6637749|Herford|DB InfraGO AG|station|||
+3781811105|node|51.3500349|8.5765113|Brilon Wald|DB InfraGO AG|station||Brilon|59929
+3845933787|node|51.7109551|9.3053907|Höxter-Ottbergen|DB InfraGO AG|station|||
+3862773818|node|51.2545784|7.1500534|Wuppertal Hauptbahnhof|DB InfraGO AG|station|||
+3863808337|node|51.0280319|6.8928561|Köln-Chorweiler Nord|DB Netz AG|station|||
+3881681607|node|51.4344863|6.7618662|Rathaus||station|subway||
+3884058013|node|51.1490536|6.1787655|Dalheim|DB InfraGO AG|station|||
+3887342265|node|51.4406313|6.9564542|Rhein-Ruhr-Zentrum||station|subway||
+3887342266|node|51.4423245|6.9685644|Wickenburgstraße|Ruhrbahn|station|subway||
+3890625596|node|51.5980414|7.7572878|Bönen|DB InfraGO AG|station|||
+3890625597|node|52.1767275|7.5315117|Emsdetten|DB InfraGO AG|station|||
+3890625598|node|52.0900464|7.5993281|Greven|DB InfraGO AG|station|||
+3890625600|node|51.9045083|7.6545184|Münster-Hiltrup|DB InfraGO AG|station|||
+3893958139|node|51.4544066|7.0101794|Hirschlandplatz|Ruhrbahn|station|subway||
+3893958943|node|51.4460765|6.9946905|Savignystraße/ETEC|Ruhrbahn|station|subway||
+3895872989|node|51.0657432|7.0088448|Opladen|DB InfraGO AG|station|||
+3903634039|node|51.4438338|6.9789661|Breslauer Straße|Ruhrbahn|station|subway||
+3903634040|node|51.4449675|6.9873402|Hobeisenbrücke|Ruhrbahn|station|subway||
+3904734447|node|52.3326945|8.7494448|Hille||station|||
+3907189707|node|51.4592856|7.0042344|Berliner Platz|Ruhrbahn|station|subway||
+3925706334|node|51.5357225|7.2262384|Archäologie-Museum/Kreuzkirche|BOGESTRA|station|subway||
+3925706335|node|51.5240312|7.2156924|Berninghausstraße|BOGESTRA|station|subway||
+3925706336|node|51.4569954|7.2387673|Brenscheder Straße|BOGESTRA|station|subway||
+3925706337|node|51.4881917|7.2139141|Deutsches Bergbau-Museum|BOGESTRA|station|subway||
+3925706338|node|51.4940998|7.2128366|Feldsieper Straße|BOGESTRA|station|subway||
+3925706339|node|51.5446284|7.2187538|Herne Bahnhof|BOGESTRA|station|subway||
+3925706340|node|51.5412305|7.2219155|Herne Mitte|BOGESTRA|station|subway||
+3925706341|node|51.4518593|7.2721811|Hustadt (TQ)|BOGESTRA|station|subway||
+3925706342|node|51.5302993|7.2214638|Hölkeskampring|BOGESTRA|station|subway||
+3925706343|node|51.4502039|7.2654779|Lennershof|BOGESTRA|station|subway||
+3925706344|node|51.4519547|7.2468580|Markstraße|BOGESTRA|station|subway||
+3925706345|node|51.4734618|7.2262242|Oskar-Hoffmann-Straße|BOGESTRA|station|subway||
+3925706346|node|51.5142693|7.2113331|Rensingstraße|BOGESTRA|station|subway||
+3925706347|node|51.5085963|7.2114156|Riemke Markt|BOGESTRA|station|subway||
+3925706349|node|51.5524138|7.2139125|Schloss Strünkede|BOGESTRA|station|subway||
+3925706350|node|51.4689201|7.2270368|Waldring|BOGESTRA|station|subway||
+3925706351|node|51.4637808|7.2313859|Wasserstraße|BOGESTRA|station|subway||
+3925706352|node|51.5023843|7.2123363|Zeche Constantin|BOGESTRA|station|subway||
+3939759928|node|51.4453835|7.0088602|Philharmonie|Ruhrbahn|station|subway||
+3939763456|node|51.4377665|7.0055612|Rüttenscheider Stern|Ruhrbahn|station|subway||
+3940430491|node|51.4343482|7.0045746|Martinstraße|Ruhrbahn|station|subway||
+3946728817|node|51.4301962|7.0000993|Messe Ost/Gruga|Ruhrbahn|station|subway||
+3946728819|node|51.4249529|6.9921994|Messe West/Süd/Gruga|Ruhrbahn|station|subway||
+3948583063|node|51.4485381|7.0055092|Bismarckplatz|Ruhrbahn|station|subway||
+3948583064|node|51.4501992|7.0126609|Essen Hauptbahnhof|Ruhrbahn|station|subway||
+3974712659|node|51.4266016|6.9750239|Margarethenhöhe|Ruhrbahn|station|||
+3975501333|node|51.4363260|6.9812662|Halbe Höhe|Ruhrbahn|station|subway||
+3976203473|node|51.4375389|6.9892897|Holsterhauser Platz|Ruhrbahn|station|subway||
+3976609017|node|51.4421779|6.9976918|Gemarkenplatz|Ruhrbahn|station|||
+3978568341|node|51.4578608|6.3757851|Nieukerk|DB Netz AG|station|||
+3984578582|node|51.3523908|7.4234545|Hagen-Heubing|DB Netz AG|station|||
+3986760009|node|51.4928927|9.1640477|Warburg (Westf)|DB InfraGO AG|station|||
+3986760023|node|51.5247649|9.0479539|Warburg-Scherfede|DB Netz AG|station|||
+3996299801|node|52.2158088|7.8023472|Tecklenburg|LWS Lappwaldbahn Service GmbH|station|||
+4004958028|node|50.7735716|7.4475226|Eitorf|DB Netz AG|station|||
+4004958029|node|50.7709446|7.5216186|Herchen|DB Netz AG|station|||
+4009966506|node|51.7611553|7.8954375|Ahlen (Westf)|DB InfraGO AG|station|||
+4011865069|node|50.8070212|7.5922665|Schladern (Sieg)|DB Netz AG|station|||
+4014651297|node|50.8319245|6.0745043|Kohlscheid|DB InfraGO AG|station||Herzogenrath|52134
+4014690989|node|50.7642481|6.2304929|Stolberg Altstadt|EVS EUREGIO Verkehrsschienennetz GmbH|station|||
+4016819431|node|50.8527066|6.4532053|Huchem-Stammeln|Rurtalbahn GmbH|station|||
+4016819438|node|50.8785165|6.4234917|Krauthausen|Rurtalbahn GmbH|station|||
+4023814769|node|50.8148059|6.2631905|Eschweiler Talbahnhof|EVS EUREGIO Verkehrsschienennetz GmbH|station||Eschweiler|52249
+4024382712|node|50.9796226|6.0733301|Gillrath||station|||
+4032752144|node|50.8134744|6.2518779|Eschweiler Hbf|DB InfraGO AG|station||Eschweiler|52249
+4040109073|node|50.7807171|6.0696064|Aachen West|DB InfraGO AG|station||Aachen|52072
+4050294302|node|50.7700640|6.1161849|Aachen-Rothe Erde|DB InfraGO AG|station|||
+4062201480|node|51.9240704|7.5793909|Münster-Mecklenbeck|DB InfraGO AG|station|||
+4070712306|node|52.1342580|7.5642950|Reckenfeld|DB InfraGO AG|station|||
+4070760389|node|51.9070465|7.4877485|Bösensell|DB InfraGO AG|station|||
+4070760390|node|51.9841797|7.6384605|Münster Zentrum Nord|DB InfraGO AG|station|||
+4070760391|node|51.8442617|7.6894909|Rinkerode|DB InfraGO AG|station|||
+4078925633|node|51.7050040|7.7741358|Hamm-Bockum-Hövel|DB InfraGO AG|station|||
+4078925634|node|51.7624854|7.7374572|Mersch (Westf)|DB InfraGO AG|station|||
+"4081216117|node|50.9293944|8.4208749|Bad Laasphe|DB RegioNetz Infrastruktur GmbH;Kurhessenbahn|station|||"|||||||||
+4089234667|node|52.1133978|7.8603597|Kattenvenne|DB InfraGO AG|station|||
+4089234668|node|52.0703611|7.8096301|Ostbevern|DB InfraGO AG|station|||
+4096208470|node|52.1756663|7.8773398|Lengerich-Hohne Pbf|LWS Lappwaldbahn Service GmbH|station|||
+4115273962|node|51.9293547|8.1159783|Beelen|DB Netz AG|station|||
+4129057262|node|51.9811645|7.2976007|Billerbeck|DB Netz AG|station|||
+4129057263|node|51.9668511|7.4073121|Havixbeck|DB Netz AG|station|||
+4129057264|node|51.9823811|7.2264156|Lutum|DB Netz AG|station|||
+4134436349|node|51.9395544|7.1637764|Coesfeld (Westf)|DB Netz AG|station|||
+4152014889|node|51.0803823|7.5314901|Marienheide|DB Netz AG|station|||
+4152014890|node|51.1078592|7.6328192|Meinerzhagen|DB InfraGO AG|station|||
+4155266759|node|50.7732768|7.2844378|Hennef (Sieg)|DB Netz AG|station|||
+4156370389|node|50.4909301|6.6296831|Nettersheim|DB InfraGO AG|station|||
+4168147466|node|51.8277010|7.2949425|Dülmen|DB InfraGO AG|station||Dülmen|48249
+4170273241|node|50.4411930|6.5923976|Blankenheim (Wald)|DB InfraGO AG|station|||
+4172254772|node|52.0818973|7.0165074|Ahaus|DB Netz AG|station|||
+4172254774|node|52.1839632|7.0301913|Epe (Westf)|DB Netz AG|station|||
+4172254775|node|52.2152507|7.0219444|Gronau (Westf)|DB Netz AG|station|||
+4173506719|node|52.2016379|7.1844249|Ochtrup|DB Netz AG|station|||
+4173507266|node|52.1472750|7.3295686|Steinfurt-Burgsteinfurt|DB Netz AG|station|||
+4175000380|node|52.0517746|7.4816110|Altenberge|DB Netz AG|station|||
+4200869897|node|51.7624833|7.4312470|Lüdinghausen|DB InfraGO AG|station|||
+4227486342|node|51.8916352|7.4249519|Nottuln-Appelhülsen|DB InfraGO AG|station|||
+4302112263|node|50.9609951|6.1244361|Geilenkirchen|DB Netz AG|station||Geilenkirchen|52511
+4303355717|node|51.1451807|6.2813289|Wegberg|DB Netz AG|station|||
+4310127539|node|51.6706881|8.3483173|Lippstadt|DB InfraGO AG|station|||
+4310127541|node|51.5784166|8.1043635|Soest|DB InfraGO AG|station|||
+4314773596|node|51.8342608|6.2556203|Emmerich|DB Netz AG|station|||
+4344801404|node|50.9184204|6.3682348|Jülich|Rurtalbahn GmbH|station|||
+4473561459|node|51.7356535|7.6111296|Capelle (Westf)|DB InfraGO AG|station|||
+4514334431|node|51.1246325|7.9085127|Attendorn|DB InfraGO AG|station|||
+4530820016|node|50.8790802|7.1193621|Köln/Bonn Flughafen|DB Netz AG|station|||
+4536038417|node|51.9787950|8.6660953|Oerlinghausen|DB Netz AG|station|||
+4537453747|node|51.1943860|7.8239849|Seissenschmidt||station|||
+4537975088|node|51.1892295|7.8084282|Hüinghausen||station|||
+4538174597|node|50.9163462|6.7133399|Horrem|DB InfraGO AG|station|||
+4538614393|node|51.7390103|6.5180846|Mehrhoog|DB Netz AG|station|||
+4540359395|node|51.4804164|6.9769219|Essen-Bergeborbeck|DB InfraGO AG|station|||
+4549801858|node|51.4875757|6.9271398|Essen-Dellwig Ost|DB InfraGO AG|station|||
+4551541317|node|50.9515024|6.9165293|Köln-Ehrenfeld|DB InfraGO AG|station|||
+4551541321|node|50.9038096|6.6814965|Sindorf|DB InfraGO AG|station|||
+4553072694|node|50.7685717|7.3476973|Blankenberg (Sieg)|DB Netz AG|station|||
+4553072696|node|50.8581620|7.0792250|Porz-Wahn|DB InfraGO AG|station|||
+4554623085|node|50.8025088|7.1599137|Friedrich-Wilhelms-Hütte|DB Netz AG|station|||
+4554623087|node|50.6952665|7.1808664|Niederdollendorf|DB Netz AG|station|||
+4554623088|node|50.6788312|7.1933425|Königswinter|DB Netz AG|station|||
+4554623589|node|50.6581242|7.2100941|Rhöndorf|DB Netz AG|station|||
+4563438034|node|50.9153670|8.0143202|Siegen-Geisweid|DB Netz AG|station|||
+4563438035|node|50.9556286|7.9923420|Kreuztal|DB InfraGO AG|station|||
+4563438038|node|51.0418265|8.0034730|Kirchhundem-Welschen Ennest|DB Netz AG|station|||
+4563696382|node|50.9908401|8.2554594|Erndtebrück|DB InfraGO AG|station|||
+4563737151|node|50.9670277|8.1742382|Lützel|DB InfraGO AG|station|||
+4563737166|node|50.9922155|8.1070391|Hilchenbach|DB InfraGO AG|station|||
+4565392883|node|51.2078618|7.5708494|Lüdenscheid-Brügge (Westf.)|DB Netz AG|station|||
+4565521156|node|51.1907646|7.2529050|Remscheid-Lennep|DB InfraGO AG|station||Remscheid|42897
+4571513918|node|50.9589937|6.9417766|Köln-Nippes|DB Netz AG|station|||
+4571562010|node|50.9979280|6.7971572|Pulheim|DB Netz AG|station||Pulheim|50259
+4571587866|node|50.9814765|7.0702372|Köln-Dellbrück|DB Netz AG|station|||
+4571597495|node|50.9908733|7.1237755|Bergisch Gladbach|DB Netz AG|station|||
+4588578252|node|51.8683037|9.0885258|Steinheim (Westf)|DB Netz AG|station|||
+4597025889|node|51.1027227|6.9381175|Langenfeld (Rheinland)|DB Netz AG|station|||
+4623718858|node|51.3497714|8.2778775|Meschede|DB Netz AG|station||Meschede|59872
+4623778323|node|51.3579514|8.4762649|Bigge|DB Netz AG|station|||
+4671136816|node|51.1506741|6.3571684|Mönchengladbach-Rheindahlen|DB Netz AG|station|||
+4677483202|node|51.9407404|8.8730316|Detmold|DB Netz AG|station|||
+4689360203|node|51.4441711|7.0886147|Essen-Steele Ost|DB InfraGO AG|station||Essen|45276
+4717262747|node|51.2506156|7.1406154|Wuppertal-Steinbeck|DB InfraGO AG|station|||
+4783197567|node|51.4474052|7.2516132|Gesundheitscampus|Bochum-Gelsenkirchener Straßenbahnen AG|station|subway||
+4842686862|node|51.4695006|7.0806375|Essen-Kray Nord|DB InfraGO AG|station|||
+4865003732|node|51.5244468|7.0084357|Boyer Straße|Ruhrbahn|station|subway||
+4865020734|node|51.5282597|7.0100895|Alte Landstraße|Ruhrbahn|station|subway||
+4865068397|node|51.5341264|7.0172025|Fischerstraße||station|subway||
+4895853494|node|52.1185211|7.3985095|Steinfurt-Borghorst|DB InfraGO|station|||
+5155131075|node|51.4829757|7.2162364|Bochum Rathaus (Nord)|BOGESTRA|station|subway||
+5175817520|node|51.1918038|7.5740003|Halver-Oberbrügge|DB Netz AG|station|||
+5922874909|node|51.4796298|6.7806686|Landschaftspark Duisburg Nord||station|||
+6088411020|node|52.2295557|7.7540893|Brochterbeck|LWS Lappwaldbahn Service GmbH|station|||
+6120149111|node|51.4255559|6.7590675|Musfeldstraße||station|light_rail||
+6137782082|node|51.2754352|6.6273988|Hoterheide|Rheinbahn AG|station|light_rail||
+6429363995|node|51.5293263|7.1029955|Bergwerk Consolidation|BOGESTRA|station|subway||45889
+6512841904|node|51.4332045|6.9067611|Christianstraße||station|subway||
+6512841906|node|51.4265078|6.8728135|Schloß Broich||station|subway||
+6577465471|node|51.2303758|7.0678082|Vohwinkel Schwebebahn|WSW|station|monorail||
+6577465672|node|51.2409346|7.1033092|Zoo/Stadion||station|monorail||
+6577517418|node|51.2747242|7.2222514|Oberbarmen Bahnhof||station|monorail||
+6603876760|node|51.4818721|7.2158900|Bochum Rathaus (Süd)|BOGESTRA|station|subway||
+6708283864|node|51.2775037|6.7656510|Flughafen Terminal C||station|monorail||
+6709863535|node|51.2909708|6.7859833|Flughafen Bahnhof||station|monorail||
+6755327958|node|51.5007506|7.0078290|Karlsplatz|Ruhrbahn|station|subway||
+7022421387|node|51.1305387|7.6163068|Kierspe|DB Netz AG|station|||
+7244658782|node|52.4247373|8.6663294|Tonnenheide||station|||
+7499257010|node|51.4879488|6.5513741|Kamp-Lintfort Süd|Niederrheinbahn|station|||
+7683094155|node|51.4470895|7.2585956|Ruhr-Universität|BOGESTRA|station|subway||
+7683094156|node|51.4789047|7.2228705|Bochum Hauptbahnhof||station|subway||
+8130849913|node|52.3002680|8.9132614|Minden-Oberstadt||station|||
+8530016832|node|51.5435523|7.2176455|Herne|DB InfraGO AG|station||Herne|44629
+10017369046|node|51.3313575|8.4875763|Steinhelle||station|||
+10046880181|node|52.3039256|8.4889975|Preußisch Oldendorf||station|||
+10359659188|node|51.5361761|7.0237988|Schloß Horst||station|subway||
+10536483809|node|51.1610231|6.8842833|Benrath Betriebshof||station|subway||
+10537619278|node|51.2197090|6.7939398|Düsseldorf Hauptbahnhof||station|subway||
+10537641503|node|51.4318480|6.7772050|Duisburg Hauptbahnhof U||station|subway||
+10537702112|node|51.2305373|6.8013513|Uhlandstraße||station|subway||
+10537964862|node|51.2947970|6.8462297|Ratingen Mitte||station|light_rail||
+10538910370|node|51.2309945|6.8599577|Dörpfeldstraße||station|light_rail||
+10538910372|node|51.2268171|6.8618529|Hardenbergstraße||station|light_rail||
+10538910373|node|51.2228488|6.8650938|Morper Straße||station|light_rail||
+10538910374|node|51.2208432|6.8663026|Gerresheim S||station|light_rail||
+11046543860|node|51.4381524|6.9483424|Rosendeller Straße||station|subway||
+11412681784|node|51.6692161|7.8174186|Hamm (Westf) Süd RLG||station|||
+12176265551|node|52.4355927|8.6236238|Draisinen-Bahnhof Rahden|Auenland-Draisinen|station|||
+12500894179|node|51.2177908|7.3060899|Dahlhausen (Wupper)|Wuppertalbahn EIV gGmbH|station|||
+12569057757|node|51.2489313|7.2908791|Wuppertal-Beyenburg|Wuppertalbahn EIV gGmbH|station|||
+13432442445|node|51.5553899|7.1799931|Kohlkamp||station|||
+13432442446|node|51.5520885|7.1830821|Hafen Julia||station|||
+13593915793|node|51.9324643|8.4038498|Postdamm|Dampf-Kleinbahn Mühlenstroth e. V.|station|||
+13593915815|node|51.9315518|8.4054484|Rödelheim|Dampf-Kleinbahn Mühlenstroth e. V.|station|||
+13593915878|node|51.9320356|8.4047934|Mühlenstroth Kleinbahnhof|Dampf-Kleinbahn Mühlenstroth e. V.|station|||
+13840442350|node|51.2765028|6.7675895|Flughafen Terminal|Rheinbahn|station|subway||
+227658478|way|51.4304157|6.8869751|Mülheim Hbf||station|subway||
+378042620|way|51.2266351|6.7835043|Schadowstraße||station|subway||
+601240000|way|51.3443314|7.2891243|Sprockhövel - Haßlinghausen|Dampf Bahn-Club Sprockhövel e. V.|station|||
+670980112|way|51.3442997|7.2891304|Sprockhövel - Haßlinghausen|Dampf Bahn-Club Sprockhövel e. V.|station|||
+7646|relation|51.5093230|7.4248036|Dortmund-Dorstfeld||station|||
+49608|relation|51.5006672|7.4199660|Dortmund-Dorstfeld Süd||station|||
+1076832|relation|51.1329815|6.9091113|Düsseldorf-Hellerhof|DB Station&Service AG|station|||
+1568285|relation|51.1621733|6.8786970|Düsseldorf-Benrath||station|||
+1660566|relation|50.7700676|7.0430279|Hersel|HGK|station|||
+2063841|relation|51.1674440|6.9209793|Hilden||station|||
+2208788|relation|51.3631373|7.4608882|Hagen Hbf|DB InfraGO AG|station|||
+2896655|relation|51.3309687|6.7817982|Angermund||station|||
+3222629|relation|51.4356069|7.3297097|Witten Hbf|Deutsche Bahn AG|station|||
+3273839|relation|51.2611676|6.8081392|Düsseldorf-Rath Mitte S||station|||
+3612204|relation|50.9982809|6.9014225|Köln-Longerich||station|||
+3658099|relation|51.2123121|6.7892172|Düsseldorf-Friedrichstadt||station|||
+4106639|relation|51.2079509|6.7752386|Düsseldorf-Bilk||station|||
+4174382|relation|51.2202097|6.8636177|Düsseldorf-Gerresheim|DB InfraGO AG|station|||
+4175284|relation|51.4547029|7.0238591|Essen Hauptbahnhof|DB InfraGO AG|station|||
+4198096|relation|51.2107671|6.7405573|Düsseldorf-Hamm|DB Station&Service AG|station|||
+4217373|relation|51.1636848|6.9375199|Hilden Süd||station|||
+4261714|relation|51.5094771|7.4243563|Dortmund-Dorstfeld||station|||
+4426145|relation|51.4263579|7.1408476|Bochum-Dahlhausen||station|||
+4509177|relation|50.9515967|6.9174724|Köln-Ehrenfeld||station|||
+4759367|relation|51.1873505|6.9983309|Haan||station|||
+4857213|relation|51.6761065|6.6169522|Wesel-Feldmark||station|||
+5214703|relation|51.3091572|6.9857922|Flandersbach|DB Netz AG|station|||
+5308064|relation|51.4396692|7.0129758|Cäcilienstraße|Ruhrbahn|station|||
+5320750|relation|51.4422933|6.9977829|Gemarkenplatz|Ruhrbahn|station|||
+5320793|relation|51.4451150|7.0001746|Planckstraße|Ruhrbahn|station|||
+6037285|relation|51.2196713|6.7938918|Düsseldorf Hauptbahnhof||station|||
+6259032|relation|51.4065234|7.2515744|Haus Kemnade||station|||
+6259033|relation|51.4252393|7.2809555|Herbede||station|||
+6259034|relation|51.4204886|7.3007210|Ruine Hardenstein||station|||
+6259035|relation|51.4296201|7.3194837|Zeche Nachtigall||station|||
+6265530|relation|51.4092481|7.2295159|Blankenstein Burg||station|||
+6265531|relation|51.4010981|7.1698406|Hattingen (Ruhr)||station|||
+6265532|relation|51.4090559|7.1820518|Henrichshütte||station|||
+6265533|relation|51.3992196|7.3513681|Wengern Ost||station|||
+6265534|relation|51.4246766|7.3398151|Witten-Bommern||station|||
+6265604|relation|51.4322802|7.1231709|Bochum-Dahlhausen Eisenbahnmuseum||station|||
+6267862|relation|51.4293229|7.3139113|Zeche Nachtigall|Arbeitsgemeinschaft Muttenthalbahn|station|||
+6267863|relation|51.4276241|7.3279799|Parkplatz Nachtigallstraße|Arbeitsgemeinschaft Muttenthalbahn|station|||
+6283864|relation|51.4282943|7.3250297|Deutsches Gruben- und Feldbahnmuseum|Arbeitsgemeinschaft Muttenthalbahn|station|||
+6970307|relation|51.5852052|7.6604857|Kamen||station|||
+7122265|relation|51.2101089|6.7604900|Düsseldorf Völklinger Straße||station|||
+7122266|relation|51.2262460|6.8103410|Düsseldorf-Flingern|DB Station&Service AG|station|||

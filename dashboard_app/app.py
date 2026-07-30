@@ -113,7 +113,7 @@ ROLE_DEFAULTS = {
 
 
 def _render_access_gate() -> None:
-    """Einfacher Zugangs- und Abo-Dialog fuer den Prototyp."""
+    """Zugangs- und Abo-Dialog der lokalen Anwendung."""
 
     if st.session_state.get("access_granted"):
         return
@@ -370,7 +370,7 @@ def main() -> None:
     _render_access_gate()
 
     st.title("LiveWise NRW")
-    st.caption("Dashboard-Prototyp: Wähle deine persönlichen Präferenzen und erlebe die personalisierte Entscheidungsunterstützung.")
+    st.caption("Wähle deine persönlichen Präferenzen und erhalte eine personalisierte Entscheidungsunterstützung.")
 
     indicator_scores, own_dimension_scores = build_base_scores()
     dimensions = sorted(own_dimension_scores["dimension"].unique())

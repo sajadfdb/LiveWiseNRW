@@ -231,7 +231,7 @@ def complete_dimension_scores_for_ranking(
     fehlende Dimensionen einfach ignorieren, kann eine Kommune mit wenigen
     vorhandenen, aber guten Werten zu stark profitieren.
 
-    Loesung fuer den Prototyp:
+    Loesung:
     Fuer das Ranking wird ein fehlender Dimensionsscore durch den
     NRW-Durchschnitt dieser Dimension ersetzt. Das ist neutraler als 0 Punkte
     und neutraler als komplettes Ignorieren.

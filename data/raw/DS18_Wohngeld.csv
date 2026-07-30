@@ -1,0 +1,473 @@
+stichtag;regionalcode;raumname;wohngeldhaushalte_anzahl;durchschnittlicher_wohngeldanspruch_eur_monat;durchschnittliche_wohnflaeche_qm
+31.12.24;5;Nordrhein-Westfalen;315795;311;68
+31.12.24;51;  Düsseldorf, Regierungsbezirk;96075;320;64
+31.12.24;5111;    Düsseldorf, krfr. Stadt;13275;378;61
+31.12.24;5112;    Duisburg, krfr. Stadt;11585;319;65
+31.12.24;5113;    Essen, krfr. Stadt;9725;304;62
+31.12.24;5114;    Krefeld, krfr. Stadt;4335;315;61
+31.12.24;5116;    Mönchengladbach, krfr. Stadt;5270;324;62
+31.12.24;5117;    Mülheim an der Ruhr, krfr. Stadt;2735;320;61
+31.12.24;5119;    Oberhausen, krfr. Stadt;4495;272;64
+31.12.24;5120;    Remscheid, krfr. Stadt;1980;299;67
+31.12.24;5122;    Solingen, krfr. Stadt;3395;301;62
+31.12.24;5124;    Wuppertal, krfr. Stadt;6330;336;68
+31.12.24;5154;    Kleve, Kreis;5145;282;70
+31.12.24;5154004;      Bedburg-Hau;165;264;64
+31.12.24;5154008;      Emmerich am Rhein, Stadt;545;294;70
+31.12.24;5154012;      Geldern, Stadt;520;281;70
+31.12.24;5154016;      Goch, Stadt;540;291;72
+31.12.24;5154020;      Issum;160;275;72
+31.12.24;5154024;      Kalkar, Stadt;240;284;75
+31.12.24;5154028;      Kerken;110;271;81
+31.12.24;5154032;      Kevelaer, Stadt;525;272;74
+31.12.24;5154036;      Kleve, Stadt;1130;293;64
+31.12.24;5154040;      Kranenburg;150;321;69
+31.12.24;5154044;      Rees, Stadt;395;249;65
+31.12.24;5154048;      Rheurdt;45;248;81
+31.12.24;5154052;      Straelen, Stadt;160;288;77
+31.12.24;5154056;      Uedem;155;270;72
+31.12.24;5154060;      Wachtendonk;50;321;81
+31.12.24;5154064;      Weeze;250;269;72
+31.12.24;5158;    Mettmann, Kreis;8530;334;65
+31.12.24;5158004;      Erkrath, Stadt;915;346;70
+31.12.24;5158008;      Haan, Stadt;535;330;64
+31.12.24;5158012;      Heiligenhaus, Stadt;490;311;62
+31.12.24;5158016;      Hilden, Stadt;1000;335;65
+31.12.24;5158020;      Langenfeld (Rhld.), Stadt;920;317;63
+31.12.24;5158024;      Mettmann, Stadt;890;326;63
+31.12.24;5158026;      Monheim am Rhein, Stadt;990;415;69
+31.12.24;5158028;      Ratingen, Stadt;1160;349;64
+31.12.24;5158032;      Velbert, Stadt;1225;287;63
+31.12.24;5158036;      Wülfrath, Stadt;400;308;61
+31.12.24;5162;    Rhein-Kreis Neuss;6180;325;66
+31.12.24;5162004;      Dormagen, Stadt;600;335;68
+31.12.24;5162008;      Grevenbroich, Stadt;985;298;65
+31.12.24;5162012;      Jüchen, Stadt;310;282;68
+31.12.24;5162016;      Kaarst, Stadt;470;335;69
+31.12.24;5162020;      Korschenbroich, Stadt;380;307;72
+31.12.24;5162022;      Meerbusch, Stadt;560;329;64
+31.12.24;5162024;      Neuss, Stadt;2775;339;65
+31.12.24;5162028;      Rommerskirchen;100;299;66
+31.12.24;5166;    Viersen, Kreis;4710;304;69
+31.12.24;5166004;      Brüggen;205;313;74
+31.12.24;5166008;      Grefrath;185;275;67
+31.12.24;5166012;      Kempen, Stadt;565;304;70
+31.12.24;5166016;      Nettetal, Stadt;815;284;70
+31.12.24;5166020;      Niederkrüchten;160;311;80
+31.12.24;5166024;      Schwalmtal;225;298;75
+31.12.24;5166028;      Tönisvorst, Stadt;275;284;67
+31.12.24;5166032;      Viersen, Stadt;1655;313;67
+31.12.24;5166036;      Willich, Stadt;625;321;68
+31.12.24;5170;    Wesel, Kreis;8385;288;66
+31.12.24;5170004;      Alpen;115;280;68
+31.12.24;5170008;      Dinslaken, Stadt;1300;280;66
+31.12.24;5170012;      Hamminkeln, Stadt;310;278;72
+31.12.24;5170016;      Hünxe;115;275;71
+31.12.24;5170020;      Kamp-Lintfort, Stadt;765;276;64
+31.12.24;5170024;      Moers, Stadt;2080;301;64
+31.12.24;5170028;      Neukirchen-Vluyn, Stadt;450;274;63
+31.12.24;5170032;      Rheinberg, Stadt;475;299;69
+31.12.24;5170036;      Schermbeck;200;253;68
+31.12.24;5170040;      Sonsbeck;160;261;56
+31.12.24;5170044;      Voerde (Niederrhein), Stadt;640;282;66
+31.12.24;5170048;      Wesel, Stadt;1515;294;66
+31.12.24;5170052;      Xanten, Stadt;260;307;63
+31.12.24;53;  Köln, Regierungsbezirk;67425;330;68
+31.12.24;5313;    Aachen, krfr. Stadt;-;-;-
+31.12.24;5314;    Bonn, krfr. Stadt;4635;361;62
+31.12.24;5315;    Köln, krfr. Stadt;17205;355;61
+31.12.24;5316;    Leverkusen, krfr. Stadt;2505;340;66
+31.12.24;5334;    Städteregion Aachen (einschl. Stadt Aachen);9575;310;67
+31.12.24;5334002;      Aachen, krfr. Stadt (ab 21.10.2009);3550;319;62
+31.12.24;5334004;      Alsdorf, Stadt (ab 21.10.2009);1115;300;72
+31.12.24;5334008;      Baesweiler, Stadt (ab 21.10.2009);575;288;74
+31.12.24;5334012;      Eschweiler, Stadt (ab 21.10.2009);1240;326;71
+31.12.24;5334016;      Herzogenrath, Stadt (ab 21.10.2009);920;301;68
+31.12.24;5334020;      Monschau, Stadt (ab 21.10.2009);140;274;76
+31.12.24;5334024;      Roetgen (ab 21.10.2009);65;269;70
+31.12.24;5334028;      Simmerath (ab 21.10.2009);165;281;75
+31.12.24;5334032;      Stolberg (Rhld.), Stadt (ab 21.10.2009);1030;309;72
+31.12.24;5334036;      Würselen, Stadt (ab 21.10.2009);780;302;67
+31.12.24;5354;    Aachen, Kreis;-;-;-
+31.12.24;5354004;      Alsdorf, Stadt;-;-;-
+31.12.24;5354008;      Baesweiler, Stadt;-;-;-
+31.12.24;5354012;      Eschweiler, Stadt;-;-;-
+31.12.24;5354016;      Herzogenrath, Stadt;-;-;-
+31.12.24;5354020;      Monschau, Stadt;-;-;-
+31.12.24;5354024;      Roetgen;-;-;-
+31.12.24;5354028;      Simmerath;-;-;-
+31.12.24;5354032;      Stolberg (Rhld.), Stadt;-;-;-
+31.12.24;5354036;      Würselen, Stadt;-;-;-
+31.12.24;5358;    Düren, Kreis;3750;301;75
+31.12.24;5358004;      Aldenhoven;220;306;76
+31.12.24;5358008;      Düren, Stadt;1750;310;70
+31.12.24;5358012;      Heimbach, Stadt;60;305;74
+31.12.24;5358016;      Hürtgenwald;75;297;88
+31.12.24;5358020;      Inden;60;306;82
+31.12.24;5358024;      Jülich, Stadt;380;297;71
+31.12.24;5358028;      Kreuzau;190;272;77
+31.12.24;5358032;      Langerwehe;110;242;79
+31.12.24;5358036;      Linnich, Stadt;185;284;79
+31.12.24;5358040;      Merzenich;125;273;75
+31.12.24;5358044;      Nideggen, Stadt;105;292;84
+31.12.24;5358048;      Niederzier;185;299;87
+31.12.24;5358052;      Nörvenich;135;321;81
+31.12.24;5358056;      Titz;65;341;89
+31.12.24;5358060;      Vettweiß;110;288;85
+31.12.24;5362;    Rhein-Erft-Kreis;6325;347;69
+31.12.24;5362004;      Bedburg, Stadt;340;309;74
+31.12.24;5362008;      Bergheim, Stadt;1095;391;76
+31.12.24;5362012;      Brühl, Stadt;745;342;62
+31.12.24;5362016;      Elsdorf, Stadt;380;339;73
+31.12.24;5362020;      Erftstadt, Stadt;605;311;73
+31.12.24;5362024;      Frechen, Stadt;470;325;62
+31.12.24;5362028;      Hürth, Stadt;935;360;65
+31.12.24;5362032;      Kerpen, Stadt;675;349;69
+31.12.24;5362036;      Pulheim, Stadt;585;338;67
+31.12.24;5362040;      Wesseling, Stadt;490;344;70
+31.12.24;5366;    Euskirchen, Kreis;3205;299;73
+31.12.24;5366004;      Bad Münstereifel, Stadt;260;265;72
+31.12.24;5366008;      Blankenheim;140;287;77
+31.12.24;5366012;      Dahlem;55;265;77
+31.12.24;5366016;      Euskirchen, Stadt;1090;309;71
+31.12.24;5366020;      Hellenthal;90;242;81
+31.12.24;5366024;      Kall;200;291;74
+31.12.24;5366028;      Mechernich, Stadt;395;317;71
+31.12.24;5366032;      Nettersheim;115;263;75
+31.12.24;5366036;      Schleiden, Stadt;290;266;72
+31.12.24;5366040;      Weilerswist;220;334;74
+31.12.24;5366044;      Zülpich, Stadt;355;314;75
+31.12.24;5370;    Heinsberg, Kreis;3695;292;74
+31.12.24;5370004;      Erkelenz, Stadt;485;283;70
+31.12.24;5370008;      Gangelt;220;294;67
+31.12.24;5370012;      Geilenkirchen, Stadt;475;304;78
+31.12.24;5370016;      Heinsberg, Stadt;765;286;73
+31.12.24;5370020;      Hückelhoven, Stadt;740;302;74
+31.12.24;5370024;      Selfkant;85;352;83
+31.12.24;5370028;      Übach-Palenberg, Stadt;290;280;69
+31.12.24;5370032;      Waldfeucht;40;341;101
+31.12.24;5370036;      Wassenberg, Stadt;280;300;83
+31.12.24;5370040;      Wegberg, Stadt;305;262;76
+31.12.24;5374;    Oberbergischer Kreis;4660;297;76
+31.12.24;5374004;      Bergneustadt, Stadt;340;301;76
+31.12.24;5374008;      Engelskirchen;250;329;74
+31.12.24;5374012;      Gummersbach, Stadt;815;297;72
+31.12.24;5374016;      Hückeswagen, Stadt;225;283;65
+31.12.24;5374020;      Lindlar;325;306;76
+31.12.24;5374024;      Marienheide;290;303;89
+31.12.24;5374028;      Morsbach;195;278;73
+31.12.24;5374032;      Nümbrecht;345;297;82
+31.12.24;5374036;      Radevormwald, Stadt;340;294;68
+31.12.24;5374040;      Reichshof;285;310;90
+31.12.24;5374044;      Waldbröl, Stadt;505;294;84
+31.12.24;5374048;      Wiehl, Stadt;410;275;71
+31.12.24;5374052;      Wipperfürth, Stadt;345;287;70
+31.12.24;5378;    Rheinisch-Bergischer Kreis;3755;328;67
+31.12.24;5378004;      Bergisch Gladbach, Stadt;1355;355;67
+31.12.24;5378008;      Burscheid, Stadt;255;319;65
+31.12.24;5378012;      Kürten;215;302;77
+31.12.24;5378016;      Leichlingen (Rhld.), Stadt;385;293;62
+31.12.24;5378020;      Odenthal;105;267;75
+31.12.24;5378024;      Overath, Stadt;360;331;74
+31.12.24;5378028;      Rösrath, Stadt;490;334;60
+31.12.24;5378032;      Wermelskirchen, Stadt;595;307;67
+31.12.24;5382;    Rhein-Sieg-Kreis;8120;330;72
+31.12.24;5382004;      Alfter;325;333;71
+31.12.24;5382008;      Bad Honnef, Stadt;230;259;60
+31.12.24;5382012;      Bornheim, Stadt;605;334;69
+31.12.24;5382016;      Eitorf;280;271;64
+31.12.24;5382020;      Hennef (Sieg), Stadt;635;350;83
+31.12.24;5382024;      Königswinter, Stadt;485;332;72
+31.12.24;5382028;      Lohmar, Stadt;325;339;79
+31.12.24;5382032;      Meckenheim, Stadt;415;404;82
+31.12.24;5382036;      Much;225;298;67
+31.12.24;5382040;      Neunkirchen-Seelscheid;210;356;83
+31.12.24;5382044;      Niederkassel, Stadt;345;322;68
+31.12.24;5382048;      Rheinbach, Stadt;295;311;72
+31.12.24;5382052;      Ruppichteroth;125;309;92
+31.12.24;5382056;      Sankt Augustin, Stadt;905;334;69
+31.12.24;5382060;      Siegburg, Stadt;740;332;66
+31.12.24;5382064;      Swisttal;245;337;81
+31.12.24;5382068;      Troisdorf, Stadt;1370;336;70
+31.12.24;5382072;      Wachtberg;145;361;82
+31.12.24;5382076;      Windeck;215;219;81
+31.12.24;55;  Münster, Regierungsbezirk;47810;296;70
+31.12.24;5512;    Bottrop, krfr. Stadt;2910;288;65
+31.12.24;5513;    Gelsenkirchen, krfr. Stadt;5320;292;65
+31.12.24;5515;    Münster, krfr. Stadt;5445;334;62
+31.12.24;5554;    Borken, Kreis;6380;296;76
+31.12.24;5554004;      Ahaus, Stadt;615;289;79
+31.12.24;5554008;      Bocholt, Stadt;1365;307;72
+31.12.24;5554012;      Borken, Stadt;600;271;70
+31.12.24;5554016;      Gescher, Stadt;360;260;58
+31.12.24;5554020;      Gronau (Westf.), Stadt;1350;344;81
+31.12.24;5554024;      Heek;105;280;85
+31.12.24;5554028;      Heiden;75;276;76
+31.12.24;5554032;      Isselburg, Stadt;130;279;80
+31.12.24;5554036;      Legden;110;303;88
+31.12.24;5554040;      Raesfeld;105;274;85
+31.12.24;5554044;      Reken;190;246;69
+31.12.24;5554048;      Rhede, Stadt;295;286;80
+31.12.24;5554052;      Schöppingen;95;264;66
+31.12.24;5554056;      Stadtlohn, Stadt;400;276;81
+31.12.24;5554060;      Südlohn;115;262;79
+31.12.24;5554064;      Velen, Stadt;165;254;81
+31.12.24;5554068;      Vreden, Stadt;300;285;78
+31.12.24;5558;    Coesfeld, Kreis;3470;274;71
+31.12.24;5558004;      Ascheberg;235;238;73
+31.12.24;5558008;      Billerbeck, Stadt;120;285;75
+31.12.24;5558012;      Coesfeld, Stadt;665;273;69
+31.12.24;5558016;      Dülmen, Stadt;920;265;63
+31.12.24;5558020;      Havixbeck;155;289;59
+31.12.24;5558024;      Lüdinghausen, Stadt;385;273;76
+31.12.24;5558028;      Nordkirchen;90;254;83
+31.12.24;5558032;      Nottuln;305;268;72
+31.12.24;5558036;      Olfen, Stadt;175;258;74
+31.12.24;5558040;      Rosendahl;125;334;93
+31.12.24;5558044;      Senden;295;319;75
+31.12.24;5562;    Recklinghausen, Kreis;11785;298;67
+31.12.24;5562004;      Castrop-Rauxel, Stadt;1560;313;66
+31.12.24;5562008;      Datteln, Stadt;540;275;64
+31.12.24;5562012;      Dorsten, Stadt;1310;281;69
+31.12.24;5562014;      Gladbeck, Stadt;1635;293;67
+31.12.24;5562016;      Haltern am See, Stadt;560;300;70
+31.12.24;5562020;      Herten, Stadt;1465;305;67
+31.12.24;5562024;      Marl, Stadt;1860;313;69
+31.12.24;5562028;      Oer-Erkenschwick, Stadt;535;292;68
+31.12.24;5562032;      Recklinghausen, Stadt;1810;298;63
+31.12.24;5562036;      Waltrop, Stadt;510;264;68
+31.12.24;5566;    Steinfurt, Kreis;7960;295;80
+31.12.24;5566004;      Altenberge;160;304;84
+31.12.24;5566008;      Emsdetten, Stadt;555;312;79
+31.12.24;5566012;      Greven, Stadt;790;317;77
+31.12.24;5566016;      Hörstel, Stadt;210;281;87
+31.12.24;5566020;      Hopsten;80;301;97
+31.12.24;5566024;      Horstmar, Stadt;80;324;91
+31.12.24;5566028;      Ibbenbüren, Stadt;975;278;80
+31.12.24;5566032;      Ladbergen;105;235;79
+31.12.24;5566036;      Laer;110;272;84
+31.12.24;5566040;      Lengerich, Stadt;580;293;73
+31.12.24;5566044;      Lienen;105;284;91
+31.12.24;5566048;      Lotte;185;289;81
+31.12.24;5566052;      Metelen;120;312;90
+31.12.24;5566056;      Mettingen;170;286;86
+31.12.24;5566060;      Neuenkirchen;215;286;80
+31.12.24;5566064;      Nordwalde;160;311;84
+31.12.24;5566068;      Ochtrup, Stadt;355;307;85
+31.12.24;5566072;      Recke;165;271;91
+31.12.24;5566076;      Rheine, Stadt;1625;292;76
+31.12.24;5566080;      Saerbeck;80;332;95
+31.12.24;5566084;      Steinfurt, Stadt;740;314;78
+31.12.24;5566088;      Tecklenburg, Stadt;120;243;65
+31.12.24;5566092;      Westerkappeln;170;270;75
+31.12.24;5566096;      Wettringen;105;269;81
+31.12.24;5570;    Warendorf, Kreis;4535;276;72
+31.12.24;5570004;      Ahlen, Stadt;1000;273;67
+31.12.24;5570008;      Beckum, Stadt;570;284;69
+31.12.24;5570012;      Beelen;90;315;87
+31.12.24;5570016;      Drensteinfurt, Stadt;170;312;92
+31.12.24;5570020;      Ennigerloh, Stadt;310;261;70
+31.12.24;5570024;      Everswinkel;130;247;80
+31.12.24;5570028;      Oelde, Stadt;435;246;73
+31.12.24;5570032;      Ostbevern;210;308;79
+31.12.24;5570036;      Sassenberg, Stadt;195;308;87
+31.12.24;5570040;      Sendenhorst, Stadt;185;235;72
+31.12.24;5570044;      Telgte, Stadt;355;309;71
+31.12.24;5570048;      Wadersloh;200;239;65
+31.12.24;5570052;      Warendorf, Stadt;690;275;73
+31.12.24;57;  Detmold, Regierungsbezirk;37500;304;77
+31.12.24;5711;    Bielefeld, krfr. Stadt;8255;321;67
+31.12.24;5754;    Gütersloh, Kreis;6425;305;78
+31.12.24;5754004;      Borgholzhausen, Stadt;195;283;78
+31.12.24;5754008;      Gütersloh, Stadt;2080;326;71
+31.12.24;5754012;      Halle (Westf.), Stadt;400;257;78
+31.12.24;5754016;      Harsewinkel, Stadt;480;330;87
+31.12.24;5754020;      Herzebrock-Clarholz;235;317;78
+31.12.24;5754024;      Langenberg;125;268;83
+31.12.24;5754028;      Rheda-Wiedenbrück, Stadt;730;309;72
+31.12.24;5754032;      Rietberg, Stadt;410;307;90
+31.12.24;5754036;      Schloß Holte-Stukenbrock, Stadt;415;289;82
+31.12.24;5754040;      Steinhagen;415;274;78
+31.12.24;5754044;      Verl, Stadt;435;311;87
+31.12.24;5754048;      Versmold, Stadt;290;291;84
+31.12.24;5754052;      Werther (Westf.), Stadt;215;251;74
+31.12.24;5758;    Herford, Kreis;3745;296;78
+31.12.24;5758004;      Bünde, Stadt;680;273;78
+31.12.24;5758008;      Enger, Stadt;240;265;82
+31.12.24;5758012;      Herford, Stadt;1155;304;67
+31.12.24;5758016;      Hiddenhausen;240;322;84
+31.12.24;5758020;      Kirchlengern;185;308;92
+31.12.24;5758024;      Löhne, Stadt;755;298;79
+31.12.24;5758028;      Rödinghausen;105;300;83
+31.12.24;5758032;      Spenge, Stadt;165;275;88
+31.12.24;5758036;      Vlotho, Stadt;225;320;89
+31.12.24;5762;    Höxter, Kreis;2395;268;81
+31.12.24;5762004;      Bad Driburg, Stadt;375;267;72
+31.12.24;5762008;      Beverungen, Stadt;180;266;83
+31.12.24;5762012;      Borgentreich, Stadt;35;256;90
+31.12.24;5762016;      Brakel, Stadt;395;258;81
+31.12.24;5762020;      Höxter, Stadt;415;235;76
+31.12.24;5762024;      Marienmünster, Stadt;45;258;81
+31.12.24;5762028;      Nieheim, Stadt;55;274;98
+31.12.24;5762032;      Steinheim, Stadt;240;282;82
+31.12.24;5762036;      Warburg, Stadt;460;266;74
+31.12.24;5762040;      Willebadessen, Stadt;200;348;110
+31.12.24;5766;    Lippe, Kreis;6665;298;78
+31.12.24;5766004;      Augustdorf;230;311;101
+31.12.24;5766008;      Bad Salzuflen, Stadt;835;292;75
+31.12.24;5766012;      Barntrup, Stadt;170;275;83
+31.12.24;5766016;      Blomberg, Stadt;290;366;113
+31.12.24;5766020;      Detmold, Stadt;1770;314;71
+31.12.24;5766024;      Dörentrup;85;254;86
+31.12.24;5766028;      Extertal;170;236;80
+31.12.24;5766032;      Horn-Bad Meinberg, Stadt;240;265;69
+31.12.24;5766036;      Kalletal;265;270;87
+31.12.24;5766040;      Lage, Stadt;670;301;86
+31.12.24;5766044;      Lemgo, Stadt;1010;268;64
+31.12.24;5766048;      Leopoldshöhe;245;374;94
+31.12.24;5766052;      Lügde, Stadt;115;292;78
+31.12.24;5766056;      Oerlinghausen, Stadt;230;308;76
+31.12.24;5766060;      Schieder-Schwalenberg, Stadt;175;282;89
+31.12.24;5766064;      Schlangen;170;270;83
+31.12.24;5770;    Minden-Lübbecke, Kreis;5555;311;84
+31.12.24;5770004;      Bad Oeynhausen, Stadt;1135;300;69
+31.12.24;5770008;      Espelkamp, Stadt;820;353;97
+31.12.24;5770012;      Hille;130;283;113
+31.12.24;5770016;      Hüllhorst;190;323;113
+31.12.24;5770020;      Lübbecke, Stadt;535;295;80
+31.12.24;5770024;      Minden, Stadt;1410;324;76
+31.12.24;5770028;      Petershagen, Stadt;305;263;92
+31.12.24;5770032;      Porta Westfalica, Stadt;455;310;90
+31.12.24;5770036;      Preußisch Oldendorf, Stadt;170;295;88
+31.12.24;5770040;      Rahden, Stadt;250;297;91
+31.12.24;5770044;      Stemwede;150;274;91
+31.12.24;5774;    Paderborn, Kreis;4455;294;79
+31.12.24;5774004;      Altenbeken;115;275;83
+31.12.24;5774008;      Bad Lippspringe, Stadt;365;269;73
+31.12.24;5774012;      Borchen;145;304;87
+31.12.24;5774016;      Büren, Stadt;220;276;88
+31.12.24;5774020;      Delbrück, Stadt;420;341;99
+31.12.24;5774024;      Hövelhof;240;276;88
+31.12.24;5774028;      Lichtenau, Stadt;140;287;98
+31.12.24;5774032;      Paderborn, Stadt;2415;294;72
+31.12.24;5774036;      Salzkotten, Stadt;260;327;95
+31.12.24;5774040;      Bad Wünnenberg, Stadt;140;227;78
+31.12.24;59;  Arnsberg, Regierungsbezirk;66990;294;68
+31.12.24;5911;    Bochum, krfr. Stadt;4895;272;58
+31.12.24;5913;    Dortmund, krfr. Stadt;10875;310;64
+31.12.24;5914;    Hagen, krfr. Stadt;4735;327;70
+31.12.24;5915;    Hamm, krfr. Stadt;4920;303;70
+31.12.24;5916;    Herne, krfr. Stadt;3820;312;66
+31.12.24;5954;    Ennepe-Ruhr-Kreis;6025;283;65
+31.12.24;5954004;      Breckerfeld, Stadt;65;254;76
+31.12.24;5954008;      Ennepetal, Stadt;535;298;73
+31.12.24;5954012;      Gevelsberg, Stadt;585;286;67
+31.12.24;5954016;      Hattingen, Stadt;1080;279;61
+31.12.24;5954020;      Herdecke, Stadt;305;262;65
+31.12.24;5954024;      Schwelm, Stadt;695;290;66
+31.12.24;5954028;      Sprockhövel, Stadt;330;286;70
+31.12.24;5954032;      Wetter (Ruhr), Stadt;535;282;61
+31.12.24;5954036;      Witten, Stadt;1890;283;65
+31.12.24;5958;    Hochsauerlandkreis;4385;256;70
+31.12.24;5958004;      Arnsberg, Stadt;1370;261;71
+31.12.24;5958008;      Bestwig;120;248;71
+31.12.24;5958012;      Brilon, Stadt;495;242;66
+31.12.24;5958016;      Eslohe (Sauerland);145;264;80
+31.12.24;5958020;      Hallenberg, Stadt;60;234;70
+31.12.24;5958024;      Marsberg, Stadt;365;251;62
+31.12.24;5958028;      Medebach, Stadt;80;251;81
+31.12.24;5958032;      Meschede, Stadt;575;275;77
+31.12.24;5958036;      Olsberg, Stadt;285;264;65
+31.12.24;5958040;      Schmallenberg, Stadt;345;225;61
+31.12.24;5958044;      Sundern (Sauerland), Stadt;330;267;76
+31.12.24;5958048;      Winterberg, Stadt;225;233;69
+31.12.24;5962;    Märkischer Kreis;7075;288;70
+31.12.24;5962004;      Altena, Stadt;140;273;69
+31.12.24;5962008;      Balve, Stadt;120;248;78
+31.12.24;5962012;      Halver, Stadt;310;282;78
+31.12.24;5962016;      Hemer, Stadt;640;276;71
+31.12.24;5962020;      Herscheid;55;229;69
+31.12.24;5962024;      Iserlohn, Stadt;1740;298;67
+31.12.24;5962028;      Kierspe, Stadt;350;337;86
+31.12.24;5962032;      Lüdenscheid, Stadt;1665;293;65
+31.12.24;5962036;      Meinerzhagen, Stadt;370;308;80
+31.12.24;5962040;      Menden (Sauerland), Stadt;890;275;69
+31.12.24;5962044;      Nachrodt-Wiblingwerde;50;290;73
+31.12.24;5962048;      Neuenrade, Stadt;155;291;81
+31.12.24;5962052;      Plettenberg, Stadt;295;261;73
+31.12.24;5962056;      Schalksmühle;120;254;73
+31.12.24;5962060;      Werdohl, Stadt;175;250;67
+31.12.24;5966;    Olpe, Kreis;1515;273;74
+31.12.24;5966004;      Attendorn, Stadt;315;283;74
+31.12.24;5966008;      Drolshagen, Stadt;105;264;70
+31.12.24;5966012;      Finnentrop;230;275;85
+31.12.24;5966016;      Kirchhundem;95;218;74
+31.12.24;5966020;      Lennestadt, Stadt;330;288;76
+31.12.24;5966024;      Olpe, Stadt;285;268;62
+31.12.24;5966028;      Wenden;155;269;76
+31.12.24;5970;    Siegen-Wittgenstein, Kreis;3780;292;70
+31.12.24;5970004;      Bad Berleburg, Stadt;205;237;70
+31.12.24;5970008;      Burbach;195;266;82
+31.12.24;5970012;      Erndtebrück;80;259;65
+31.12.24;5970016;      Freudenberg, Stadt;185;281;77
+31.12.24;5970020;      Hilchenbach, Stadt;225;280;74
+31.12.24;5970024;      Kreuztal, Stadt;550;319;76
+31.12.24;5970028;      Bad Laasphe, Stadt;185;222;64
+31.12.24;5970032;      Netphen, Stadt;285;320;72
+31.12.24;5970036;      Neunkirchen;180;303;81
+31.12.24;5970040;      Siegen, Stadt;1495;302;64
+31.12.24;5970044;      Wilnsdorf;195;266;78
+31.12.24;5974;    Soest, Kreis;6250;276;73
+31.12.24;5974004;      Anröchte;135;313;90
+31.12.24;5974008;      Bad Sassendorf;240;247;71
+31.12.24;5974012;      Ense;105;240;80
+31.12.24;5974016;      Erwitte, Stadt;305;281;82
+31.12.24;5974020;      Geseke, Stadt;450;292;85
+31.12.24;5974024;      Lippetal;140;276;82
+31.12.24;5974028;      Lippstadt, Stadt;1970;276;66
+31.12.24;5974032;      Möhnesee;155;218;72
+31.12.24;5974036;      Rüthen, Stadt;125;287;93
+31.12.24;5974040;      Soest, Stadt;1115;269;68
+31.12.24;5974044;      Warstein, Stadt;435;272;74
+31.12.24;5974048;      Welver;170;286;77
+31.12.24;5974052;      Werl, Stadt;685;293;71
+31.12.24;5974056;      Wickede (Ruhr);215;290;82
+31.12.24;5978;    Unna, Kreis;8715;300;70
+31.12.24;5978004;      Bergkamen, Stadt;1185;325;73
+31.12.24;5978008;      Bönen;390;324;78
+31.12.24;5978012;      Fröndenberg / Ruhr, Stadt;315;270;73
+31.12.24;5978016;      Holzwickede;320;297;75
+31.12.24;5978020;      Kamen, Stadt;1010;313;69
+31.12.24;5978024;      Lünen, Stadt;2190;301;68
+31.12.24;5978028;      Schwerte, Stadt;840;293;70
+31.12.24;5978032;      Selm, Stadt;550;302;74
+31.12.24;5978036;      Unna, Stadt;1310;287;69
+31.12.24;5978040;      Werne, Stadt;605;266;68
+__________;;;;;
+"Ohne wohngeldrechtliche Teilhaushalte in Mischhaushalten
+
+Besonderer Hinweis ab BJ 2020:
+Ab dem Berichtsjahr 2020 erfolgt die Veröffentlichung der
+Ergebnisse der Wohngeldstatistik unter Einsatz des
+Geheimhaltungsverfahrens der 5er-Rundung. Bei
+der 5er-Rundung werden alle absoluten Werte einer Tabelle
+mit
+Empfängerzahlen auf den nächsten durch 5 teilbaren Wert
+auf- oder abgerundet. Die maximale Abweichung zu den
+jeweiligen Originalwerten beträgt dadurch für jeden Wert
+höchstens 2.
+Durchschnittswerte werden nicht veröffentlicht, sofern diese
+nur auf einer geringen Fallzahl an Empfängerinnen und
+Empfängern basieren
+Durchschnittswerte und Veränderungsraten werden aus
+Geheimhaltungsgründen auf Basis der gerundeten Fallzahlen
+ermittelt. Dadurch sind bei niedrigen Fallzahlen zum Teil
+deutliche Verzerrungen gegenüber den Originalergebnissen
+möglich.
+ 
+zu ""Reine Wohngeldhaushalte"" am 31.12.2009:
+Die arithmetische Summierung von ausgewiesenen,
+tiefergegliederten Regionalergebnissen kann in Einzelfällen
+leicht von den übergeordneten Regionalergebnissen abweichen.";;;;;
+© IT.NRW, Düsseldorf, 2026. Dieses Werk ist lizenziert unter der Datenlizenz Deutschland - Namensnennung - Version 2.0.;;;;;
+Stand: 29.05.2026 / 18:29:01;;;;;

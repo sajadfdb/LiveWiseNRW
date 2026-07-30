@@ -1,9 +1,4 @@
-"""Zentrale Einstellungen fuer die Dashboard-App.
-
-Alle Pfade und fachlichen Grundeinstellungen stehen an einer Stelle. Dadurch
-muss man nicht in mehreren Dateien suchen, wenn spaeter Datenpfade,
-Dimensionen oder Standardwerte angepasst werden.
-"""
+"""Zentrale Einstellungen fuer die lokale LiveWise-NRW-Anwendung."""
 
 from pathlib import Path
 
@@ -11,18 +6,14 @@ from pathlib import Path
 # Projektwurzel: zwei Ebenen ueber dieser Datei liegt der Repository-Ordner.
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
-# Die App nutzt die vorbereitete Dashboard-Uebergabeschicht. Wichtig:
-# Die Score-Berechnung verwendet daraus die Rohwerte, nicht die vorberechneten
-# Score-Spalten. So bleibt die Logik live-datenfaehig.
-DATA_DIR = PROJECT_ROOT / "data" / "processed" / "dashboard_release"
+# Die App nutzt ausschliesslich den freigegebenen Laufzeitbestand.
+DATA_DIR = PROJECT_ROOT / "data" / "release"
 
-INDICATOR_VALUES_FILE = DATA_DIR / "dashboard_indikatoren_long_v2.csv"
-INDICATOR_CATALOG_FILE = DATA_DIR / "finale_indikatorliste_v2.csv"
-COMMUNE_FILE = DATA_DIR / "dashboard_kommunen_final_v2.csv"
-COMMUNE_COORDINATE_FILE = DATA_DIR / "dashboard_kommunen_final_mit_nachbarschaft.csv"
-COMMUNE_BASE_FILE = DATA_DIR / "kommunen_basisdaten_2024.csv"
-NEIGHBOR_DISTANCE_FILE = DATA_DIR / "kommune_nachbarschaft_distanzen.csv"
-SUBSCRIPTION_PLANS_FILE = DATA_DIR / "subscription_plans.csv"
+INDICATOR_VALUES_FILE = DATA_DIR / "indikatorwerte.csv"
+INDICATOR_CATALOG_FILE = DATA_DIR / "indikatoren.csv"
+COMMUNE_FILE = DATA_DIR / "kommunen.csv"
+NEIGHBOR_DISTANCE_FILE = DATA_DIR / "nachbarschaften.csv"
+SUBSCRIPTION_PLANS_FILE = DATA_DIR / "abonnementplaene.csv"
 
 
 # Diese Dimensionen duerfen im Dashboard als Ranking-Faktoren erscheinen.
@@ -75,7 +66,7 @@ DEFAULT_PREFERENCES = {
 }
 
 
-# Farben fuer Scoreklassen. PyDeck erwartet RGB-Listen.
+# Farben fuer Scoreklassen.
 SCORE_CLASS_COLORS = {
     "Sehr gut": [35, 168, 75],
     "Gut": [130, 201, 30],

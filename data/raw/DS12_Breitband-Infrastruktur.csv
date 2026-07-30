@@ -1,0 +1,54 @@
+ags,gebiet_name,verwaltungsebene,bundesland,glasfaserleitung_km,point_of_presence_anzahl
+05111,Kreisfreie Stadt DŸsseldorf,3 - Kreis,Land Nordrhein-Westfalen,"2,879",137
+05112,Kreisfreie Stadt Duisburg,3 - Kreis,Land Nordrhein-Westfalen,"1,909",29
+05113,Kreisfreie Stadt Essen,3 - Kreis,Land Nordrhein-Westfalen,"1,823",40
+05114,Kreisfreie Stadt Krefeld,3 - Kreis,Land Nordrhein-Westfalen,829,15
+05116,Kreisfreie Stadt Mšnchengladbach,3 - Kreis,Land Nordrhein-Westfalen,"2,426",24
+05117,Kreisfreie Stadt MŸlheim an der Ruhr,3 - Kreis,Land Nordrhein-Westfalen,561,12
+05119,Kreisfreie Stadt Oberhausen,3 - Kreis,Land Nordrhein-Westfalen,650,21
+05120,Kreisfreie Stadt Remscheid,3 - Kreis,Land Nordrhein-Westfalen,356,6
+05122,Kreisfreie Stadt Solingen,3 - Kreis,Land Nordrhein-Westfalen,320,21
+05124,Kreisfreie Stadt Wuppertal,3 - Kreis,Land Nordrhein-Westfalen,993,27
+05154,Kreis Kleve,3 - Kreis,Land Nordrhein-Westfalen,"9,104",85
+05158,Kreis Mettmann,3 - Kreis,Land Nordrhein-Westfalen,"3,438",216
+05162,Kreis Rhein-Kreis Neuss,3 - Kreis,Land Nordrhein-Westfalen,"5,482",238
+05166,Kreis Viersen,3 - Kreis,Land Nordrhein-Westfalen,"5,546",54
+05170,Kreis Wesel,3 - Kreis,Land Nordrhein-Westfalen,"5,647",68
+05314,Kreisfreie Stadt Bonn,3 - Kreis,Land Nordrhein-Westfalen,873,21
+05315,Kreisfreie Stadt Kšln,3 - Kreis,Land Nordrhein-Westfalen,"4,682",517
+05316,Kreisfreie Stadt Leverkusen,3 - Kreis,Land Nordrhein-Westfalen,688,151
+05334,Kreis StŠdteregion Aachen,3 - Kreis,Land Nordrhein-Westfalen,"4,639",719
+05358,Kreis DŸren,3 - Kreis,Land Nordrhein-Westfalen,"1,369",52
+05362,Kreis Rhein-Erft-Kreis,3 - Kreis,Land Nordrhein-Westfalen,"6,611","1,252"
+05366,Kreis Euskirchen,3 - Kreis,Land Nordrhein-Westfalen,"1,520",43
+05370,Kreis Heinsberg,3 - Kreis,Land Nordrhein-Westfalen,"7,875",91
+05374,Kreis Oberbergischer Kreis,3 - Kreis,Land Nordrhein-Westfalen,"1,571",39
+05378,Kreis Rheinisch-Bergischer Kreis,3 - Kreis,Land Nordrhein-Westfalen,"1,352",169
+05382,Kreis Rhein-Sieg-Kreis,3 - Kreis,Land Nordrhein-Westfalen,"3,218",509
+05512,Kreisfreie Stadt Bottrop,3 - Kreis,Land Nordrhein-Westfalen,539,11
+05513,Kreisfreie Stadt Gelsenkirchen,3 - Kreis,Land Nordrhein-Westfalen,943,14
+05515,Kreisfreie Stadt MŸnster,3 - Kreis,Land Nordrhein-Westfalen,"1,741",48
+05554,Kreis Borken,3 - Kreis,Land Nordrhein-Westfalen,"12,334",217
+05558,Kreis Coesfeld,3 - Kreis,Land Nordrhein-Westfalen,"8,373",118
+05562,Kreis Recklinghausen,3 - Kreis,Land Nordrhein-Westfalen,"4,174",58
+05566,Kreis Steinfurt,3 - Kreis,Land Nordrhein-Westfalen,"17,275",602
+05570,Kreis Warendorf,3 - Kreis,Land Nordrhein-Westfalen,"8,249",80
+05711,Kreisfreie Stadt Bielefeld,3 - Kreis,Land Nordrhein-Westfalen,833,9
+05754,Kreis GŸtersloh,3 - Kreis,Land Nordrhein-Westfalen,"3,612",34
+05758,Kreis Herford,3 - Kreis,Land Nordrhein-Westfalen,"1,749",41
+05762,Kreis Hšxter,3 - Kreis,Land Nordrhein-Westfalen,"2,366",217
+05766,Kreis Lippe,3 - Kreis,Land Nordrhein-Westfalen,"3,061",267
+05770,Kreis Minden-LŸbbecke,3 - Kreis,Land Nordrhein-Westfalen,"2,550",74
+05774,Kreis Paderborn,3 - Kreis,Land Nordrhein-Westfalen,"7,785",100
+05911,Kreisfreie Stadt Bochum,3 - Kreis,Land Nordrhein-Westfalen,"1,274",43
+05913,Kreisfreie Stadt Dortmund,3 - Kreis,Land Nordrhein-Westfalen,"2,142",52
+05914,Kreisfreie Stadt Hagen,3 - Kreis,Land Nordrhein-Westfalen,786,7
+05915,Kreisfreie Stadt Hamm,3 - Kreis,Land Nordrhein-Westfalen,968,5
+05916,Kreisfreie Stadt Herne,3 - Kreis,Land Nordrhein-Westfalen,491,130
+05954,Kreis Ennepe-Ruhr-Kreis,3 - Kreis,Land Nordrhein-Westfalen,"1,467",337
+05958,Kreis Hochsauerlandkreis,3 - Kreis,Land Nordrhein-Westfalen,"1,731",22
+05962,Kreis MŠrkischer Kreis,3 - Kreis,Land Nordrhein-Westfalen,"2,229",20
+05966,Kreis Olpe,3 - Kreis,Land Nordrhein-Westfalen,605,9
+05970,Kreis Siegen-Wittgenstein,3 - Kreis,Land Nordrhein-Westfalen,"1,846",19
+05974,Kreis Soest,3 - Kreis,Land Nordrhein-Westfalen,"6,631",52
+05978,Kreis Unna,3 - Kreis,Land Nordrhein-Westfalen,"2,780",61

@@ -1,0 +1,4 @@
+plan_id,plan_name,target_user_type,monthly_price_eur,included_seats,requires_subscription,description
+private,Privatzugang,private,0,1,0,Privater Zugang zur lokalen Anwendung.
+advisory_basic,Beratungsabo Basis,advisory_institution,49,3,1,Basiszugang fuer Beratungsinstitutionen.
+advisory_team,Beratungsabo Team,advisory_institution,149,10,1,Teamzugang fuer Beratungsinstitutionen.

@@ -1,0 +1,306 @@
+raumname;haushaltstyp;miete_kennzahl_1_eur_qm;miete_kennzahl_2_eur_monat;miete_kennzahl_3_eur_qm;miete_kennzahl_4_eur_monat
+Nordrhein-Westfalen;Haushalte mit 1 Person;7,8;435;6,8;375
+Nordrhein-Westfalen;Seniorenhaushalte;7,3;481;6,2;410
+Nordrhein-Westfalen;Haushalte mit Kind(ern) unter 18 Jahren;7,4;649;6,3;555
+Nordrhein-Westfalen;Haushalte ohne Kinder unter 18 Jahren;7,7;496;6,6;426
+Nordrhein-Westfalen;Insgesamt;7,6;525;6,6;451
+  Düsseldorf, Regierungsbezirk;Haushalte mit 1 Person;7,9;441;6,8;380
+  Düsseldorf, Regierungsbezirk;Seniorenhaushalte;7,5;482;6,4;411
+  Düsseldorf, Regierungsbezirk;Haushalte mit Kind(ern) unter 18 Jahren;7,7;668;6,6;576
+  Düsseldorf, Regierungsbezirk;Haushalte ohne Kinder unter 18 Jahren;7,8;503;6,7;433
+  Düsseldorf, Regierungsbezirk;Insgesamt;7,8;533;6,7;460
+    Düsseldorf, krfr. Stadt;Haushalte mit 1 Person;9,9;517;8,7;454
+    Düsseldorf, krfr. Stadt;Seniorenhaushalte;8,6;546;7,5;475
+    Düsseldorf, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;9,9;896;8,8;800
+    Düsseldorf, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;9,8;599;8,6;528
+    Düsseldorf, krfr. Stadt;Insgesamt;9,8;647;8,7;572
+    Duisburg, krfr. Stadt;Haushalte mit 1 Person;7,1;395;6,1;341
+    Duisburg, krfr. Stadt;Seniorenhaushalte;7;432;6;367
+    Duisburg, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,8;535;5,8;457
+    Duisburg, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7;440;6,1;379
+    Duisburg, krfr. Stadt;Insgesamt;7;457;6;393
+    Essen, krfr. Stadt;Haushalte mit 1 Person;7,5;420;6,4;357
+    Essen, krfr. Stadt;Seniorenhaushalte;7,4;471;6,2;399
+    Essen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,5;637;6,3;536
+    Essen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,6;485;6,5;413
+    Essen, krfr. Stadt;Insgesamt;7,6;511;6,4;434
+    Krefeld, krfr. Stadt;Haushalte mit 1 Person;7,6;426;6,5;362
+    Krefeld, krfr. Stadt;Seniorenhaushalte;7,5;478;6,3;408
+    Krefeld, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,4;632;6,2;535
+    Krefeld, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,5;475;6,4;406
+    Krefeld, krfr. Stadt;Insgesamt;7,5;501;6,4;427
+    Mönchengladbach, krfr. Stadt;Haushalte mit 1 Person;7,5;426;6,3;358
+    Mönchengladbach, krfr. Stadt;Seniorenhaushalte;7,5;482;6,1;401
+    Mönchengladbach, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,9;597;5,9;504
+    Mönchengladbach, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,5;491;6,4;415
+    Mönchengladbach, krfr. Stadt;Insgesamt;7,4;513;6,3;433
+    Mülheim an der Ruhr, krfr. Stadt;Haushalte mit 1 Person;7,7;467;6,6;400
+    Mülheim an der Ruhr, krfr. Stadt;Seniorenhaushalte;7,6;515;6,5;439
+    Mülheim an der Ruhr, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,7;652;6,6;561
+    Mülheim an der Ruhr, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,7;522;6,6;447
+    Mülheim an der Ruhr, krfr. Stadt;Insgesamt;7,7;546;6,6;469
+    Oberhausen, krfr. Stadt;Haushalte mit 1 Person;6,5;373;5,6;320
+    Oberhausen, krfr. Stadt;Seniorenhaushalte;6,8;423;5,7;356
+    Oberhausen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,8;567;6;495
+    Oberhausen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;6,6;415;5,7;358
+    Oberhausen, krfr. Stadt;Insgesamt;6,6;442;5,7;382
+    Remscheid, krfr. Stadt;Haushalte mit 1 Person;6,9;395;5,8;329
+    Remscheid, krfr. Stadt;Seniorenhaushalte;6,6;421;5,4;348
+    Remscheid, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,6;589;5,4;484
+    Remscheid, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;6,8;440;5,7;363
+    Remscheid, krfr. Stadt;Insgesamt;6,8;469;5,6;386
+    Solingen, krfr. Stadt;Haushalte mit 1 Person;7,3;414;6,1;351
+    Solingen, krfr. Stadt;Seniorenhaushalte;7,2;453;6;376
+    Solingen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,8;747;6,4;620
+    Solingen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,3;475;6,1;400
+    Solingen, krfr. Stadt;Insgesamt;7,4;522;6,2;438
+    Wuppertal, krfr. Stadt;Haushalte mit 1 Person;7,5;402;6,3;337
+    Wuppertal, krfr. Stadt;Seniorenhaushalte;7,3;461;6;384
+    Wuppertal, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,3;631;6;520
+    Wuppertal, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,5;457;6,2;381
+    Wuppertal, krfr. Stadt;Insgesamt;7,4;490;6,2;408
+    Kleve, Kreis;Haushalte mit 1 Person;7;429;6;371
+    Kleve, Kreis;Seniorenhaushalte;6,6;487;5,7;426
+    Kleve, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,5;591;5,6;514
+    Kleve, Kreis;Haushalte ohne Kinder unter 18 Jahren;7;503;6,1;442
+    Kleve, Kreis;Insgesamt;6,9;522;6;457
+    Mettmann, Kreis;Haushalte mit 1 Person;7,9;464;6,8;400
+    Mettmann, Kreis;Seniorenhaushalte;7,6;503;6,6;433
+    Mettmann, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;8,2;705;7,1;608
+    Mettmann, Kreis;Haushalte ohne Kinder unter 18 Jahren;7,9;535;6,8;460
+    Mettmann, Kreis;Insgesamt;8;570;6,9;491
+    Rhein-Kreis Neuss;Haushalte mit 1 Person;8,4;488;7,4;435
+    Rhein-Kreis Neuss;Seniorenhaushalte;8;528;7;466
+    Rhein-Kreis Neuss;Haushalte mit Kind(ern) unter 18 Jahren;8,2;752;7,2;665
+    Rhein-Kreis Neuss;Haushalte ohne Kinder unter 18 Jahren;8,4;572;7,4;506
+    Rhein-Kreis Neuss;Insgesamt;8,3;614;7,4;544
+    Viersen, Kreis;Haushalte mit 1 Person;7,7;455;6,7;394
+    Viersen, Kreis;Seniorenhaushalte;7,5;486;6,4;411
+    Viersen, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;7,1;649;6,3;572
+    Viersen, Kreis;Haushalte ohne Kinder unter 18 Jahren;7,3;497;6,3;426
+    Viersen, Kreis;Insgesamt;7,3;527;6,3;455
+    Wesel, Kreis;Haushalte mit 1 Person;7;424;6;363
+    Wesel, Kreis;Seniorenhaushalte;6,9;468;5,9;400
+    Wesel, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,7;565;5,8;487
+    Wesel, Kreis;Haushalte ohne Kinder unter 18 Jahren;7;474;5,9;404
+    Wesel, Kreis;Insgesamt;6,9;491;5,9;420
+  Köln, Regierungsbezirk;Haushalte mit 1 Person;9,1;482;8;422
+  Köln, Regierungsbezirk;Seniorenhaushalte;8,1;540;7;468
+  Köln, Regierungsbezirk;Haushalte mit Kind(ern) unter 18 Jahren;8,2;718;7,1;622
+  Köln, Regierungsbezirk;Haushalte ohne Kinder unter 18 Jahren;8,8;551;7,7;480
+  Köln, Regierungsbezirk;Insgesamt;8,7;582;7,6;506
+    Aachen, krfr. Stadt;Haushalte mit 1 Person;-;-;-;-
+    Aachen, krfr. Stadt;Seniorenhaushalte;-;-;-;-
+    Aachen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;-;-;-;-
+    Aachen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;-;-;-;-
+    Aachen, krfr. Stadt;Insgesamt;-;-;-;-
+    Bonn, krfr. Stadt;Haushalte mit 1 Person;9,9;507;8,8;449
+    Bonn, krfr. Stadt;Seniorenhaushalte;9;620;7,9;541
+    Bonn, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;9,1;799;8;702
+    Bonn, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;9,7;593;8,6;524
+    Bonn, krfr. Stadt;Insgesamt;9,6;634;8,5;560
+    Köln, krfr. Stadt;Haushalte mit 1 Person;10,5;531;9,3;470
+    Köln, krfr. Stadt;Seniorenhaushalte;9;591;7,9;519
+    Köln, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;9,4;794;8,3;703
+    Köln, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;10,2;607;9;536
+    Köln, krfr. Stadt;Insgesamt;10;638;8,9;564
+    Leverkusen, krfr. Stadt;Haushalte mit 1 Person;8;468;6,9;406
+    Leverkusen, krfr. Stadt;Seniorenhaushalte;8;513;6,9;446
+    Leverkusen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;8;663;6,9;574
+    Leverkusen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,9;511;6,8;442
+    Leverkusen, krfr. Stadt;Insgesamt;7,9;537;6,8;465
+    Städteregion Aachen (einschl. Stadt Aachen);Haushalte mit 1 Person;8,6;400;7,6;351
+    Städteregion Aachen (einschl. Stadt Aachen);Seniorenhaushalte;7,3;459;6,2;392
+    Städteregion Aachen (einschl. Stadt Aachen);Haushalte mit Kind(ern) unter 18 Jahren;7,6;648;6,5;560
+    Städteregion Aachen (einschl. Stadt Aachen);Haushalte ohne Kinder unter 18 Jahren;8,2;459;7,2;398
+    Städteregion Aachen (einschl. Stadt Aachen);Insgesamt;8,1;488;7,1;424
+    Aachen, Kreis;Haushalte mit 1 Person;-;-;-;-
+    Aachen, Kreis;Seniorenhaushalte;-;-;-;-
+    Aachen, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;-;-;-;-
+    Aachen, Kreis;Haushalte ohne Kinder unter 18 Jahren;-;-;-;-
+    Aachen, Kreis;Insgesamt;-;-;-;-
+    Düren, Kreis;Haushalte mit 1 Person;7,2;433;6,2;370
+    Düren, Kreis;Seniorenhaushalte;7,1;471;6,2;409
+    Düren, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,5;607;5,7;523
+    Düren, Kreis;Haushalte ohne Kinder unter 18 Jahren;7,1;487;6,1;416
+    Düren, Kreis;Insgesamt;7;512;6;438
+    Rhein-Erft-Kreis;Haushalte mit 1 Person;8,4;493;7,4;435
+    Rhein-Erft-Kreis;Seniorenhaushalte;7,7;514;6,6;445
+    Rhein-Erft-Kreis;Haushalte mit Kind(ern) unter 18 Jahren;8,1;702;7;604
+    Rhein-Erft-Kreis;Haushalte ohne Kinder unter 18 Jahren;8,2;557;7,2;488
+    Rhein-Erft-Kreis;Insgesamt;8,2;587;7,2;512
+    Euskirchen, Kreis;Haushalte mit 1 Person;7,4;417;6,5;363
+    Euskirchen, Kreis;Seniorenhaushalte;/;/;/;/
+    Euskirchen, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;/;/;/;/
+    Euskirchen, Kreis;Haushalte ohne Kinder unter 18 Jahren;7,3;485;6,4;421
+    Euskirchen, Kreis;Insgesamt;7,2;517;6,3;447
+    Heinsberg, Kreis;Haushalte mit 1 Person;6,8;431;5,6;358
+    Heinsberg, Kreis;Seniorenhaushalte;6,9;478;5,7;398
+    Heinsberg, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,5;595;5,2;473
+    Heinsberg, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,8;490;5,6;407
+    Heinsberg, Kreis;Insgesamt;6,7;514;5,5;422
+    Oberbergischer Kreis;Haushalte mit 1 Person;6,7;408;5,7;345
+    Oberbergischer Kreis;Seniorenhaushalte;6,6;419;5,5;354
+    Oberbergischer Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,2;571;5,2;483
+    Oberbergischer Kreis;Haushalte ohne Kinder unter 18 Jahren;6,6;457;5,6;385
+    Oberbergischer Kreis;Insgesamt;6,5;479;5,5;403
+    Rheinisch-Bergischer Kreis;Haushalte mit 1 Person;8,3;489;7,2;425
+    Rheinisch-Bergischer Kreis;Seniorenhaushalte;7,9;562;6,8;485
+    Rheinisch-Bergischer Kreis;Haushalte mit Kind(ern) unter 18 Jahren;8,3;754;7;631
+    Rheinisch-Bergischer Kreis;Haushalte ohne Kinder unter 18 Jahren;8,2;573;7;489
+    Rheinisch-Bergischer Kreis;Insgesamt;8,2;603;7;513
+    Rhein-Sieg-Kreis;Haushalte mit 1 Person;8,4;496;7,2;425
+    Rhein-Sieg-Kreis;Seniorenhaushalte;8,5;614;7,3;528
+    Rhein-Sieg-Kreis;Haushalte mit Kind(ern) unter 18 Jahren;7,7;710;6,5;609
+    Rhein-Sieg-Kreis;Haushalte ohne Kinder unter 18 Jahren;8,2;566;7;485
+    Rhein-Sieg-Kreis;Insgesamt;8,1;598;6,9;512
+  Münster, Regierungsbezirk;Haushalte mit 1 Person;7,4;418;6,4;361
+  Münster, Regierungsbezirk;Seniorenhaushalte;6,9;468;5,9;399
+  Münster, Regierungsbezirk;Haushalte mit Kind(ern) unter 18 Jahren;6,9;615;5,9;526
+  Münster, Regierungsbezirk;Haushalte ohne Kinder unter 18 Jahren;7,2;479;6,2;411
+  Münster, Regierungsbezirk;Insgesamt;7,1;507;6,1;435
+    Bottrop, krfr. Stadt;Haushalte mit 1 Person;7,1;409;5,9;340
+    Bottrop, krfr. Stadt;Seniorenhaushalte;7;492;5,8;417
+    Bottrop, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7;587;6;505
+    Bottrop, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,1;490;6;416
+    Bottrop, krfr. Stadt;Insgesamt;7,1;514;6;437
+    Gelsenkirchen, krfr. Stadt;Haushalte mit 1 Person;6,4;366;5,4;309
+    Gelsenkirchen, krfr. Stadt;Seniorenhaushalte;6,4;405;5,4;340
+    Gelsenkirchen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,8;578;5,7;485
+    Gelsenkirchen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;6,4;408;5,4;342
+    Gelsenkirchen, krfr. Stadt;Insgesamt;6,5;443;5,4;371
+    Münster, krfr. Stadt;Haushalte mit 1 Person;10,1;501;9,1;447
+    Münster, krfr. Stadt;Seniorenhaushalte;8,9;611;7,9;539
+    Münster, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;8,5;825;7,5;729
+    Münster, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;9,8;583;8,7;516
+    Münster, krfr. Stadt;Insgesamt;9,6;621;8,5;549
+    Borken, Kreis;Haushalte mit 1 Person;6,7;406;5,9;356
+    Borken, Kreis;Seniorenhaushalte;6,6;457;5,8;402
+    Borken, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,3;574;5,4;492
+    Borken, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,7;473;5,9;415
+    Borken, Kreis;Insgesamt;6,6;498;5,8;435
+    Coesfeld, Kreis;Haushalte mit 1 Person;6,7;450;5,8;389
+    Coesfeld, Kreis;Seniorenhaushalte;/;/;/;/
+    Coesfeld, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,5;627;5,7;547
+    Coesfeld, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,6;510;5,7;435
+    Coesfeld, Kreis;Insgesamt;6,6;541;5,7;464
+    Recklinghausen, Kreis;Haushalte mit 1 Person;6,9;401;5,9;344
+    Recklinghausen, Kreis;Seniorenhaushalte;6,9;449;5,8;383
+    Recklinghausen, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,8;564;5,8;478
+    Recklinghausen, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,9;451;5,8;385
+    Recklinghausen, Kreis;Insgesamt;6,9;473;5,8;403
+    Steinfurt, Kreis;Haushalte mit 1 Person;6,4;410;5,4;351
+    Steinfurt, Kreis;Seniorenhaushalte;6,4;454;5,4;382
+    Steinfurt, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;5,9;585;4,9;486
+    Steinfurt, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,3;480;5,4;410
+    Steinfurt, Kreis;Insgesamt;6,2;501;5,3;426
+    Warendorf, Kreis;Haushalte mit 1 Person;6,2;377;5,3;319
+    Warendorf, Kreis;Seniorenhaushalte;6,3;453;5,2;379
+    Warendorf, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,6;624;5,6;532
+    Warendorf, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,2;447;5,2;376
+    Warendorf, Kreis;Insgesamt;6,3;485;5,3;410
+  Detmold, Regierungsbezirk;Haushalte mit 1 Person;6,9;403;6;346
+  Detmold, Regierungsbezirk;Seniorenhaushalte;6,6;440;5,6;375
+  Detmold, Regierungsbezirk;Haushalte mit Kind(ern) unter 18 Jahren;6,4;587;5,4;498
+  Detmold, Regierungsbezirk;Haushalte ohne Kinder unter 18 Jahren;6,8;458;5,9;393
+  Detmold, Regierungsbezirk;Insgesamt;6,7;485;5,8;415
+    Bielefeld, krfr. Stadt;Haushalte mit 1 Person;7,8;415;6,8;359
+    Bielefeld, krfr. Stadt;Seniorenhaushalte;7,2;467;6,2;399
+    Bielefeld, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,6;641;6,5;549
+    Bielefeld, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,8;474;6,7;409
+    Bielefeld, krfr. Stadt;Insgesamt;7,7;502;6,7;433
+    Gütersloh, Kreis;Haushalte mit 1 Person;6,9;421;6;365
+    Gütersloh, Kreis;Seniorenhaushalte;6,5;453;5,5;383
+    Gütersloh, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,4;612;5,6;534
+    Gütersloh, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,8;491;5,9;425
+    Gütersloh, Kreis;Insgesamt;6,7;518;5,8;449
+    Herford, Kreis;Haushalte mit 1 Person;6,4;403;5,4;337
+    Herford, Kreis;Seniorenhaushalte;6,4;416;5,3;344
+    Herford, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,2;581;5;469
+    Herford, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,5;464;5,4;388
+    Herford, Kreis;Insgesamt;6,4;492;5,3;407
+    Höxter, Kreis;Haushalte mit 1 Person;5,6;335;4,9;292
+    Höxter, Kreis;Seniorenhaushalte;5,9;380;5,1;330
+    Höxter, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;/;/;/;/
+    Höxter, Kreis;Haushalte ohne Kinder unter 18 Jahren;5,5;393;4,8;337
+    Höxter, Kreis;Insgesamt;5,5;413;4,7;352
+    Lippe, Kreis;Haushalte mit 1 Person;6,6;393;5,6;334
+    Lippe, Kreis;Seniorenhaushalte;6,6;444;5,7;380
+    Lippe, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6;576;4,9;477
+    Lippe, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,4;442;5,5;375
+    Lippe, Kreis;Insgesamt;6,3;469;5,4;396
+    Minden-Lübbecke, Kreis;Haushalte mit 1 Person;6,5;413;5,5;352
+    Minden-Lübbecke, Kreis;Seniorenhaushalte;6,6;438;5,6;374
+    Minden-Lübbecke, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,1;546;5,3;478
+    Minden-Lübbecke, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,4;451;5,5;389
+    Minden-Lübbecke, Kreis;Insgesamt;6,3;476;5,4;412
+    Paderborn, Kreis;Haushalte mit 1 Person;6,9;390;5,9;337
+    Paderborn, Kreis;Seniorenhaushalte;6,1;430;5,2;368
+    Paderborn, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6;571;5,1;484
+    Paderborn, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,7;439;5,8;380
+    Paderborn, Kreis;Insgesamt;6,5;468;5,6;402
+  Arnsberg, Regierungsbezirk;Haushalte mit 1 Person;7;396;5,9;333
+  Arnsberg, Regierungsbezirk;Seniorenhaushalte;6,8;443;5,7;369
+  Arnsberg, Regierungsbezirk;Haushalte mit Kind(ern) unter 18 Jahren;6,8;594;5,6;494
+  Arnsberg, Regierungsbezirk;Haushalte ohne Kinder unter 18 Jahren;6,9;446;5,8;374
+  Arnsberg, Regierungsbezirk;Insgesamt;6,9;473;5,8;397
+    Bochum, krfr. Stadt;Haushalte mit 1 Person;7,4;399;6,2;337
+    Bochum, krfr. Stadt;Seniorenhaushalte;7,1;448;5,9;373
+    Bochum, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,1;643;6;545
+    Bochum, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,3;443;6,1;371
+    Bochum, krfr. Stadt;Insgesamt;7,3;472;6,1;397
+    Dortmund, krfr. Stadt;Haushalte mit 1 Person;7,5;396;6,2;326
+    Dortmund, krfr. Stadt;Seniorenhaushalte;7,3;463;5,9;375
+    Dortmund, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;7,5;627;6,2;521
+    Dortmund, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;7,5;449;6,2;371
+    Dortmund, krfr. Stadt;Insgesamt;7,5;478;6,2;395
+    Hagen, krfr. Stadt;Haushalte mit 1 Person;6,5;381;5,5;321
+    Hagen, krfr. Stadt;Seniorenhaushalte;6,6;439;5,5;366
+    Hagen, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,4;551;5,3;454
+    Hagen, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;6,5;434;5,4;363
+    Hagen, krfr. Stadt;Insgesamt;6,5;457;5,4;381
+    Hamm, krfr. Stadt;Haushalte mit 1 Person;6,8;410;5,8;348
+    Hamm, krfr. Stadt;Seniorenhaushalte;6,6;423;5,7;361
+    Hamm, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,8;576;5,5;463
+    Hamm, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;6,8;453;5,7;385
+    Hamm, krfr. Stadt;Insgesamt;6,8;486;5,7;406
+    Herne, krfr. Stadt;Haushalte mit 1 Person;6,8;380;5,7;322
+    Herne, krfr. Stadt;Seniorenhaushalte;6,8;431;5,7;360
+    Herne, krfr. Stadt;Haushalte mit Kind(ern) unter 18 Jahren;6,5;555;5,5;469
+    Herne, krfr. Stadt;Haushalte ohne Kinder unter 18 Jahren;6,8;435;5,8;368
+    Herne, krfr. Stadt;Insgesamt;6,8;457;5,7;387
+    Ennepe-Ruhr-Kreis;Haushalte mit 1 Person;7,1;407;6,1;348
+    Ennepe-Ruhr-Kreis;Seniorenhaushalte;7,3;484;6,2;409
+    Ennepe-Ruhr-Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,9;616;5,7;506
+    Ennepe-Ruhr-Kreis;Haushalte ohne Kinder unter 18 Jahren;7,1;481;6,1;408
+    Ennepe-Ruhr-Kreis;Insgesamt;7,1;507;6;427
+    Hochsauerlandkreis;Haushalte mit 1 Person;6;379;5,3;335
+    Hochsauerlandkreis;Seniorenhaushalte;5,7;401;5;347
+    Hochsauerlandkreis;Haushalte mit Kind(ern) unter 18 Jahren;5,7;537;5;466
+    Hochsauerlandkreis;Haushalte ohne Kinder unter 18 Jahren;5,8;422;5,1;371
+    Hochsauerlandkreis;Insgesamt;5,8;450;5,1;394
+    Märkischer Kreis;Haushalte mit 1 Person;6,5;384;5,4;320
+    Märkischer Kreis;Seniorenhaushalte;6,5;424;5,4;350
+    Märkischer Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,4;559;5,4;464
+    Märkischer Kreis;Haushalte ohne Kinder unter 18 Jahren;6,4;424;5,3;354
+    Märkischer Kreis;Insgesamt;6,4;451;5,3;376
+    Olpe, Kreis;Haushalte mit 1 Person;6,5;405;5,8;360
+    Olpe, Kreis;Seniorenhaushalte;/;/;/;/
+    Olpe, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;/;/;/;/
+    Olpe, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,4;437;5,7;384
+    Olpe, Kreis;Insgesamt;6,4;465;5,6;406
+    Siegen-Wittgenstein, Kreis;Haushalte mit 1 Person;7,1;414;6,1;361
+    Siegen-Wittgenstein, Kreis;Seniorenhaushalte;6,8;456;5,9;401
+    Siegen-Wittgenstein, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,2;576;5,1;475
+    Siegen-Wittgenstein, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,8;453;6;395
+    Siegen-Wittgenstein, Kreis;Insgesamt;6,7;477;5,8;411
+    Soest, Kreis;Haushalte mit 1 Person;6,7;400;5,8;342
+    Soest, Kreis;Seniorenhaushalte;6,6;426;5,6;360
+    Soest, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,3;599;5,3;503
+    Soest, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,6;440;5,6;376
+    Soest, Kreis;Insgesamt;6,5;468;5,6;399
+    Unna, Kreis;Haushalte mit 1 Person;7;395;5,7;327
+    Unna, Kreis;Seniorenhaushalte;6,8;436;5,5;354
+    Unna, Kreis;Haushalte mit Kind(ern) unter 18 Jahren;6,8;597;5,6;493
+    Unna, Kreis;Haushalte ohne Kinder unter 18 Jahren;6,9;454;5,7;371
+    Unna, Kreis;Insgesamt;6,9;484;5,7;397

@@ -31,13 +31,9 @@ def load_indicator_values() -> pd.DataFrame:
     """
 
     values = _read_csv(config.INDICATOR_VALUES_FILE)
-    if config.COMMUNE_BASE_FILE.exists():
-        base = _read_csv(config.COMMUNE_BASE_FILE)
-        if "einwohnerzahl_2024" in base.columns:
-            base = base[["gemeindeschluessel", "einwohnerzahl_2024"]].copy()
-            base["einwohnerzahl_2024"] = pd.to_numeric(base["einwohnerzahl_2024"], errors="coerce")
-            values = values.merge(base, on="gemeindeschluessel", how="left")
-            values["einwohnerzahl"] = values["einwohnerzahl_2024"]
+    communes = _read_csv(config.COMMUNE_FILE)[["gemeindeschluessel", "einwohnerzahl"]].copy()
+    communes["einwohnerzahl"] = pd.to_numeric(communes["einwohnerzahl"], errors="coerce")
+    values = values.merge(communes, on="gemeindeschluessel", how="left")
     values["rohwert_numeric"] = pd.to_numeric(values["rohwert"], errors="coerce")
     values["qualitaetsfaktor"] = pd.to_numeric(values.get("qualitaetsfaktor"), errors="coerce").fillna(1.0)
     return values
@@ -57,33 +53,11 @@ def load_indicator_catalog() -> pd.DataFrame:
 
 @lru_cache(maxsize=1)
 def load_communes() -> pd.DataFrame:
-    """Laedt die Kommunen-Grunddaten und fuegt Koordinaten hinzu."""
+    """Laedt Namen, Regionen, Koordinaten und Einwohnerzahlen der Kommunen."""
 
     communes = _read_csv(config.COMMUNE_FILE)
-    coordinates = _read_csv(config.COMMUNE_COORDINATE_FILE)
-    coordinate_columns = [
-        "gemeindeschluessel",
-        "repr_latitude",
-        "repr_longitude",
-        "einwohnerzahl",
-    ]
-    coordinates = coordinates[[column for column in coordinate_columns if column in coordinates.columns]]
-    communes = communes.merge(coordinates, on="gemeindeschluessel", how="left")
-
-    # Die aktuelle Einwohnerzahl kommt bevorzugt aus der offiziellen
-    # Destatis-GV-ISys-Ergaenzungsdatei. Dadurch bleibt die Anzeige vollstaendig,
-    # auch wenn im urspruenglichen Dashboard-Export einzelne Werte fehlten.
-    if config.COMMUNE_BASE_FILE.exists():
-        base = _read_csv(config.COMMUNE_BASE_FILE)
-        base = base[["gemeindeschluessel", "einwohnerzahl_2024"]]
-        base["einwohnerzahl_2024"] = pd.to_numeric(base["einwohnerzahl_2024"], errors="coerce")
-        communes = communes.merge(base, on="gemeindeschluessel", how="left")
-        communes["einwohnerzahl"] = communes["einwohnerzahl_2024"].combine_first(communes.get("einwohnerzahl"))
-        communes = communes.drop(columns=["einwohnerzahl_2024"])
-
     for column in ["repr_latitude", "repr_longitude", "einwohnerzahl"]:
-        if column in communes.columns:
-            communes[column] = pd.to_numeric(communes[column], errors="coerce")
+        communes[column] = pd.to_numeric(communes[column], errors="coerce")
     return communes
 
 
@@ -110,18 +84,4 @@ def load_neighbor_distances() -> pd.DataFrame:
 def load_subscription_plans() -> pd.DataFrame:
     """Laedt die Produkt-/Abo-Plaene fuer den Zugangsdialog."""
 
-    if not config.SUBSCRIPTION_PLANS_FILE.exists():
-        return pd.DataFrame(
-            [
-                {
-                    "plan_id": "private_demo",
-                    "plan_name": "Private Demo",
-                    "target_user_type": "private",
-                    "monthly_price_eur": 0,
-                    "included_seats": 1,
-                    "requires_subscription": 0,
-                    "description": "Kostenfreie Projektdemo.",
-                }
-            ]
-        )
     return pd.read_csv(config.SUBSCRIPTION_PLANS_FILE)

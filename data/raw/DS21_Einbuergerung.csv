@@ -1,0 +1,451 @@
+regionalcode;raumname;einbuergerungen_2025_anzahl
+5;Nordrhein-Westfalen;76156
+51;  Düsseldorf, Regierungsbezirk;25253
+5111;    Düsseldorf, krfr. Stadt;6295
+5112;    Duisburg, krfr. Stadt;1886
+5113;    Essen, krfr. Stadt;3480
+5114;    Krefeld, krfr. Stadt;1230
+5116;    Mönchengladbach, krfr. Stadt;1658
+5117;    Mülheim an der Ruhr, krfr. Stadt;777
+5119;    Oberhausen, krfr. Stadt;150
+5120;    Remscheid, krfr. Stadt;971
+5122;    Solingen, krfr. Stadt;798
+5124;    Wuppertal, krfr. Stadt;790
+5154;    Kleve, Kreis;748
+5154004;      Bedburg-Hau;18
+5154008;      Emmerich am Rhein, Stadt;73
+5154012;      Geldern, Stadt;105
+5154016;      Goch, Stadt;90
+5154020;      Issum;16
+5154024;      Kalkar, Stadt;14
+5154028;      Kerken;21
+5154032;      Kevelaer, Stadt;71
+5154036;      Kleve, Stadt;209
+5154040;      Kranenburg;23
+5154044;      Rees, Stadt;27
+5154048;      Rheurdt;8
+5154052;      Straelen, Stadt;25
+5154056;      Uedem;9
+5154060;      Wachtendonk;10
+5154064;      Weeze;29
+5158;    Mettmann, Kreis;2515
+5158004;      Erkrath, Stadt;302
+5158008;      Haan, Stadt;114
+5158012;      Heiligenhaus, Stadt;128
+5158016;      Hilden, Stadt;255
+5158020;      Langenfeld (Rhld.), Stadt;243
+5158024;      Mettmann, Stadt;223
+5158026;      Monheim am Rhein, Stadt;231
+5158028;      Ratingen, Stadt;569
+5158032;      Velbert, Stadt;364
+5158036;      Wülfrath, Stadt;86
+5162;    Rhein-Kreis Neuss;1227
+5162004;      Dormagen, Stadt;197
+5162008;      Grevenbroich, Stadt;161
+5162012;      Jüchen, Stadt;23
+5162016;      Kaarst, Stadt;70
+5162020;      Korschenbroich, Stadt;22
+5162022;      Meerbusch, Stadt;117
+5162024;      Neuss, Stadt;625
+5162028;      Rommerskirchen;13
+5166;    Viersen, Kreis;534
+5166004;      Brüggen;10
+5166008;      Grefrath;11
+5166012;      Kempen, Stadt;29
+5166016;      Nettetal, Stadt;46
+5166020;      Niederkrüchten;13
+5166024;      Schwalmtal;27
+5166028;      Tönisvorst, Stadt;49
+5166032;      Viersen, Stadt;274
+5166036;      Willich, Stadt;73
+5170;    Wesel, Kreis;2194
+5170004;      Alpen;12
+5170008;      Dinslaken, Stadt;365
+5170012;      Hamminkeln, Stadt;34
+5170016;      Hünxe;17
+5170020;      Kamp-Lintfort, Stadt;219
+5170024;      Moers, Stadt;750
+5170028;      Neukirchen-Vluyn, Stadt;93
+5170032;      Rheinberg, Stadt;68
+5170036;      Schermbeck;26
+5170040;      Sonsbeck;16
+5170044;      Voerde (Niederrhein), Stadt;108
+5170048;      Wesel, Stadt;458
+5170052;      Xanten, Stadt;26
+53;  Köln, Regierungsbezirk;18003
+5313;    Aachen, krfr. Stadt;-
+5314;    Bonn, krfr. Stadt;1594
+5315;    Köln, krfr. Stadt;6302
+5316;    Leverkusen, krfr. Stadt;558
+5334;    Städteregion Aachen (einschl. Stadt Aachen);3224
+5334002;      Aachen, krfr. Stadt (ab 21.10.2009);2006
+5334004;      Alsdorf, Stadt (ab 21.10.2009);203
+5334008;      Baesweiler, Stadt (ab 21.10.2009);80
+5334012;      Eschweiler, Stadt (ab 21.10.2009);280
+5334016;      Herzogenrath, Stadt (ab 21.10.2009);203
+5334020;      Monschau, Stadt (ab 21.10.2009);23
+5334024;      Roetgen (ab 21.10.2009);14
+5334028;      Simmerath (ab 21.10.2009);31
+5334032;      Stolberg (Rhld.), Stadt (ab 21.10.2009);200
+5334036;      Würselen, Stadt (ab 21.10.2009);183
+5354;    Aachen, Kreis;-
+5354004;      Alsdorf, Stadt;-
+5354008;      Baesweiler, Stadt;-
+5354012;      Eschweiler, Stadt;-
+5354016;      Herzogenrath, Stadt;-
+5354020;      Monschau, Stadt;-
+5354024;      Roetgen;-
+5354028;      Simmerath;-
+5354032;      Stolberg (Rhld.), Stadt;-
+5354036;      Würselen, Stadt;-
+5358;    Düren, Kreis;1132
+5358004;      Aldenhoven;62
+5358008;      Düren, Stadt;415
+5358012;      Heimbach, Stadt;11
+5358016;      Hürtgenwald;23
+5358020;      Inden;17
+5358024;      Jülich, Stadt;255
+5358028;      Kreuzau;41
+5358032;      Langerwehe;69
+5358036;      Linnich, Stadt;43
+5358040;      Merzenich;43
+5358044;      Nideggen, Stadt;20
+5358048;      Niederzier;53
+5358052;      Nörvenich;38
+5358056;      Titz;22
+5358060;      Vettweiß;20
+5362;    Rhein-Erft-Kreis;595
+5362004;      Bedburg, Stadt;25
+5362008;      Bergheim, Stadt;104
+5362012;      Brühl, Stadt;51
+5362016;      Elsdorf, Stadt;7
+5362020;      Erftstadt, Stadt;15
+5362024;      Frechen, Stadt;27
+5362028;      Hürth, Stadt;86
+5362032;      Kerpen, Stadt;191
+5362036;      Pulheim, Stadt;20
+5362040;      Wesseling, Stadt;69
+5366;    Euskirchen, Kreis;544
+5366004;      Bad Münstereifel, Stadt;30
+5366008;      Blankenheim;19
+5366012;      Dahlem;9
+5366016;      Euskirchen, Stadt;251
+5366020;      Hellenthal;15
+5366024;      Kall;29
+5366028;      Mechernich, Stadt;59
+5366032;      Nettersheim;15
+5366036;      Schleiden, Stadt;35
+5366040;      Weilerswist;52
+5366044;      Zülpich, Stadt;31
+5370;    Heinsberg, Kreis;625
+5370004;      Erkelenz, Stadt;100
+5370008;      Gangelt;54
+5370012;      Geilenkirchen, Stadt;83
+5370016;      Heinsberg, Stadt;-
+5370020;      Hückelhoven, Stadt;128
+5370024;      Selfkant;-
+5370028;      Übach-Palenberg, Stadt;49
+5370032;      Waldfeucht;132
+5370036;      Wassenberg, Stadt;35
+5370040;      Wegberg, Stadt;43
+5374;    Oberbergischer Kreis;695
+5374004;      Bergneustadt, Stadt;62
+5374008;      Engelskirchen;56
+5374012;      Gummersbach, Stadt;228
+5374016;      Hückeswagen, Stadt;20
+5374020;      Lindlar;43
+5374024;      Marienheide;20
+5374028;      Morsbach;29
+5374032;      Nümbrecht;22
+5374036;      Radevormwald, Stadt;67
+5374040;      Reichshof;15
+5374044;      Waldbröl, Stadt;35
+5374048;      Wiehl, Stadt;51
+5374052;      Wipperfürth, Stadt;55
+5378;    Rheinisch-Bergischer Kreis;527
+5378004;      Bergisch Gladbach, Stadt;278
+5378008;      Burscheid, Stadt;25
+5378012;      Kürten;30
+5378016;      Leichlingen (Rhld.), Stadt;24
+5378020;      Odenthal;13
+5378024;      Overath, Stadt;50
+5378028;      Rösrath, Stadt;54
+5378032;      Wermelskirchen, Stadt;49
+5382;    Rhein-Sieg-Kreis;2208
+5382004;      Alfter;68
+5382008;      Bad Honnef, Stadt;89
+5382012;      Bornheim, Stadt;129
+5382016;      Eitorf;74
+5382020;      Hennef (Sieg), Stadt;114
+5382024;      Königswinter, Stadt;141
+5382028;      Lohmar, Stadt;86
+5382032;      Meckenheim, Stadt;97
+5382036;      Much;16
+5382040;      Neunkirchen-Seelscheid;51
+5382044;      Niederkassel, Stadt;113
+5382048;      Rheinbach, Stadt;87
+5382052;      Ruppichteroth;27
+5382056;      Sankt Augustin, Stadt;237
+5382060;      Siegburg, Stadt;201
+5382064;      Swisttal;37
+5382068;      Troisdorf, Stadt;544
+5382072;      Wachtberg;71
+5382076;      Windeck;24
+55;  Münster, Regierungsbezirk;7773
+5512;    Bottrop, krfr. Stadt;496
+5513;    Gelsenkirchen, krfr. Stadt;1280
+5515;    Münster, krfr. Stadt;649
+5554;    Borken, Kreis;1250
+5554004;      Ahaus, Stadt;124
+5554008;      Bocholt, Stadt;434
+5554012;      Borken, Stadt;151
+5554016;      Gescher, Stadt;26
+5554020;      Gronau (Westf.), Stadt;193
+5554024;      Heek;16
+5554028;      Heiden;23
+5554032;      Isselburg, Stadt;24
+5554036;      Legden;17
+5554040;      Raesfeld;11
+5554044;      Reken;14
+5554048;      Rhede, Stadt;39
+5554052;      Schöppingen;33
+5554056;      Stadtlohn, Stadt;54
+5554060;      Südlohn;26
+5554064;      Velen, Stadt;27
+5554068;      Vreden, Stadt;39
+5558;    Coesfeld, Kreis;730
+5558004;      Ascheberg;63
+5558008;      Billerbeck, Stadt;20
+5558012;      Coesfeld, Stadt;148
+5558016;      Dülmen, Stadt;161
+5558020;      Havixbeck;21
+5558024;      Lüdinghausen, Stadt;103
+5558028;      Nordkirchen;23
+5558032;      Nottuln;68
+5558036;      Olfen, Stadt;24
+5558040;      Rosendahl;23
+5558044;      Senden;74
+5562;    Recklinghausen, Kreis;1718
+5562004;      Castrop-Rauxel, Stadt;63
+5562008;      Datteln, Stadt;91
+5562012;      Dorsten, Stadt;153
+5562014;      Gladbeck, Stadt;214
+5562016;      Haltern am See, Stadt;94
+5562020;      Herten, Stadt;248
+5562024;      Marl, Stadt;475
+5562028;      Oer-Erkenschwick, Stadt;74
+5562032;      Recklinghausen, Stadt;229
+5562036;      Waltrop, Stadt;75
+5566;    Steinfurt, Kreis;1262
+5566004;      Altenberge;45
+5566008;      Emsdetten, Stadt;70
+5566012;      Greven, Stadt;79
+5566016;      Hörstel, Stadt;28
+5566020;      Hopsten;13
+5566024;      Horstmar, Stadt;18
+5566028;      Ibbenbüren, Stadt;96
+5566032;      Ladbergen;3
+5566036;      Laer;4
+5566040;      Lengerich, Stadt;61
+5566044;      Lienen;8
+5566048;      Lotte;32
+5566052;      Metelen;3
+5566056;      Mettingen;23
+5566060;      Neuenkirchen;23
+5566064;      Nordwalde;34
+5566068;      Ochtrup, Stadt;43
+5566072;      Recke;12
+5566076;      Rheine, Stadt;510
+5566080;      Saerbeck;1
+5566084;      Steinfurt, Stadt;99
+5566088;      Tecklenburg, Stadt;13
+5566092;      Westerkappeln;22
+5566096;      Wettringen;21
+5570;    Warendorf, Kreis;387
+5570004;      Ahlen, Stadt;98
+5570008;      Beckum, Stadt;33
+5570012;      Beelen;3
+5570016;      Drensteinfurt, Stadt;20
+5570020;      Ennigerloh, Stadt;21
+5570024;      Everswinkel;18
+5570028;      Oelde, Stadt;34
+5570032;      Ostbevern;13
+5570036;      Sassenberg, Stadt;13
+5570040;      Sendenhorst, Stadt;12
+5570044;      Telgte, Stadt;47
+5570048;      Wadersloh;18
+5570052;      Warendorf, Stadt;59
+57;  Detmold, Regierungsbezirk;6813
+5711;    Bielefeld, krfr. Stadt;591
+5754;    Gütersloh, Kreis;778
+5754004;      Borgholzhausen, Stadt;18
+5754008;      Gütersloh, Stadt;313
+5754012;      Halle (Westf.), Stadt;55
+5754016;      Harsewinkel, Stadt;60
+5754020;      Herzebrock-Clarholz;32
+5754024;      Langenberg;4
+5754028;      Rheda-Wiedenbrück, Stadt;113
+5754032;      Rietberg, Stadt;37
+5754036;      Schloß Holte-Stukenbrock, Stadt;34
+5754040;      Steinhagen;35
+5754044;      Verl, Stadt;35
+5754048;      Versmold, Stadt;22
+5754052;      Werther (Westf.), Stadt;22
+5758;    Herford, Kreis;723
+5758004;      Bünde, Stadt;106
+5758008;      Enger, Stadt;51
+5758012;      Herford, Stadt;311
+5758016;      Hiddenhausen;28
+5758020;      Kirchlengern;22
+5758024;      Löhne, Stadt;120
+5758028;      Rödinghausen;22
+5758032;      Spenge, Stadt;39
+5758036;      Vlotho, Stadt;25
+5762;    Höxter, Kreis;350
+5762004;      Bad Driburg, Stadt;67
+5762008;      Beverungen, Stadt;31
+5762012;      Borgentreich, Stadt;12
+5762016;      Brakel, Stadt;48
+5762020;      Höxter, Stadt;82
+5762024;      Marienmünster, Stadt;5
+5762028;      Nieheim, Stadt;8
+5762032;      Steinheim, Stadt;19
+5762036;      Warburg, Stadt;63
+5762040;      Willebadessen, Stadt;14
+5766;    Lippe, Kreis;1567
+5766004;      Augustdorf;67
+5766008;      Bad Salzuflen, Stadt;345
+5766012;      Barntrup, Stadt;16
+5766016;      Blomberg, Stadt;62
+5766020;      Detmold, Stadt;326
+5766024;      Dörentrup;16
+5766028;      Extertal;23
+5766032;      Horn-Bad Meinberg, Stadt;100
+5766036;      Kalletal;20
+5766040;      Lage, Stadt;152
+5766044;      Lemgo, Stadt;211
+5766048;      Leopoldshöhe;68
+5766052;      Lügde, Stadt;36
+5766056;      Oerlinghausen, Stadt;92
+5766060;      Schieder-Schwalenberg, Stadt;7
+5766064;      Schlangen;29
+5770;    Minden-Lübbecke, Kreis;1411
+5770004;      Bad Oeynhausen, Stadt;376
+5770008;      Espelkamp, Stadt;114
+5770012;      Hille;26
+5770016;      Hüllhorst;44
+5770020;      Lübbecke, Stadt;99
+5770024;      Minden, Stadt;480
+5770028;      Petershagen, Stadt;48
+5770032;      Porta Westfalica, Stadt;119
+5770036;      Preußisch Oldendorf, Stadt;37
+5770040;      Rahden, Stadt;46
+5770044;      Stemwede;21
+5774;    Paderborn, Kreis;1391
+5774004;      Altenbeken;19
+5774008;      Bad Lippspringe, Stadt;94
+5774012;      Borchen;17
+5774016;      Büren, Stadt;38
+5774020;      Delbrück, Stadt;47
+5774024;      Hövelhof;23
+5774028;      Lichtenau, Stadt;14
+5774032;      Paderborn, Stadt;1060
+5774036;      Salzkotten, Stadt;50
+5774040;      Bad Wünnenberg, Stadt;30
+59;  Arnsberg, Regierungsbezirk;18313
+5911;    Bochum, krfr. Stadt;3581
+5913;    Dortmund, krfr. Stadt;3711
+5914;    Hagen, krfr. Stadt;1701
+5915;    Hamm, krfr. Stadt;1069
+5916;    Herne, krfr. Stadt;1430
+5954;    Ennepe-Ruhr-Kreis;683
+5954004;      Breckerfeld, Stadt;4
+5954008;      Ennepetal, Stadt;20
+5954012;      Gevelsberg, Stadt;14
+5954016;      Hattingen, Stadt;21
+5954020;      Herdecke, Stadt;18
+5954024;      Schwelm, Stadt;15
+5954028;      Sprockhövel, Stadt;5
+5954032;      Wetter (Ruhr), Stadt;10
+5954036;      Witten, Stadt;574
+5958;    Hochsauerlandkreis;872
+5958004;      Arnsberg, Stadt;383
+5958008;      Bestwig;39
+5958012;      Brilon, Stadt;45
+5958016;      Eslohe (Sauerland);20
+5958020;      Hallenberg, Stadt;10
+5958024;      Marsberg, Stadt;76
+5958028;      Medebach, Stadt;26
+5958032;      Meschede, Stadt;122
+5958036;      Olsberg, Stadt;22
+5958040;      Schmallenberg, Stadt;66
+5958044;      Sundern (Sauerland), Stadt;35
+5958048;      Winterberg, Stadt;31
+5962;    Märkischer Kreis;1571
+5962004;      Altena, Stadt;47
+5962008;      Balve, Stadt;35
+5962012;      Halver, Stadt;60
+5962016;      Hemer, Stadt;123
+5962020;      Herscheid;12
+5962024;      Iserlohn, Stadt;387
+5962028;      Kierspe, Stadt;32
+5962032;      Lüdenscheid, Stadt;379
+5962036;      Meinerzhagen, Stadt;128
+5962040;      Menden (Sauerland), Stadt;139
+5962044;      Nachrodt-Wiblingwerde;12
+5962048;      Neuenrade, Stadt;25
+5962052;      Plettenberg, Stadt;48
+5962056;      Schalksmühle;23
+5962060;      Werdohl, Stadt;118
+5966;    Olpe, Kreis;448
+5966004;      Attendorn, Stadt;76
+5966008;      Drolshagen, Stadt;31
+5966012;      Finnentrop;44
+5966016;      Kirchhundem;25
+5966020;      Lennestadt, Stadt;104
+5966024;      Olpe, Stadt;98
+5966028;      Wenden;72
+5970;    Siegen-Wittgenstein, Kreis;1061
+5970004;      Bad Berleburg, Stadt;33
+5970008;      Burbach;83
+5970012;      Erndtebrück;14
+5970016;      Freudenberg, Stadt;33
+5970020;      Hilchenbach, Stadt;52
+5970024;      Kreuztal, Stadt;193
+5970028;      Bad Laasphe, Stadt;34
+5970032;      Netphen, Stadt;93
+5970036;      Neunkirchen;74
+5970040;      Siegen, Stadt;405
+5970044;      Wilnsdorf;46
+5974;    Soest, Kreis;819
+5974004;      Anröchte;19
+5974008;      Bad Sassendorf;19
+5974012;      Ense;13
+5974016;      Erwitte, Stadt;28
+5974020;      Geseke, Stadt;47
+5974024;      Lippetal;12
+5974028;      Lippstadt, Stadt;368
+5974032;      Möhnesee;12
+5974036;      Rüthen, Stadt;21
+5974040;      Soest, Stadt;126
+5974044;      Warstein, Stadt;47
+5974048;      Welver;10
+5974052;      Werl, Stadt;66
+5974056;      Wickede (Ruhr);32
+5978;    Unna, Kreis;1367
+5978004;      Bergkamen, Stadt;173
+5978008;      Bönen;47
+5978012;      Fröndenberg / Ruhr, Stadt;32
+5978016;      Holzwickede;42
+5978020;      Kamen, Stadt;155
+5978024;      Lünen, Stadt;509
+5978028;      Schwerte, Stadt;142
+5978032;      Selm, Stadt;35
+5978036;      Unna, Stadt;134
+5978040;      Werne, Stadt;95
+__________;;
+"Für die Gemeinden des Kreises Recklinghausen können
+für die Berichtsjahre 2010 und 2011 aus technischen Gründen
+keine Einbürgerungszahlen ausgewiesen werden.";;
+© IT.NRW, Düsseldorf, 2026. Dieses Werk ist lizenziert unter der Datenlizenz Deutschland - Namensnennung - Version 2.0.;;
+Stand: 29.05.2026 / 18:21:23;;

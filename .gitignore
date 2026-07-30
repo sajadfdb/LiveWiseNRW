@@ -15,3 +15,12 @@ __pycache__/
 
 # Local exports
 *.log
+
+# Reproduzierbare ETL-Zwischenergebnisse
+data/processed/
+data/.release_build/
+
+# Die beiden grossen CSV-Rohdateien werden komprimiert versioniert und nur
+# waehrend eines Pipeline-Laufs temporaer entpackt.
+data/raw/DS23_Bodenrichtwerte.csv
+data/raw/DS24_Immobilienrichtwerte.csv
