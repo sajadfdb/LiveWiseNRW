@@ -4,6 +4,9 @@ LiveWise NRW vergleicht die 396 Kommunen Nordrhein-Westfalens anhand
 verschiedener Standortfaktoren. Die Anwendung berechnet Indikator-,
 Dimensions- und Passungsscores beim lokalen Start aus dem freigegebenen
 Datenstand.
+For a comprehensive overview of the project, including its objectives, methodology, data engineering, scoring model, technical implementation and results, please refer to the full project report.
+
+📄 [View the Full Project Report](docs/LiveWiseNRW_Project_Report.pdf)
 
 ## Projektstruktur
 
